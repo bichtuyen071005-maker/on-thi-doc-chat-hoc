@@ -147,6 +147,23 @@ hr{border:0;border-top:1px solid var(--line);margin:22px 0}
   nav button{padding:7px 11px;font-size:14px}
 }
 
+/* ---------- nhãn nguồn nội dung ---------- */
+.bdg{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.03em;
+  padding:2px 8px;border-radius:999px;vertical-align:middle;white-space:nowrap;
+  border:1px solid;line-height:1.7;cursor:help}
+.bdg.big{font-size:12px;padding:4px 12px}
+.bdg.sl{background:#ecfdf5;color:#047857;border-color:#a7f3d0}
+.bdg.mx{background:#fffbeb;color:#b45309;border-color:#fde68a}
+.bdg.ex{background:#fff7ed;color:#c2410c;border-color:#fed7aa}
+.bdg.dc{background:#fffbeb;color:#b45309;border-color:#fde68a}
+.bdg.de{background:#eff6ff;color:#1d4ed8;border-color:#bfdbfe}
+.legend{background:#fafbfc;border:1px solid var(--line);border-radius:12px;
+  padding:14px 16px;margin:14px 0 24px;font-size:14px}
+.legend b{display:block;margin-bottom:8px;font-size:13px}
+.legend div{margin:5px 0;color:#4b5563}
+.theory h3 .bdg{font-weight:700}
+.pname .bdg{margin-left:4px}
+
 </style>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☣️</text></svg>">
 </head>
@@ -3010,6 +3027,39 @@ const $=s=>document.querySelector(s);
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const LET='ABCDEF';
 
+/* ===== Nguồn nội dung: slide / đề cương / đề của thầy ===== */
+const SRC={
+ dc  :{c:'de',   s:['de','de','de','de','de']},
+ kln :{c:'slide',s:['ext','mix','mix','mix','slide','slide','ext','slide']},
+ dm  :{c:'dcg',  s:['dcg','dcg','dcg','dcg','dcg','dcg','dcg']},
+ nhua:{c:'dcg',  s:['dcg','dcg','dcg','dcg','dcg','dcg','dcg']},
+ tp  :{c:'slide',s:['slide','mix','mix','mix','slide','ext']},
+ mp  :{c:'slide',s:['mix','ext','slide','slide','slide','mix','ext']},
+ bm  :{c:'slide',s:['slide','slide','mix','slide','mix','mix','mix']},
+ kgk :{c:'dcg',  s:['dcg','dcg','dcg','dcg','dcg']}
+};
+const TAG={
+ slide:['sl','Từ slide','Nội dung lấy trực tiếp từ slide bài giảng thầy gửi.'],
+ mix  :['mx','Slide + bổ sung','Khung chính từ slide, có bổ sung kiến thức mở rộng. Nên đối chiếu vở ghi phần mở rộng.'],
+ ext  :['ex','Ngoài slide','Không có trong slide — tôi soạn theo chuẩn độc chất học. CẦN đối chiếu vở ghi.'],
+ dcg  :['dc','Theo đề cương','Chương này thầy dạy không có slide. Soạn bám đề cương + kiến thức chuẩn. CẦN đối chiếu vở ghi.'],
+ de   :['de','Từ đề của thầy','Dựa trên đề kiểm tra thầy cho + kiến thức nền.']
+};
+function badge(k,big){const t=TAG[k];if(!t)return '';
+ return `<span class="bdg ${t[0]} ${big?'big':''}" title="${t[2]}">${t[1]}</span>`;}
+function chTag(id){return (SRC[id]||{}).c;}
+function secTag(id,i){const o=SRC[id];return o&&o.s?o.s[i]:null;}
+const LEGEND=`<div class="legend">
+ <b>Nhãn nguồn nội dung</b>
+ <div>${badge('slide')} lấy thẳng từ slide bài giảng</div>
+ <div>${badge('mix')} khung từ slide, phần mở rộng là tôi bổ sung</div>
+ <div>${badge('ext')} không có trong slide</div>
+ <div>${badge('dcg')} chương thầy dạy không phát slide, soạn theo đề cương</div>
+ <div>${badge('de')} dựa trên đề kiểm tra của thầy</div>
+ <p class="note" style="margin-top:9px">Những mục mang nhãn cam hoặc vàng là chỗ nên mở vở ghi ra đối chiếu
+ trước khi học thuộc, vì cách thầy nhấn mạnh có thể khác.</p></div>`;
+
+
 /* ---------- helpers ---------- */
 function totals(){
   let d=0,r=0,q=0;
@@ -3055,7 +3105,7 @@ function vOverview(){
   const rows=CH.map(c=>{
     const s=st(c.id), n=c.mcq.length, pct=n?s.done/n*100:0;
     const acc=s.done?Math.round(s.right/s.done*100)+'%':'–';
-    return `<div class="prow"><div class="pname">${c.name}</div>
+    return `<div class="prow"><div class="pname">${c.name} ${badge(chTag(c.id))}</div>
       <div class="pbar"><i style="width:${pct}%"></i></div>
       <div class="pnum">${s.done}/${n} · ${acc}</div></div>`;
   }).join('');
@@ -3139,12 +3189,14 @@ function vTheory(){
       <h2>Lý thuyết theo chương</h2>
       <p class="sub">Bám sát slide bài giảng và đề cương. Khung vàng là nội dung trọng tâm.</p>
       <div class="toc">${CH.map((x,i)=>
-        `<button class="${i===thIdx?'on':''}" onclick="thIdx=${i};vTheory();window.scrollTo(0,0)">${x.name}</button>`).join('')}</div>
+        `<button class="${i===thIdx?'on':''}" onclick="thIdx=${i};vTheory();window.scrollTo(0,0)">${x.name} ${badge(chTag(x.id))}</button>`).join('')}</div>
     </div>
     <div class="card theory">
       <h2 style="font-size:25px">${c.name}</h2>
       <p class="sub">${c.short} · ${c.mcq.length} câu trắc nghiệm · ${c.essay.length} câu tự luận</p>
-      ${c.theory.map(s=>`<h3>${s.h}</h3><div class="scroll">${s.html}</div>`).join('')}
+      <div style="margin:-6px 0 4px">${badge(chTag(c.id),1)}</div>
+      ${LEGEND}
+      ${c.theory.map((s,i)=>`<h3>${s.h} ${badge(secTag(c.id,i))}</h3><div class="scroll">${s.html}</div>`).join('')}
       <hr>
       <div class="row">
         ${thIdx>0?`<button class="btn" onclick="thIdx=${thIdx-1};vTheory();window.scrollTo(0,0)">← ${CH[thIdx-1].name}</button>`:''}
@@ -3202,7 +3254,7 @@ function renderQ(){
   }
   $('#qbox').innerHTML=`
     <div class="qmeta">
-      <span>${c.name} · Câu ${prI+1}/${c.mcq.length}${multi?' · <b style="color:var(--brand)">CHỌN NHIỀU ĐÁP ÁN</b>':''}</span>
+      <span>${c.name} ${badge(chTag(c.id))} · Câu ${prI+1}/${c.mcq.length}${multi?' · <b style="color:var(--brand)">CHỌN NHIỀU ĐÁP ÁN</b>':''}</span>
       <span>${seen?(seen.ok?'<span style="color:var(--ok)">đã làm đúng</span>':'<span style="color:var(--bad)">đã làm sai</span>'):''}</span>
     </div>
     <div class="qtext">${esc(q.q)}</div>

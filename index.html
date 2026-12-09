@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ôn thi Độc chất học — ĐHBK TP.HCM</title>
-<meta name="claude:search" content="Trang ôn thi cuối kỳ môn Độc chất học của trường Đại học Bách khoa TP.HCM. Người học đọc lý thuyết tám chương, làm 472 câu trắc nghiệm có giải thích, ôn 51 câu tự luận kèm dàn ý, vào phòng thi thử có bấm giờ và tra cứu từ khóa. Giao diện nền xám nhạt với các thẻ trắng bo tròn, màu nhấn xanh tím, có thanh tiến độ theo chương. Còn gọi là web ôn tập toxicology, ngân hàng câu hỏi độc chất học.">
-<meta name="description" content="Không gian ôn tập cuối kỳ môn Độc chất học: lý thuyết 8 chương, ngân hàng trắc nghiệm có giải thích, câu tự luận kèm dàn ý và phòng thi thử có bấm giờ.">
+<meta name="claude:search" content="Trang ôn thi cuối kỳ môn Độc chất học của trường Đại học Bách khoa TP.HCM. Người học đọc lý thuyết chín chương, làm 507 câu trắc nghiệm có giải thích, ôn 66 câu tự luận kèm dàn ý, vào phòng thi thử có bấm giờ và tra cứu từ khóa. Giao diện nền xám nhạt với các thẻ trắng bo tròn, màu nhấn xanh tím, có thanh tiến độ theo chương. Còn gọi là web ôn tập toxicology, ngân hàng câu hỏi độc chất học.">
+<meta name="description" content="Không gian ôn tập cuối kỳ môn Độc chất học: lý thuyết 9 chương, ngân hàng trắc nghiệm có giải thích, câu tự luận kèm dàn ý và phòng thi thử có bấm giờ.">
 <style>
 :root{
   --bg:#f6f7fb; --card:#fff; --ink:#111827; --muted:#6b7280; --line:#e5e7eb;
@@ -163,6 +163,27 @@ hr{border:0;border-top:1px solid var(--line);margin:22px 0}
 .legend div{margin:5px 0;color:#4b5563}
 .theory h3 .bdg{font-weight:700}
 .pname .bdg{margin-left:4px}
+
+/* ---------- giải đề ---------- */
+.paper{border-left:4px solid var(--brand)}
+.qcard{border-left:4px solid #e5e7eb}
+.qhead{display:flex;gap:7px;align-items:center;flex-wrap:wrap;margin-bottom:12px}
+.qn{font-size:13px;font-weight:800;letter-spacing:.06em;color:var(--brand);
+  background:var(--brand2);padding:4px 12px;border-radius:999px}
+.debai{background:#fcfcfd;border:1px solid var(--line);border-radius:12px;
+  padding:16px 18px;font-size:15.5px;line-height:1.7}
+.debai table.tb{margin:12px 0;font-size:13.5px;background:#fff}
+.barem{margin-top:14px;background:var(--warnbg);border:1px solid #fde68a;
+  border-left:4px solid #f59e0b;border-radius:12px;padding:14px 16px;font-size:14.5px}
+.barem b{font-size:12px;letter-spacing:.06em;color:var(--warn)}
+.barem ul{margin:9px 0 0;padding-left:20px}
+.barem li{margin:6px 0}
+.loigiai{margin-top:14px}
+b.lg{display:block;font-size:12px;letter-spacing:.06em;color:var(--ok);margin-bottom:10px}
+.step{border-left:3px solid #d1fae5;background:#fafffe;border-radius:0 10px 10px 0;
+  padding:12px 16px;margin:10px 0;font-size:15px;line-height:1.72}
+.step .sh{font-weight:700;color:#047857;margin-bottom:6px}
+.step table.tb{background:#fff}
 
 </style>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☣️</text></svg>">
@@ -3012,6 +3033,1012 @@ outline:[
 ]
 });
 
+// Chương 8 — Đề thi mẫu & câu tự luận dạng tình huống
+window.CHAPTERS = window.CHAPTERS || [];
+window.CHAPTERS.push({
+id: "dethi",
+name: "Đề thi mẫu & tình huống",
+short: "Dạng đề thi thật",
+theory: [
+{h:"1. Thông tin và cấu trúc đề thi thật", html:`
+<p class="exam"><b>Đề thi cuối kỳ CH4125 — ĐỘC CHẤT HỌC</b><br>
+Trường ĐH Bách khoa – ĐHQG-HCM, Khoa Kỹ thuật Hóa học<br>
+Học kỳ/năm học <b>1 · 2024–2025</b> · Ngày thi <b>23/12/2024</b> · Mã đề <b>DCH B</b><br>
+<b>Thời lượng 70 phút · Đề gồm 5 câu · 6 trang</b><br>
+Thí sinh <b>ghi đáp án trực tiếp vào phần trống ngay câu hỏi trên đề thi</b><br>
+<b>Chỉ được phép dùng tài liệu viết tay</b><br>
+Người phê duyệt: Chủ nhiệm Bộ môn Kỹ thuật Hóa hữu cơ</p>
+<p><b>Bảng cấu trúc đề:</b></p>
+<table class="tb">
+<tr><th>Câu</th><th>Chuẩn đầu ra</th><th>Chủ đề</th><th>Dạng câu hỏi</th><th>Điểm</th></tr>
+<tr><td><b>1</b></td><td>L.O.1</td><td>Đào thải rượu · tương tác rượu – paracetamol</td><td>Tình huống đời sống, 2 ý a–b</td><td>1 + 1</td></tr>
+<tr><td><b>2</b></td><td>L.O.1</td><td>LD₅₀ · đọc bảng số liệu độc tính</td><td><b>Đọc bảng số liệu</b> + quy trình thực nghiệm, 2 ý a–b</td><td>1 + 1</td></tr>
+<tr><td><b>3</b></td><td>L.O.3</td><td>Nguy cơ nghề nghiệp trong nhà máy sơn</td><td>Tình huống nghề nghiệp, phân tích theo nhóm thành phần</td><td>2</td></tr>
+<tr><td><b>4</b></td><td>L.O.3</td><td>Sơ đồ đường đi của chất độc · điểm can thiệp</td><td><b>Yêu cầu VẼ HÌNH</b> + đề xuất giải pháp, 2 ý a–b</td><td>1 + 1</td></tr>
+<tr><td><b>5</b></td><td>L.O.2</td><td>BHT thấm qua da</td><td><b>Đọc hình</b> (3 con đường qua da) + giải thích cơ chế</td><td>2</td></tr>
+</table>
+<p><b>Ba chuẩn đầu ra được kiểm tra:</b></p>
+<ul>
+<li><b>L.O.1</b> — Nguyên lý nền: khái niệm liều, LD₅₀, hấp thu – chuyển hóa – đào thải, tương tác giữa các chất.</li>
+<li><b>L.O.2</b> — Cơ chế xâm nhập và tác động ở mức tế bào, đặc biệt là <b>con đường qua da</b>.</li>
+<li><b>L.O.3</b> — Nhận diện và kiểm soát nguy cơ trong môi trường nghề nghiệp thực tế.</li>
+</ul>
+`},
+{h:"2. Phân tích dạng đề — 7 đặc điểm quyết định cách ôn", html:`
+<p class="exam"><b>① KHÔNG có câu lý thuyết suông.</b> Cả 5 câu đều là <b>tình huống</b>: đi ăn sinh nhật, bảng số liệu LD₅₀, nhà máy sơn, phòng thí nghiệm hóa, công ty mỹ phẩm dùng BHT. Không có câu nào kiểu "Hãy trình bày định nghĩa kim loại nặng". Học thuộc lòng định nghĩa mà không biết vận dụng thì không làm được bài.</p>
+<p class="exam"><b>② Chấm THEO Ý — mỗi gạch đầu dòng là một điểm thành phần.</b> Nhìn barem câu 2b: sáu gạch đầu dòng cho 1 điểm (loài sử dụng, yêu cầu động vật, con đường đưa hóa chất và số lần, thời gian quan sát, xử lý xác động vật, cách xác định LD₅₀). Viết dài mà thiếu ý vẫn mất điểm; viết ngắn mà đủ ý vẫn trọn điểm.<br>
+<b>→ Chiến thuật: gạch đầu dòng, mỗi ý một dòng, không viết văn xuôi dài.</b></p>
+<p class="exam"><b>③ Có BẢNG SỐ LIỆU phải đọc và giải thích.</b> Câu 2 cho bảng LD₅₀ của 3 hóa chất, trên 2 loài, theo 3 đường phơi nhiễm, rồi hỏi "vì sao cùng một chất Chlordane lại cho hai giá trị LD₅₀ khác nhau". Phải biết <b>so sánh theo hàng và theo cột</b>, rút ra quy luật.</p>
+<p class="exam"><b>④ Có HÌNH phải đọc.</b> Câu 5 cho hình 3 con đường thấm qua da kèm chú thích tiếng Anh – tiếng Việt, yêu cầu dựa vào hình để giải thích. Phải thuộc tên ba con đường bằng <b>cả hai thứ tiếng</b>.</p>
+<p class="exam"><b>⑤ Có câu yêu cầu TỰ VẼ HÌNH.</b> Câu 4a ghi rõ "thí sinh cần vẽ hình" và barem ghi "trình bày sơ đồ theo slide". Phải tập vẽ trước ở nhà cho quen, vào phòng thi không nghĩ ra được.</p>
+<p class="exam"><b>⑥ Luôn hỏi "ĐỀ XUẤT GIẢI PHÁP".</b> Câu 1b, 3, 4b đều yêu cầu đưa ra biện pháp cụ thể, có ví dụ. Không được dừng ở mô tả tác hại.</p>
+<p class="exam"><b>⑦ ĐƯỢC DÙNG TÀI LIỆU VIẾT TAY.</b> Đây là lợi thế lớn — nhưng chỉ có tác dụng nếu tài liệu được tổ chức tốt. Chép lại nguyên slide thì vào phòng thi lật không kịp.</p>
+<p><b>Gợi ý chuẩn bị tài liệu viết tay:</b></p>
+<ul>
+<li>Một trang <b>bảng số liệu</b>: PTWI, giới hạn kim loại trong mỹ phẩm, thang AQI, nồng độ O₂ an toàn, MCI/MI, quy tắc 500 Da và Log P 1–3.</li>
+<li>Một trang <b>sơ đồ</b>: đường đi chất độc vào cơ thể, ba con đường qua da, phân loại độc chất thực phẩm, 5 cơ chế độc kim loại nặng.</li>
+<li>Một trang <b>khung trả lời mẫu</b> cho ba dạng câu hay gặp (xem mục 4 bên dưới).</li>
+<li>Một trang <b>đối chiếu Anh – Việt</b> các thuật ngữ hay xuất hiện trong hình: intracellular, intercellular, follicular, stratum corneum, LD₅₀, VOC, leave-on, rinse-off…</li>
+</ul>
+`},
+{h:"3. Sơ đồ đường đi của chất độc vào cơ thể (phải vẽ được)", html:`
+<p>Đây là hình bắt buộc cho câu 4a. Vẽ theo chuỗi, mỗi khối một ô vuông, nối bằng mũi tên.</p>
+<div class="formula" style="font-size:15px;text-align:left;line-height:2.1">
+NGUỒN PHÁT SINH (hóa chất trong PTN, nhà máy, thực phẩm)<br>
+↓<br>
+<b>① PHƠI NHIỄM</b> — chất độc có mặt trong môi trường quanh người<br>
+↓<br>
+<b>② HẤP THU</b> — hô hấp · qua da và niêm mạc · tiêu hóa · (tiêm chích)<br>
+↓<br>
+<b>PHÂN BỐ</b> — theo máu tới các mô (dạng tự do ↔ dạng gắn protein)<br>
+↓ ↘<br>
+<b>CHUYỂN HÓA</b> (gan: pha 1 oxy hóa khử → pha 2 liên hợp) &nbsp;&nbsp; <b>TÍCH LŨY</b> ở mô đích → <b>TÁC ĐỘNG ĐỘC</b><br>
+↓<br>
+<b>③ BÀI TIẾT</b> — thận/nước tiểu · mật–phân · phổi/hơi thở · mồ hôi · sữa · tóc, móng
+</div>
+<p class="exam"><b>BA ĐIỂM CAN THIỆP (đây mới là phần ăn điểm — barem ghi rõ "có thể can thiệp vào phơi nhiễm, đường đi vào cơ thể và bài tiết"):</b></p>
+<table class="tb">
+<tr><th>Giai đoạn</th><th>Nguyên tắc</th><th>Giải pháp cụ thể trong phòng thí nghiệm</th></tr>
+<tr><td><b>① Can thiệp vào PHƠI NHIỄM</b><br><i>(hiệu quả nhất — cắt từ gốc)</i></td><td>Giảm hoặc loại bỏ chất độc trong môi trường trước khi nó tới người</td><td><b>Tủ hút (fume hood)</b>, <b>quạt hút cục bộ</b>, <b>mở cửa thông thoáng</b>, thông gió chung; kín hóa thao tác; <b>thay thế</b> hóa chất ít độc hơn (heptan thay n-hexan); dùng <b>lượng tối thiểu</b>; đậy nắp chai ngay; không san chiết vào chai nước; lưu trữ trong tủ chống cháy, dán nhãn GHS, có SDS</td></tr>
+<tr><td><b>② Can thiệp vào ĐƯỜNG VÀO CƠ THỂ</b><br><i>(chặn cửa ngõ hấp thu)</i></td><td>Bảo vệ từng cửa ngõ: hô hấp – da – mắt – tiêu hóa</td><td><b>Hô hấp</b>: khẩu trang/mặt nạ có <b>phin lọc hơi hữu cơ</b> (không dùng khẩu trang y tế). <b>Da</b>: găng tay <b>đúng vật liệu</b> theo bảng breakthrough time, áo blouse dài tay, giày kín. <b>Mắt</b>: kính bảo hộ kín. <b>Tiêu hóa</b>: không ăn uống, không nhai kẹo cao su trong PTN, rửa tay trước khi ra khỏi phòng</td></tr>
+<tr><td><b>③ Can thiệp vào BÀI TIẾT</b><br><i>(tăng tốc loại chất đã vào cơ thể)</i></td><td>Tăng cường các đường đào thải tự nhiên</td><td><b>Tiết niệu</b>: uống nhiều nước. <b>Hô hấp</b>: ra chỗ thoáng, hít thở sâu. <b>Mồ hôi</b>: vận động nhẹ ngoài trời. Bổ sung: ăn đủ chất chống oxy hóa và protein để gan đủ nguyên liệu liên hợp pha 2; <b>không uống rượu</b> vì cạnh tranh CYP2E1</td></tr>
+</table>
+<p><b>Mẹo trình bày:</b> vẽ sơ đồ xong, <b>khoanh tròn và đánh số ①②③ ngay trên hình</b> tại ba vị trí can thiệp, rồi viết giải pháp bên dưới. Giám khảo nhìn là thấy ngay ý, dễ cho điểm.</p>
+`},
+{h:"4. Ba khung trả lời mẫu cho ba dạng câu hay gặp", html:`
+<p class="exam"><b>DẠNG A — "Phân tích nguy cơ độc hại khi làm việc tại [cơ sở X]" (như câu 3)</b></p>
+<p>Barem chấm theo <b>từng nhóm thành phần hóa chất</b>, mỗi nhóm phải có đủ 3 phần. Lập bảng cho nhanh và không sót:</p>
+<table class="tb">
+<tr><th>Nhóm thành phần</th><th>Chất đại diện</th><th>Đường phơi nhiễm</th><th>Hệ cơ quan bị tác động</th><th>Triệu chứng lâm sàng</th></tr>
+<tr><td>Dung môi / VOC</td><td>…</td><td>…</td><td>…</td><td>…</td></tr>
+<tr><td>Kim loại nặng</td><td>…</td><td>…</td><td>…</td><td>…</td></tr>
+<tr><td>Bụi</td><td>…</td><td>…</td><td>…</td><td>…</td></tr>
+<tr><td>Phụ gia</td><td>…</td><td>…</td><td>…</td><td>…</td></tr>
+</table>
+<p>Kết bài bằng <b>một câu về biện pháp kiểm soát</b> theo thứ bậc: thay thế → kỹ thuật → hành chính → PPE. Đây là ý thường được cộng điểm dù đề không hỏi.</p>
+<p class="exam"><b>DẠNG B — "Dựa vào bảng số liệu, hãy giải thích…" (như câu 2a)</b></p>
+<p>Trả lời theo đúng bốn bước:</p>
+<ol>
+<li><b>Giải thích ký hiệu</b> — viết tắt của chữ gì, đơn vị là gì.</li>
+<li><b>Nêu ý nghĩa</b> — chỉ số này dùng để làm gì, giá trị lớn/nhỏ nghĩa là sao.</li>
+<li><b>Đọc số liệu cụ thể trong bảng</b> — trích đúng con số của đề, so sánh theo hàng và theo cột.</li>
+<li><b>Rút ra quy luật và giải thích nguyên nhân</b> — khác nhau do đường phơi nhiễm, do loài, do giới tính.</li>
+</ol>
+<p class="exam"><b>DẠNG C — "Dựa vào hình, hãy giải thích cơ chế…" (như câu 5)</b></p>
+<ol>
+<li><b>Gọi tên đúng cơ chế/con đường</b> theo chú thích trên hình (dùng cả tên tiếng Anh).</li>
+<li><b>Nêu tính chất lý hóa của chất</b> — khối lượng phân tử, Log P, mức ion hóa, liên kết hydro.</li>
+<li><b>Nêu cấu trúc của hàng rào sinh học</b> — lớp sừng, màng lipid kép, mô hình gạch và vữa.</li>
+<li><b>Ghép hai yếu tố trên lại để kết luận</b> con đường đi và hệ quả (tác động cục bộ hay toàn thân).</li>
+</ol>
+`},
+{h:"5. Chiến thuật 70 phút trong phòng thi", html:`
+<p><b>Phân bổ thời gian:</b> 5 câu, 10 ý nhỏ, 10 điểm → trung bình <b>7 phút cho mỗi ý 1 điểm</b>, tức <b>14 phút một câu</b>. Chừa <b>5 phút cuối</b> để rà lại.</p>
+<table class="tb">
+<tr><th>Thời điểm</th><th>Việc cần làm</th></tr>
+<tr><td><b>Phút 0–3</b></td><td>Đọc lướt cả 5 câu, đánh dấu câu nào mình chắc nhất. <b>Làm câu chắc nhất trước</b>, không nhất thiết theo thứ tự.</td></tr>
+<tr><td><b>Phút 3–65</b></td><td>Mỗi câu: gạch nhanh các ý chính ra lề trước khi viết vào ô trả lời. Viết dạng <b>gạch đầu dòng</b>, mỗi ý một dòng.</td></tr>
+<tr><td><b>Phút 65–70</b></td><td>Rà lại: có câu nào bỏ trống ý không, có câu nào quên phần "đề xuất giải pháp" không, hình đã ghi chú thích đầy đủ chưa.</td></tr>
+</table>
+<p class="exam"><b>Năm lỗi làm mất điểm oan:</b><br>
+① <b>Viết văn xuôi dài</b> thay vì gạch đầu dòng — giám khảo khó tìm ý, dễ sót.<br>
+② <b>Trả lời thiếu một ý nhỏ</b> — ví dụ câu 2b có 6 ý, nhớ 4 ý là mất gần nửa điểm. Đọc kỹ xem đề hỏi mấy việc.<br>
+③ <b>Chỉ nêu tác hại mà quên đề xuất giải pháp</b> — gần như câu nào cũng có phần này.<br>
+④ <b>Vẽ hình không ghi chú thích</b> — hình không chú thích gần như không được tính điểm.<br>
+⑤ <b>Không trích số liệu cụ thể của đề</b> khi được cho bảng — nói chung chung sẽ bị trừ.</p>
+<p><b>Vì đề ghi đáp án trực tiếp lên đề thi:</b> khoảng trống có hạn, nên viết chữ vừa phải, gạch đầu dòng ngắn gọn. Nếu thiếu chỗ thì ghi rõ "xem tiếp mặt sau" và đánh số câu lại cho khớp.</p>
+`}
+],
+mcq: [
+{q:"[Đề 2024] LD₅₀ là viết tắt của cụm từ nào?",o:["Lethal Dose 50% — liều gây chết 50% số động vật thí nghiệm","Low Dose 50 — liều thấp 50 mg","Lethal Degree 50 — mức độ chết 50","Limit Dose 50 — giới hạn liều 50"],a:0,e:"LD₅₀ là liều gây chết 50% số động vật thí nghiệm khi đưa vào cơ thể một lần, đơn vị mg/kg thể trọng. Giá trị càng nhỏ thì chất càng độc."},
+{q:"[Đề 2024] Ý nghĩa của giá trị LD₅₀ là gì?",o:["Xác định độc tính mạn tính","Xác định và so sánh độc tính CẤP tính; giá trị càng nhỏ chất càng độc","Xác định liều điều trị","Xác định khả năng gây ung thư"],a:1,e:"LD₅₀ đặc trưng cho nhiễm độc cấp tính vì chỉ đưa chất vào cơ thể MỘT lần rồi theo dõi. Không dùng LD₅₀ để đánh giá độc mạn tính hay gây ung thư."},
+{q:"[Đề 2024] Vì sao cùng một chất Chlordane trong bảng lại cho hai giá trị LD₅₀ khác nhau (335 và 840 mg/kg)?",o:["Do sai số thí nghiệm","Do CON ĐƯỜNG đưa hóa chất vào cơ thể khác nhau (uống so với qua da)","Do nhiệt độ phòng thí nghiệm","Do chất bị phân hủy"],a:1,e:"Đây chính là ý mà barem yêu cầu: 'Giá trị khác nhau do con đường đưa hóa chất vào cơ thể khác nhau'. Qua da hấp thu kém hơn đường uống nên cần liều cao hơn mới gây chết 50%."},
+{q:"Trong bảng LD₅₀ của đề thi, N-methyl-N-(1-naphthyl) fluoroacetamide ở chuột cống có LD₅₀ đường uống 115 mg/kg, còn chuột bạch là 371 mg/kg. Điều này cho thấy:",o:["Độc tính phụ thuộc LOÀI — chuột cống nhạy cảm hơn chuột bạch với chất này","Chuột bạch khỏe hơn nên sống lâu hơn","Số liệu bị nhầm","Đường uống không đáng tin"],a:0,e:"Loài là yếu tố CHỦ QUAN ảnh hưởng độc tính, do khác biệt về enzyme chuyển hóa. Đây là lý do phải ghi rõ loài khi công bố LD₅₀."},
+{q:"Theo bảng trong đề thi, với N-methyl-N-(1-naphthyl) fluoroacetamide trên chuột cống, thứ tự LD₅₀ từ nhỏ tới lớn là:",o:["Tiêm dưới da (78) < Uống (115) < Da (300)","Da < Uống < Tiêm dưới da","Uống < Da < Tiêm dưới da","Ba đường bằng nhau"],a:0,e:"LD₅₀ càng nhỏ thì đường đó càng nguy hiểm. Tiêm dưới da đưa chất thẳng vào cơ thể nên độc nhất; qua da hấp thu kém nhất nên LD₅₀ lớn nhất."},
+{q:"[Đề 2024 — câu 2b] Khi xác định LD₅₀ bằng thực nghiệm, hóa chất được đưa vào cơ thể động vật mấy lần?",o:["MỘT lần duy nhất (liều đơn)","Hằng ngày trong 14 ngày","Hai lần cách nhau 1 tuần","Liên tục trong 90 ngày"],a:0,e:"LD₅₀ đánh giá độc CẤP nên chỉ dùng liều đơn. Nếu cho lặp lại hằng ngày thì đó là nghiên cứu độc tính bán trường diễn hoặc trường diễn."},
+{q:"Thời gian theo dõi động vật tiêu chuẩn sau khi cho liều trong thí nghiệm xác định LD₅₀ là:",o:["24 giờ","48 giờ","14 ngày","90 ngày"],a:2,e:"Theo dõi sát những giờ đầu rồi hằng ngày trong 14 ngày, ghi nhận triệu chứng, thời điểm chết và cân nặng."},
+{q:"Yêu cầu nào KHÔNG đúng đối với động vật dùng trong thí nghiệm xác định LD₅₀?",o:["Khỏe mạnh, cùng dòng, cân nặng đồng đều","Được nuôi thích nghi trước khi thí nghiệm","Chia ngẫu nhiên thành các lô, có lô chứng","Chọn con yếu nhất để thấy rõ tác dụng độc"],a:3,e:"Chọn con yếu làm sai lệch kết quả. Nguyên tắc là đồng nhất hóa động vật để khác biệt duy nhất giữa các lô là mức liều."},
+{q:"Sau khi động vật chết trong thí nghiệm LD₅₀, bước tiếp theo theo barem là:",o:["Mổ khám đại thể quan sát tổn thương cơ quan, có thể làm mô bệnh học, rồi xử lý xác theo quy định","Chôn ngay không cần kiểm tra","Cân rồi bỏ","Để lại phòng thí nghiệm"],a:0,e:"Barem câu 2b ghi rõ 'Trình bày được cách xử lý xác động vật' — mổ khám tử thi cho biết cơ quan đích bị tổn thương."},
+{q:"Phương pháp toán học thường dùng để tính giá trị LD₅₀ từ số liệu thực nghiệm là:",o:["Litchfield–Wilcoxon, probit, Karber","Hồi quy tuyến tính đơn giản","Phép thử t-Student","Phân tích phương sai ANOVA"],a:0,e:"Lập bảng liều – tỷ lệ chết, dựng đường cong liều–đáp ứng rồi nội suy ra liều làm chết 50% bằng các phương pháp trên."},
+{q:"[Đề 2024 — câu 1a] Rượu (ethanol) được đào thải nguyên dạng qua những đường nào?",o:["Chỉ qua gan","Qua đường HÔ HẤP và đường TIẾT NIỆU","Chỉ qua phân","Qua tóc và móng"],a:1,e:"Barem ghi: 'Rượu là dung môi dễ bay hơi, đào thải qua đường hô hấp và đường tiết niệu'. Đây cũng là cơ sở của máy đo nồng độ cồn hơi thở."},
+{q:"Biện pháp nào giúp tăng đào thải rượu qua đường HÔ HẤP theo barem của đề?",o:["Uống thật nhiều nước","Nói chuyện, hít thở sâu","Ăn nhiều đồ ngọt","Nằm im trong phòng kín"],a:1,e:"Barem ghi: 'Có thể tăng cường đào thải qua đường hô hấp: nói chuyện, hít thở sâu'. Tăng thông khí làm tăng lượng ethanol bay hơi ra ngoài."},
+{q:"Biện pháp nào giúp tăng đào thải rượu qua đường TIẾT NIỆU theo barem của đề?",o:["Tăng cường uống nước","Uống thêm bia","Ăn mặn","Tắm nước lạnh"],a:0,e:"Barem ghi: 'Có thể tăng cường qua đường tiết niệu: tăng cường uống nước'."},
+{q:"[Đề 2024 — câu 1b] Vì sao uống rượu rồi uống paracetamol lại nguy hiểm?",o:["Paracetamol làm tăng nồng độ cồn trong máu","Cả hai đều gây tổn hại gan, dùng cùng lúc gây tác dụng hiệp lực làm tổn thương gan mạnh hơn","Paracetamol làm rượu bay hơi nhanh hơn","Không có tương tác gì"],a:1,e:"Barem ghi: 'việc uống rượu → tổn hại gan; uống paracetamol → tổn hại gan; uống cùng 1 lúc → đồng vận/hiệp đồng tác hại gan mạnh mẽ hơn'."},
+{q:"Cơ chế phân tử của tương tác rượu – paracetamol là gì?",o:["Rượu cảm ứng CYP2E1 làm tăng tạo NAPQI, đồng thời làm cạn kiệt glutathione","Rượu trung hòa paracetamol","Paracetamol ức chế alcohol dehydrogenase","Cả hai cạnh tranh hấp thu ở ruột"],a:0,e:"NAPQI là chất chuyển hóa độc của paracetamol, bình thường được glutathione trung hòa. Rượu vừa làm tăng tạo NAPQI vừa làm hết glutathione nên gan tổn thương nặng."},
+{q:"Theo barem câu 1b, lời khuyên dành cho bạn T khi bị đau đầu sau uống rượu là:",o:["Uống paracetamol liều gấp đôi","Nên uống nước trắng, không dùng paracetamol lúc này","Uống thêm rượu cho giã","Uống kháng sinh"],a:1,e:"Barem ghi 'Nên uống nước trắng'. Bù nước giúp giảm đau đầu do mất nước và tăng đào thải qua tiết niệu, tránh được tương tác gan."},
+{q:"[Đề 2024 — câu 4a] Ba giai đoạn có thể can thiệp để giảm lượng chất độc xâm nhập cơ thể theo barem là:",o:["Phơi nhiễm, đường đi vào cơ thể, và bài tiết","Hấp thu, phân bố, chuyển hóa","Nguồn, môi trường, con người","Trước, trong và sau giờ làm việc"],a:0,e:"Barem ghi rõ: 'có thể can thiệp vào phơi nhiễm, đường đi vào cơ thể và bài tiết'."},
+{q:"Theo barem câu 4b, giải pháp can thiệp ở giai đoạn PHƠI NHIỄM trong phòng thí nghiệm gồm:",o:["Kỹ thuật: tủ hút, quạt hút, mở cửa thông thoáng","Uống nhiều nước","Đeo găng tay","Vận động tăng tiết mồ hôi"],a:0,e:"Barem ghi: 'phơi nhiễm: kỹ thuật ví dụ tủ hút, quạt hút, mở cửa thông thoáng'. Đây là can thiệp hiệu quả nhất vì cắt từ gốc."},
+{q:"Theo barem câu 4b, giải pháp can thiệp ở giai đoạn ĐƯỜNG VÀO CƠ THỂ là:",o:["Bảo vệ cơ quan hô hấp, da và mắt","Tăng uống nước","Mở cửa sổ","Thay hóa chất khác"],a:0,e:"Barem ghi: 'Đường vào cơ thể bảo vệ cơ quan hô hấp/ da/ mắt' — tức dùng mặt nạ phin lọc, găng tay đúng vật liệu, kính bảo hộ."},
+{q:"Theo barem câu 4b, giải pháp can thiệp ở giai đoạn BÀI TIẾT là:",o:["Hô hấp, tiết niệu, và vận động ngoài trời để tăng tiết mồ hôi","Uống thuốc giải độc","Truyền dịch","Lọc máu"],a:0,e:"Barem ghi: 'Bài tiết: hô hấp/ tiết niệu/ có thể vận động ngoài tăng tiết mồ hôi'."},
+{q:"[Đề 2024 — câu 5] Theo đáp án của đề, BHT trong dầu dưỡng da đi vào da chủ yếu bằng con đường nào?",o:["Con đường nội bào (intracellular)","Con đường qua nang lông (follicular)","Qua tuyến mồ hôi","Qua mao mạch trực tiếp"],a:0,e:"Barem ghi: 'Trình bày chất này đi qua da bằng con đường nội bào'. Lý do: BHT rất thân dầu, màng tế bào là lớp lipid kép nên chất thân dầu hòa tan và đi xuyên qua được."},
+{q:"Theo chú thích hình 2.2 trong đề thi, 'Intercellular' được dịch là:",o:["Con đường nội bào","Con đường gian bào","Con đường qua nang lông","Lớp sừng"],a:1,e:"Chú thích đề: Intracellular = con đường nội bào; Intercellular = con đường gian bào; Follicular = con đường qua nang lông."},
+{q:"Theo chú thích hình 2.2 trong đề thi, 'Follicular' được dịch là:",o:["Con đường nội bào","Con đường gian bào","Con đường qua nang lông","Con đường qua mạch máu"],a:2,e:"Cần thuộc cả ba thuật ngữ tiếng Anh vì đề cho hình bằng tiếng Anh kèm chú thích."},
+{q:"Trong hình 2.2 của đề, 'Close-up of penetration pathways through SC' nghĩa là gì, SC viết tắt của gì?",o:["Hình phóng to con đường thấm nhập; SC = Stratum Corneum (lớp sừng)","Hình cắt ngang; SC = Skin Cell","Sơ đồ mạch máu; SC = Subcutaneous","Ảnh hiển vi; SC = Sweat Canal"],a:0,e:"Chú thích đề ghi 'Close-up of penetration pathways through SC: Hình phóng to con đường thấm nhập'. SC là lớp sừng — hàng rào chính của da."},
+{q:"Tính chất nào của BHT khiến nó thấm được qua da?",o:["Khối lượng phân tử 220 Da (dưới ngưỡng 500 Da) và rất thân dầu","Khối lượng phân tử rất lớn","Mang điện tích âm mạnh","Tan hoàn toàn trong nước"],a:0,e:"BHT là phenol có hai nhóm tert-butyl, MW khoảng 220 Da, Log P rất cao, không ion hóa ở pH da — thỏa quy tắc 500 Dalton nên thấm được."},
+{q:"[Đề 2024 — câu 3] Nhóm thành phần nào trong sơn gây nguy cơ bệnh bụi phổi silic cho công nhân?",o:["Dung môi toluene, xylene","Bột độn chứa silica và talc","Chất tạo màng alkyd resin","Chất chống UV"],a:1,e:"Bột độn gồm calcium carbonate, silica và talc. Silica tinh thể gây silicosis (IARC nhóm 1); talc có thể lẫn amiăng."},
+{q:"Thành phần nào trong sơn là nguồn gây hội chứng psycho-organic (painter's syndrome)?",o:["Bột màu oxit sắt","Dung môi hữu cơ dễ bay hơi: toluene, xylene, naphtha","Calcium carbonate","Titanium dioxide"],a:1,e:"Phơi nhiễm mạn với hỗn hợp dung môi sơn gây bệnh não do dung môi: giảm trí nhớ, kém tập trung, thay đổi nhân cách, trầm cảm."},
+{q:"Trong nhà máy sơn, nhựa polyurethan (PU resin) gây nguy cơ sức khỏe đặc trưng nào?",o:["Hen nghề nghiệp do isocyanat","Thiếu máu do chì","Sỏi thận","Methemoglobin"],a:0,e:"Chất đóng rắn isocyanat trong hệ PU là tác nhân gây hen nghề nghiệp và viêm phổi quá mẫn hàng đầu trong ngành sơn."},
+{q:"Nhựa epoxy trong sơn kết hợp chất đóng rắn amin gây nguy cơ nào ở công nhân?",o:["Viêm da tiếp xúc dị ứng","Ngộ độc cyanid","Bệnh Minamata","Sốt khói kim loại"],a:0,e:"Epoxy và amin đóng rắn là nhóm gây mẫn cảm da mạnh; biểu hiện là chàm tay mạn tính ở thợ sơn."},
+{q:"Bột màu trong sơn có thể chứa kim loại nặng nào gây nguy cơ ung thư?",o:["Chì cromat, cadmi sulfid, hợp chất crom","Magie oxit","Natri clorid","Calci carbonat"],a:0,e:"Chì cromat cho màu vàng cam, cadmi sulfid cho màu đỏ vàng. Cd và Cr(VI) đều thuộc IARC nhóm 1."},
+{q:"Khi trả lời câu hỏi dạng 'phân tích nguy cơ tại nhà máy', theo barem cần trình bày mấy phần cho mỗi nhóm thành phần?",o:["Chỉ cần kể tên chất","Hệ cơ quan bị tác động xấu VÀ triệu chứng lâm sàng","Chỉ cần nêu triệu chứng","Chỉ cần nêu biện pháp"],a:1,e:"Barem câu 3 lặp lại cấu trúc này cho cả 4 nhóm: 'các hệ cơ quan bị tác động xấu, triệu chứng lâm sàng'. Thiếu một trong hai là mất ý."},
+{q:"Đề thi Độc chất học CH4125 năm 2024–2025 có thời lượng và số câu là:",o:["70 phút, 5 câu tự luận","90 phút, 10 câu","60 phút, 4 câu","120 phút, 8 câu"],a:0,e:"Mã đề DCH B, thi ngày 23/12/2024, 70 phút, 5 câu, 6 trang, ghi đáp án trực tiếp lên đề thi."},
+{q:"Theo quy định ghi trên đề thi CH4125, thí sinh được phép dùng tài liệu gì?",o:["Không được dùng tài liệu","Chỉ được phép dùng tài liệu VIẾT TAY","Được dùng mọi tài liệu in","Được dùng máy tính xách tay"],a:1,e:"Đề ghi rõ 'Chỉ được phép dùng tài liệu viết tay' — nên cần chuẩn bị tài liệu tự viết, tổ chức theo bảng và sơ đồ để tra nhanh."},
+{q:"Đặc điểm nổi bật nhất của dạng đề thi Độc chất học này là gì?",o:["Toàn bộ là câu tình huống ứng dụng, không có câu trình bày lý thuyết suông","Toàn bộ là câu trắc nghiệm","Chỉ hỏi định nghĩa","Chỉ tính toán số học"],a:0,e:"Cả 5 câu đều đặt trong bối cảnh thực tế: bữa tiệc sinh nhật, bảng số liệu LD₅₀, nhà máy sơn, phòng thí nghiệm, công ty mỹ phẩm."},
+{q:"Cách trình bày nào phù hợp nhất với barem chấm theo ý của đề thi này?",o:["Viết văn xuôi liền mạch thật dài","Gạch đầu dòng, mỗi ý một dòng, ngắn gọn và đủ ý","Chỉ vẽ hình không viết chữ","Chép nguyên slide"],a:1,e:"Barem liệt kê từng gạch đầu dòng là một ý ăn điểm. Viết dài mà thiếu ý vẫn mất điểm; gạch đầu dòng giúp giám khảo dễ tìm ý."}
+],
+essay: [
+{q:"[ĐỀ THI 2024 — Câu 1, L.O.1] Bạn T đi ăn sinh nhật và uống bia trong buổi tiệc.\na) Hãy trình bày phương pháp giúp bạn T tăng đào thải bia rượu ra khỏi cơ thể? (1 điểm)\nb) Bạn T bị đau đầu sau khi về nhà và đã uống paracetamol. Em hãy nhận xét về hành động này và đề xuất giải pháp phù hợp. (1 điểm)",
+outline:[
+"<b>Ý a — Đào thải rượu (barem 3 ý):</b>",
+"<b>① Nêu bản chất:</b> Rượu (ethanol) là <b>dung môi hữu cơ dễ bay hơi</b>, tan tốt trong nước, nên ngoài con đường chuyển hóa ở gan còn được <b>đào thải nguyên dạng qua đường HÔ HẤP và đường TIẾT NIỆU</b>.",
+"<b>② Tăng đào thải qua đường hô hấp:</b> <b>nói chuyện, hít thở sâu</b>, ra nơi thoáng khí, tăng thông khí phổi. Đây cũng là cơ sở của máy đo nồng độ cồn qua hơi thở.",
+"<b>③ Tăng đào thải qua đường tiết niệu:</b> <b>uống nhiều nước</b> để tăng lượng nước tiểu kéo theo ethanol ra ngoài.",
+"<b>Bổ sung lấy thêm điểm:</b> vận động nhẹ làm tăng tiết mồ hôi (một đường thải phụ); không có thuốc 'giải rượu' nào thực sự rút ngắn được thời gian, vì khoảng 90% ethanol chuyển hóa ở gan qua ADH và ALDH với <b>tốc độ gần như cố định</b>, không tăng tốc được — các biện pháp trên chỉ tác động lên phần đào thải nguyên dạng.",
+"<b>Ý b — Nhận xét hành động uống paracetamol (barem 4 ý):</b>",
+"<b>① Uống rượu → tổn hại gan.</b> Ethanol chuyển hóa qua gan, sinh acetaldehyd độc và gây stress oxy hóa.",
+"<b>② Uống paracetamol → tổn hại gan.</b> Khoảng 5–10% paracetamol được CYP2E1 chuyển thành <b>NAPQI</b> là chất độc với tế bào gan, bình thường được <b>glutathione</b> trung hòa.",
+"<b>③ Dùng cùng lúc → tác dụng HIỆP LỰC (đồng vận), tổn hại gan mạnh hơn nhiều.</b> Cơ chế: rượu <b>cảm ứng CYP2E1</b> làm tăng tạo NAPQI, đồng thời <b>làm cạn kiệt glutathione</b> — mất luôn cơ chế bảo vệ. Hậu quả có thể là hoại tử gan cấp dù liều paracetamol vẫn trong khoảng điều trị.",
+"<b>④ Giải pháp đề xuất:</b> <b>Nên uống nước trắng</b>, nghỉ ngơi, bù nước và điện giải vì đau đầu sau uống rượu phần lớn do mất nước. <b>Không uống paracetamol</b> khi vừa uống rượu; nếu bắt buộc dùng thuốc giảm đau thì hỏi ý kiến dược sĩ, dùng liều thấp nhất và cách xa thời điểm uống rượu. Theo dõi dấu hiệu tổn thương gan (vàng da, đau hạ sườn phải, buồn nôn kéo dài) để đi khám kịp thời.",
+"<b>Liên hệ lý thuyết nên nêu:</b> đây là ví dụ của <b>tác dụng hiệp lực</b> trong tương tác chất độc — tác dụng phối hợp lớn hơn tổng tác dụng riêng lẻ; phân biệt với cộng lực, tăng cường và đối kháng."
+]},
+{q:"[ĐỀ THI 2024 — Câu 2, L.O.1] Cho bảng số liệu độc tính (Bảng 1.1) của N-methyl-N-(1-naphthyl) fluoroacetamide, Chlordane và Endrin trên chuột bạch và chuột cống theo các đường uống, qua da và tiêm dưới da.\na) LD₅₀ là viết tắt của chữ gì? Ý nghĩa của giá trị LD₅₀? Hãy giải thích vì sao cùng một chất Chlordane lại cho hai giá trị LD₅₀ khác nhau (335 và 840 mg/kg)? (1 điểm)\nb) Hãy nêu ngắn gọn cách xác định giá trị LD₅₀ bằng thực nghiệm. (1 điểm)",
+outline:[
+"<b>Ý a — trả lời theo đúng 4 bước của dạng câu đọc bảng:</b>",
+"<b>① Giải thích ký hiệu:</b> LD₅₀ viết tắt của <b>Lethal Dose 50%</b> — liều gây chết 50%. Đơn vị <b>mg/kg thể trọng</b>.",
+"<b>② Ý nghĩa:</b> là liều làm chết <b>50% số động vật thí nghiệm</b> khi đưa vào cơ thể <b>một lần</b>. <b>Giá trị càng nhỏ thì chất càng độc.</b> Dùng để <b>xác định và so sánh độc tính CẤP tính</b> giữa các chất, không dùng cho độc mạn tính.",
+"<b>③ Đọc số liệu cụ thể của bảng:</b> Chlordane trên chuột cống đực có LD₅₀ <b>đường uống 335 mg/kg</b> và <b>qua da 840 mg/kg</b>.",
+"<b>④ Giải thích nguyên nhân:</b> Hai giá trị khác nhau vì <b>con đường đưa hóa chất vào cơ thể khác nhau</b>. Đường uống hấp thu ở ruột non với diện tích lớn nên lượng chất vào máu nhiều; <b>qua da bị lớp sừng cản lại</b> nên hấp thu kém hơn, cần liều cao gấp khoảng 2,5 lần mới gây chết 50%. Nói cách khác, <b>cùng một chất nhưng độc tính thay đổi theo đường phơi nhiễm</b> — đường dùng là một <b>yếu tố khách quan</b> ảnh hưởng độc tính.",
+"<b>Phân tích thêm cả bảng để lấy trọn điểm:</b> Với N-methyl-N-(1-naphthyl) fluoroacetamide, trên <b>chuột cống</b> LD₅₀ là uống 115 – da 300 – tiêm dưới da 78; trên <b>chuột bạch</b> là uống 371 – da 402 – tiêm dưới da 250. Rút ra <b>hai quy luật</b>: ① theo đường dùng, độc tính giảm dần <b>tiêm dưới da > uống > qua da</b> (LD₅₀ tăng dần); ② theo loài, <b>chuột cống nhạy cảm hơn chuột bạch</b> với cùng một chất và cùng đường dùng — loài là <b>yếu tố chủ quan</b> ảnh hưởng độc tính. Vì vậy khi công bố LD₅₀ bắt buộc ghi rõ loài, giới tính và đường dùng.",
+"<b>Ý b — Cách xác định LD₅₀ bằng thực nghiệm (barem đúng 6 ý, viết gạch đầu dòng):</b>",
+"<b>① Loài sử dụng:</b> động vật gặm nhấm là chủ yếu — <b>chuột nhắt trắng, chuột cống</b>; có thể dùng thỏ với đường qua da. Ghi rõ dòng và nguồn gốc động vật.",
+"<b>② Yêu cầu đối với động vật thí nghiệm:</b> khỏe mạnh, <b>cùng dòng, cùng giới hoặc tách riêng theo giới, cùng lứa tuổi</b>, cân nặng đồng đều (chênh lệch trong khoảng cho phép); được <b>nuôi thích nghi</b> với điều kiện chuồng trại trước khi thí nghiệm; nhịn ăn trước khi cho uống; <b>chia ngẫu nhiên thành các lô</b>, mỗi lô đủ số con, có <b>lô chứng</b>.",
+"<b>③ Con đường đưa hóa chất và số lần:</b> chọn đường phù hợp mục tiêu nghiên cứu — <b>uống qua kim cong (gavage), qua da, tiêm dưới da</b>; <b>đưa vào cơ thể MỘT lần duy nhất (liều đơn)</b>; mỗi lô một mức liều, các mức liều tăng dần theo cấp số nhân để bao phủ vùng từ không chết đến chết hết.",
+"<b>④ Thời gian tiến hành quan sát:</b> theo dõi liên tục trong những giờ đầu, sau đó hằng ngày trong <b>14 ngày</b>; ghi nhận triệu chứng nhiễm độc, thời điểm chết và biến động cân nặng.",
+"<b>⑤ Cách xử lý xác động vật:</b> <b>mổ khám đại thể (autopsy)</b> quan sát tổn thương các cơ quan, lấy mẫu làm <b>mô bệnh học</b> nếu cần để xác định cơ quan đích; xác động vật được xử lý theo quy định về chất thải sinh học.",
+"<b>⑥ Cách xác định giá trị LD₅₀:</b> lập bảng <b>liều – tỷ lệ chết</b> của từng lô, dựng <b>đường cong liều – đáp ứng</b>, rồi nội suy ra liều làm chết 50% bằng các phương pháp thống kê như <b>Litchfield–Wilcoxon, probit, Karber hoặc Reed–Muench</b>; báo cáo kèm khoảng tin cậy 95%."
+]},
+{q:"[ĐỀ THI 2024 — Câu 3, L.O.3] Thành phần sơn dùng để sơn kim loại cơ bản gồm: chất tạo màng (alkyd resin, epoxy resin, PU resin…), dung môi (toluene, xylene, naphtha dung môi…), bột độn (calcium carbonate, silica, talc), bột màu (oxit sắt, titanium dioxide và các oxide kim loại khác), chất phụ gia (chống UV, chống thấm nước…).\nHãy phân tích những nguy cơ độc hại khi làm việc trong nhà máy sản xuất sơn nêu trên. (2 điểm)",
+outline:[
+"<b>Cách trình bày:</b> barem chấm theo <b>4 nhóm thành phần</b>, mỗi nhóm phải nêu đủ <b>hệ cơ quan bị tác động xấu</b> và <b>triệu chứng lâm sàng</b>. Nên kẻ bảng hoặc gạch đầu dòng theo nhóm.",
+"<b>① NHÓM DUNG MÔI DỄ BAY HƠI — VOC (toluene, xylene, naphtha):</b>",
+"Đường phơi nhiễm: <b>hô hấp là chính</b> (áp suất hơi cao), kèm qua da do dung môi hòa tan lipid lớp sừng.",
+"Hệ cơ quan bị tác động: <b>thần kinh trung ương</b> (narcosis — ức chế không đặc hiệu màng lipid neuron), <b>thần kinh ngoại biên</b>, <b>gan</b>, <b>thận</b>, <b>hệ tạo máu</b>, <b>da</b>, <b>cơ quan sinh sản</b>.",
+"Triệu chứng lâm sàng: <b>cấp</b> — kích ứng mắt mũi họng, đau đầu, chóng mặt, buồn nôn, trạng thái hưng phấn giống say rượu, giảm phối hợp động tác dẫn tới tai nạn lao động, nặng thì hôn mê. <b>Mạn</b> — <b>hội chứng psycho-organic hay 'painter's syndrome'</b>: giảm trí nhớ, kém tập trung, thay đổi nhân cách, cáu gắt, trầm cảm, rối loạn giấc ngủ; viêm da tiếp xúc kích ứng khô nứt tay; viêm gan nhiễm độc.",
+"Nguy cơ kèm theo: <b>cháy nổ</b> do hơi dung môi nặng hơn không khí tích tụ ở chỗ thấp.",
+"<b>② NHÓM KIM LOẠI NẶNG TỪ BỘT MÀU (oxit sắt, TiO₂, các oxide kim loại khác — có thể gồm chì cromat, cadmi sulfid, hợp chất crom):</b>",
+"Đường phơi nhiễm: hít bụi bột màu khi cân, phối trộn; nuốt do tay bẩn.",
+"Hệ cơ quan: <b>Chì</b> — thần kinh trung ương và ngoại biên, <b>hệ tạo máu</b> (ức chế ALAD và ferrochelatase), thận, cơ quan sinh sản. <b>Cadmi</b> — thận (ống lượn gần), xương, phổi. <b>Crom(VI)</b> — phổi, da, niêm mạc mũi.",
+"Triệu chứng: chì — đau bụng quặn, thiếu máu, <b>đường viền Burton</b> ở nướu, <b>liệt cơ duỗi cổ tay</b>, giảm trí nhớ, giảm số lượng tinh trùng; cadmi — protein niệu phân tử lượng thấp, đau xương, gãy xương; crom — <b>loét da, thủng vách ngăn mũi</b>, viêm mũi.",
+"<b>Nguy cơ ung thư:</b> Cd, Cr(VI) và Ni thuộc <b>IARC nhóm 1</b> — ung thư phổi là nguy cơ nổi bật nhất ở công nhân sản xuất sơn.",
+"<b>③ NHÓM BỤI MỊN TỪ BỘT ĐỘN (calcium carbonate, silica, talc):</b>",
+"Đường phơi nhiễm: hô hấp khi xé bao, cân đong, nghiền trộn; bụi mịn PM₂.₅ đi sâu tới phế nang.",
+"Hệ cơ quan: <b>hệ hô hấp là chính</b>, kèm tác động toàn thân qua viêm hệ thống (tim mạch).",
+"Triệu chứng và bệnh: ho, khạc đờm, khò khè, khó thở khi gắng sức, giảm FEV₁; <b>bệnh bụi phổi silic (silicosis)</b> do silica tinh thể — xơ phổi không hồi phục, tăng nguy cơ lao phổi, IARC nhóm 1; <b>talc có thể lẫn amiăng</b> → nguy cơ ung thư trung biểu mô; <b>TiO₂ dạng bột hít phải</b> được IARC xếp nhóm 2B.",
+"<b>④ NHÓM CHẤT TẠO MÀNG VÀ PHỤ GIA (alkyd, epoxy, PU resin; chất chống UV, chống thấm):</b>",
+"<b>Isocyanat trong hệ PU</b> — tác nhân gây <b>hen nghề nghiệp</b> và viêm phổi quá mẫn hàng đầu ngành sơn; triệu chứng khò khè, khó thở tăng về đêm và cuối tuần đỡ, có thể khởi phát ở nồng độ rất thấp sau khi đã mẫn cảm.",
+"<b>Epoxy resin và chất đóng rắn amin</b> — gây mẫn cảm da mạnh, <b>viêm da tiếp xúc dị ứng</b> (quá mẫn type IV), biểu hiện chàm tay mạn tính.",
+"<b>Chất chống UV (benzophenon, benzotriazol) và nonylphenol</b> — nghi ngờ <b>rối loạn nội tiết</b>, ảnh hưởng sinh sản.",
+"<b>KẾT BÀI — biện pháp kiểm soát (nên có, thường được cộng điểm):</b> áp dụng <b>thứ bậc kiểm soát</b> — ① <b>Thay thế</b>: dùng sơn gốc nước thay sơn dung môi, bỏ bột màu chứa chì và cadmi, thay silica tinh thể bằng bột độn khác; ② <b>Kỹ thuật</b>: kín hóa khâu phối trộn, hút cục bộ tại điểm phát sinh bụi và hơi, hệ xử lý khí thải, thiết bị phòng nổ; ③ <b>Hành chính</b>: quan trắc môi trường lao động, giám sát sinh học (acid hippuric cho toluene, BLL cho chì), khám định kỳ có chụp X-quang phổi, luân chuyển công việc; ④ <b>PPE</b>: mặt nạ phin lọc hơi hữu cơ kết hợp lọc bụi, găng đúng vật liệu, kính kín, quần áo bảo hộ; tắm và thay đồ trước khi về nhà để tránh mang bụi chì về cho trẻ nhỏ."
+]},
+{q:"[ĐỀ THI 2024 — Câu 4, L.O.3] Hằng ngày bạn X phải lên phòng thí nghiệm hóa học để thực hiện các thí nghiệm.\na) Dựa vào sơ đồ đường đi của hóa chất khi vào cơ thể (thí sinh cần vẽ hình), em hãy đề xuất các giai đoạn mà chúng ta có thể can thiệp để giảm thiểu lượng chất độc xâm nhập vào cơ thể. (1 điểm)\nb) Ứng với các giai đoạn nêu trên, em hãy trình bày giải pháp và đưa ra ví dụ cụ thể cho mỗi giai đoạn. (1 điểm)",
+outline:[
+"<b>Ý a — VẼ SƠ ĐỒ (bắt buộc) rồi chỉ ra 3 điểm can thiệp:</b>",
+"<b>Sơ đồ cần vẽ:</b> NGUỒN PHÁT SINH → <b>PHƠI NHIỄM</b> (chất độc có mặt trong môi trường quanh người) → <b>HẤP THU</b> (hô hấp · qua da và niêm mạc · tiêu hóa) → <b>PHÂN BỐ</b> theo máu tới các mô → <b>CHUYỂN HÓA</b> ở gan (pha 1 oxy hóa khử → pha 2 liên hợp) và nhánh <b>TÍCH LŨY ở mô đích → TÁC ĐỘNG ĐỘC</b> → <b>BÀI TIẾT</b> (thận–nước tiểu · mật–phân · phổi–hơi thở · mồ hôi).",
+"<b>Lưu ý trình bày:</b> vẽ các khối nối bằng mũi tên theo chiều dọc, <b>ghi chú thích đầy đủ cho mọi khối</b> (hình không chú thích gần như không được tính điểm), rồi <b>khoanh tròn và đánh số ①②③ ngay trên hình</b> tại ba vị trí can thiệp.",
+"<b>Ba giai đoạn có thể can thiệp (đúng theo barem):</b> ① <b>PHƠI NHIỄM</b> — chặn ngay từ môi trường, trước khi chất tới người; ② <b>ĐƯỜNG ĐI VÀO CƠ THỂ</b> — chặn tại các cửa ngõ hấp thu; ③ <b>BÀI TIẾT</b> — tăng tốc loại bỏ phần chất đã vào cơ thể.",
+"<b>Nhận xét nên nêu:</b> hiệu quả giảm dần từ ① đến ③; can thiệp càng sớm càng tốt, vì tới giai đoạn bài tiết thì tổn thương có thể đã xảy ra.",
+"<b>Ý b — Giải pháp và ví dụ cụ thể cho từng giai đoạn:</b>",
+"<b>① Giai đoạn PHƠI NHIỄM — biện pháp KỸ THUẬT:</b> làm việc trong <b>tủ hút (fume hood)</b> với cửa tủ hạ ở mức an toàn khi thao tác chất bay hơi; <b>quạt hút cục bộ</b> đặt sát nguồn phát sinh; <b>mở cửa thông thoáng</b>, bảo đảm thông gió chung cho phòng. Bổ sung: <b>thay thế</b> hóa chất độc bằng chất ít độc hơn (heptan thay n-hexan, sơn gốc nước thay gốc dung môi); dùng <b>lượng tối thiểu</b>, đậy nắp chai ngay sau khi lấy; lưu trữ trong tủ chống cháy, dán nhãn GHS, có SDS tại chỗ; không san chiết hóa chất vào chai nước uống.",
+"<b>② Giai đoạn ĐƯỜNG VÀO CƠ THỂ — bảo vệ từng cửa ngõ:</b>",
+"<b>Hô hấp:</b> đeo <b>mặt nạ có phin lọc hơi hữu cơ</b> (hộp lọc màu nâu) khi làm việc với dung môi — lưu ý khẩu trang y tế và N95 chỉ chặn hạt, hoàn toàn không giữ được hơi; thay phin lọc định kỳ; kiểm tra độ khít trước khi dùng.",
+"<b>Da:</b> <b>găng tay chọn đúng vật liệu</b> theo bảng thời gian thấm (nitril không chống được dichloromethan và aceton); mặc áo blouse dài tay, quần dài, giày kín; rửa tay ngay khi dính hóa chất.",
+"<b>Mắt:</b> <b>kính bảo hộ kín</b>; biết vị trí vòi rửa mắt khẩn cấp và bồn tắm khẩn cấp.",
+"<b>Tiêu hóa:</b> <b>không ăn uống, không nhai kẹo, không để thức ăn trong phòng thí nghiệm</b>; rửa tay bằng xà phòng trước khi rời phòng; không dùng miệng hút pipet.",
+"<b>③ Giai đoạn BÀI TIẾT — tăng cường đào thải:</b>",
+"<b>Qua tiết niệu:</b> <b>uống nhiều nước</b> sau ca làm việc để tăng lượng nước tiểu.",
+"<b>Qua hô hấp:</b> <b>ra chỗ thoáng, hít thở sâu</b> sau khi làm thí nghiệm — hiệu quả với các chất bay hơi.",
+"<b>Qua mồ hôi:</b> <b>vận động nhẹ ngoài trời</b> để tăng tiết mồ hôi.",
+"Bổ sung: ăn đủ protein và thực phẩm giàu chất chống oxy hóa để gan có nguyên liệu cho phản ứng liên hợp pha 2 (glutathione); <b>không uống rượu</b> trong ngày làm việc với dung môi vì cạnh tranh CYP2E1 làm chậm chuyển hóa và tăng độc tính.",
+"<b>Kết bài:</b> ba giai đoạn tương ứng với <b>thứ bậc kiểm soát</b> trong an toàn lao động: biện pháp kỹ thuật tại nguồn hiệu quả nhất, PPE là lớp bảo vệ cuối cùng, còn tăng đào thải chỉ là biện pháp hỗ trợ chứ không thay thế được hai nhóm trên."
+]},
+{q:"[ĐỀ THI 2024 — Câu 5, L.O.2] BHT (Butylated Hydroxytoluene) có tiềm năng gây hại cho con người như nguy cơ gây ung thư, gây rối loạn hormone… Tuy nhiên, một công ty mỹ phẩm vẫn sử dụng BHT để làm sản phẩm dầu dưỡng da.\nDựa vào hình 2.2 (các con đường hóa chất qua da), hãy giải thích con đường mà BHT từ sản phẩm đi vào da. (2 điểm)",
+outline:[
+"<b>Cách trình bày theo barem — 3 phần: nêu con đường → nêu lý do (tính chất chất + cấu trúc màng) → kết luận đường đi qua các lớp.</b>",
+"<b>① Gọi tên ba con đường trên hình (dùng cả tên tiếng Anh theo chú thích đề):</b> <b>Intracellular — con đường nội bào</b>; <b>Intercellular — con đường gian bào</b>; <b>Follicular — con đường qua nang lông</b>. Hình phóng to bên phải là 'close-up of penetration pathways through SC' — con đường thấm nhập qua <b>lớp sừng (stratum corneum)</b>.",
+"<b>② Kết luận con đường của BHT:</b> theo đáp án của đề, BHT đi vào da chủ yếu bằng <b>con đường NỘI BÀO (intracellular)</b>, tức đi xuyên qua chính các tế bào sừng chứ không len giữa chúng.",
+"<b>③ Lý do thứ nhất — tính chất lý hóa của BHT:</b> BHT là dẫn chất <b>phenol</b> có hai nhóm <b>tert-butyl</b> cồng kềnh ở vị trí 2 và 6 và một nhóm methyl ở vị trí 4. Khối lượng phân tử khoảng <b>220 Da, nhỏ hơn ngưỡng 500 Dalton</b> nên thỏa điều kiện thấm qua da. Phân tử <b>rất thân dầu (Log P cao)</b> do bộ khung hydrocarbon và hai nhóm tert-butyl; nhóm –OH duy nhất lại bị hai nhóm tert-butyl che chắn nên <b>khả năng tạo liên kết hydro rất kém</b> và <b>hầu như không ion hóa ở pH của da</b>. Cả ba đặc điểm này đều thuận lợi cho việc thấm qua màng lipid.",
+"<b>④ Lý do thứ hai — cấu trúc màng tế bào và lớp sừng:</b> lớp sừng có cấu trúc <b>'gạch và vữa'</b> — 'gạch' là các <b>corneocyte</b> chứa bó keratin, 'vữa' là <b>chất nền lipid gian bào</b>. Màng của tế bào là <b>lớp lipid kép (phospholipid bilayer)</b>. Một chất <b>thân dầu mạnh</b> như BHT <b>hòa tan được vào lớp lipid kép</b> của màng tế bào, nên có thể <b>đi xuyên trực tiếp qua tế bào</b> thay vì phải đi vòng theo khe gian bào.",
+"<b>⑤ Kết luận đường đi qua các lớp:</b> BHT từ dầu dưỡng da → thấm qua <b>lớp sừng</b> theo con đường nội bào → qua các lớp <b>biểu bì</b> → tới <b>trung bì</b>, nơi có mạng mao mạch → một phần vào <b>tuần hoàn chung</b> gây <b>tác động toàn thân</b> (nguy cơ rối loạn nội tiết đã nêu trong đề), phần còn lại giữ lại trong da gây <b>tác động cục bộ</b>. Ngoài ra dầu dưỡng da là sản phẩm <b>leave-on (hệ số lưu lại RF = 1)</b>, tiếp xúc nhiều giờ trên diện tích lớn, nên tổng liều phơi nhiễm cao hơn hẳn sản phẩm rinse-off — đây là lý do phải kiểm soát nồng độ BHT trong loại sản phẩm này chặt hơn.",
+"<b>Lưu ý quan trọng khi học:</b> nhiều tài liệu độc chất học cho rằng <b>con đường GIAN BÀO mới là con đường chính của phần lớn hợp chất</b>, vì hàng rào lipid gian bào là liên tục; và chất quá thân dầu (Log P &gt; 3) thường <b>bị giữ lại trong lớp sừng</b>. Tuy nhiên <b>đáp án của đề thi ghi rõ là con đường nội bào</b> với lập luận dựa trên tính thân dầu của BHT và bản chất lipid kép của màng tế bào. <b>Khi đi thi nên trả lời theo hướng của thầy</b>, và có thể ghi thêm một câu so sánh với con đường gian bào để thể hiện hiểu rõ bản chất."
+]},
+{q:"[Tình huống mới — dạng câu 3] Một xưởng gia công giày da sử dụng keo dán chứa n-hexan và methyl ethyl ceton (MEK) để dán đế giày. Xưởng kín, thông gió kém, công nhân không đeo mặt nạ và thường dùng tay trần lau keo thừa. Hãy phân tích nguy cơ độc hại và đề xuất biện pháp kiểm soát theo thứ bậc.",
+outline:[
+"<b>① Nhận diện hóa chất và đường phơi nhiễm:</b> n-hexan và MEK đều là <b>dung môi hữu cơ dễ bay hơi</b>, áp suất hơi cao. Đường phơi nhiễm: <b>hô hấp là chính</b> (xưởng kín, thông gió kém làm nồng độ hơi tích tụ cao); <b>qua da</b> do lau keo bằng tay trần, dung môi hòa tan lipid lớp sừng rồi thấm qua.",
+"<b>② Cơ chế gây độc của n-hexan:</b> n-hexan được <b>CYP2E1</b> chuyển hóa thành <b>2,5-hexandion</b>; chất này tạo <b>pyrrol với nhóm ε-amino của lysin trên neurofilament</b> → liên kết chéo sợi trục → thoái hóa sợi trục kiểu <b>'dying-back'</b> → <b>bệnh đa dây thần kinh ngoại biên</b>.",
+"<b>③ Vai trò làm nặng của MEK:</b> MEK <b>cảm ứng enzyme chuyển hóa</b> làm <b>tăng tạo 2,5-hexandion</b>, do đó <b>làm nặng thêm</b> bệnh thần kinh do n-hexan. Đây là ví dụ của <b>tác dụng tăng cường (potentiation)</b> — MEK ít độc thần kinh nhưng làm tăng độc tính của chất kia.",
+"<b>④ Triệu chứng lâm sàng:</b> <b>cấp</b> — đau đầu, chóng mặt, buồn nôn, trạng thái giống say rượu, kích ứng mắt mũi họng; <b>mạn</b> — tê bì và dị cảm kiểu kiến bò ở ngọn chi, yếu cơ đối xứng tiến triển từ xa về gần, giảm phản xạ gân xương, nặng có thể liệt; kèm viêm da tiếp xúc kích ứng, khô nứt tay.",
+"<b>⑤ Hai đặc điểm cần nhấn mạnh:</b> triệu chứng <b>khởi phát muộn</b> sau vài tháng nên dễ bị bỏ sót; hiện tượng <b>'coasting'</b> — bệnh còn tiếp tục nặng thêm vài tuần <b>sau khi đã ngừng tiếp xúc</b>; hồi phục chậm nhiều tháng đến vài năm và có thể để lại di chứng.",
+"<b>⑥ Giám sát sinh học:</b> định lượng <b>2,5-hexandion trong nước tiểu</b> cuối ca làm việc; khám thần kinh định kỳ, đo dẫn truyền thần kinh cho nhóm nguy cơ.",
+"<b>⑦ Biện pháp kiểm soát theo thứ bậc:</b>",
+"<b>Thay thế (gốc rễ):</b> thay <b>n-hexan bằng heptan</b> — heptan không tạo 2,5-hexandion nên không gây bệnh đa dây thần kinh; hoặc chuyển sang <b>keo gốc nước</b>. Không dùng chung n-hexan với MEK.",
+"<b>Kỹ thuật:</b> <b>hút cục bộ ngay tại bàn dán keo</b>; thông gió cưỡng bức cho toàn xưởng; kín hóa khâu pha keo; thiết bị phòng nổ.",
+"<b>Hành chính:</b> quan trắc môi trường lao động so với giới hạn TWA và STEL; giám sát sinh học và khám sức khỏe định kỳ; luân chuyển công việc; huấn luyện cho công nhân; cấm ăn uống hút thuốc tại nơi làm việc.",
+"<b>PPE:</b> mặt nạ <b>phin lọc hơi hữu cơ</b> (không dùng khẩu trang vải hay y tế); <b>găng tay đúng vật liệu</b> thay vì lau keo bằng tay trần; kính bảo hộ.",
+"<b>Kết bài:</b> đây là tai nạn nghề nghiệp đã từng xảy ra hàng loạt tại các nhà máy giày da và điện tử; bài học là hoàn toàn phòng được bằng biện pháp thay thế chất, vốn rẻ hơn nhiều so với chi phí điều trị và bồi thường."
+]},
+{q:"[Tình huống mới — dạng câu 2, đọc số liệu] Theo QCVN 8-2:2011/BYT, lượng ăn vào hàng tuần có thể chấp nhận được tạm thời (PTWI) của cadmi là 0,007 mg/kg thể trọng, của chì là 0,025 và của methyl thủy ngân là 0,0016 mg/kg thể trọng.\na) PTWI là gì, vì sao kim loại nặng dùng chỉ số theo tuần thay vì theo ngày?\nb) Một người nặng 55 kg ăn trung bình 2,5 kg gạo mỗi tuần, gạo chứa 0,12 mg Cd/kg. Hãy tính và nhận xét.",
+outline:[
+"<b>Ý a — Khái niệm:</b>",
+"<b>PTWI = Provisional Tolerable Weekly Intake</b> — lượng ăn vào hàng tuần có thể chấp nhận được <b>tạm thời</b>, tính theo mg/kg thể trọng mỗi tuần.",
+"<b>Vì sao tính theo TUẦN:</b> kim loại nặng là chất <b>tích lũy sinh học</b> với thời gian bán thải rất dài (Cd 10–30 năm, Pb ở xương 20–30 năm); tác động của chúng là <b>tích lũy dài hạn</b> chứ không phụ thuộc lượng ăn vào từng ngày. Một ngày ăn nhiều hơn rồi ngày sau ăn ít hơn không làm thay đổi nguy cơ, nên lấy mốc theo tuần sẽ phản ánh đúng thực tế ăn uống hơn. Ngược lại, phụ gia thực phẩm dùng chỉ số <b>ADI theo ngày</b> vì chúng được thải nhanh.",
+"<b>Vì sao có chữ 'tạm thời' (provisional):</b> dữ liệu khoa học về độc tính kim loại nặng vẫn đang được cập nhật, giá trị có thể được xem xét lại.",
+"<b>Nhận xét thứ tự độc tính qua PTWI:</b> giá trị càng nhỏ thì chất càng độc — MeHg (0,0016) &lt; Cd (0,007) &lt; Pb (0,025). MeHg thấp nhất vì gây độc thần kinh và qua được nhau thai gây tổn thương thai nhi vĩnh viễn.",
+"<b>Ý b — Tính toán:</b>",
+"<b>Bước 1 — Giới hạn PTWI của người này:</b> 0,007 mg/kg × 55 kg = <b>0,385 mg Cd mỗi tuần</b>.",
+"<b>Bước 2 — Lượng Cd thực tế nạp từ gạo:</b> 0,12 mg/kg × 2,5 kg = <b>0,30 mg Cd mỗi tuần</b>.",
+"<b>Bước 3 — Tỷ lệ so với PTWI:</b> 0,30 / 0,385 ≈ <b>78% PTWI</b>.",
+"<b>Nhận xét:</b> chỉ riêng gạo đã chiếm gần <b>80% toàn bộ ngưỡng cho phép hàng tuần</b>, trong khi cadmi còn vào cơ thể từ nhiều nguồn khác: rau trồng trên đất ô nhiễm, hải sản (đặc biệt là nội tạng động vật thân mềm), nước uống, và <b>khói thuốc lá</b> — nguồn lớn nhất ở người hút thuốc. Như vậy <b>tổng phơi nhiễm thực tế rất dễ vượt PTWI</b>.",
+"<b>Khuyến nghị:</b> đa dạng hóa nguồn lương thực, không ăn mãi gạo từ một vùng; kiểm soát chất lượng đất trồng và nước tưới; <b>bỏ thuốc lá</b>; bảo đảm đủ <b>Ca, Fe, Zn</b> trong khẩu phần vì thiếu các ion này làm <b>tăng hấp thu Cd</b> qua cùng kênh vận chuyển DMT1; với nhóm nhạy cảm (trẻ em, phụ nữ mang thai) cần thận trọng hơn.",
+"<b>Lưu ý về bản chất PTWI:</b> vượt PTWI một tuần không có nghĩa là ngộ độc ngay, nhưng vượt kéo dài nhiều năm thì nguy cơ tổn thương thận và xương tăng rõ rệt. Nguyên tắc quản lý là <b>ALARA</b> — giảm phơi nhiễm xuống mức thấp nhất có thể đạt được một cách hợp lý."
+]},
+{q:"[Tình huống mới — dạng câu 4] Một gia đình ở nông thôn xuống hầm biogas để thông tắc. Người chồng xuống trước rồi gục ngay, người vợ và con trai lần lượt xuống cứu và cũng gục.\na) Hãy phân tích các nguy cơ về không khí trong hầm biogas và giải thích vì sao cả ba người đều gục.\nb) Đề xuất quy trình an toàn đúng và cách xử trí khi gặp tình huống này.",
+outline:[
+"<b>Ý a — Phân tích nguy cơ:</b>",
+"<b>Nhận diện:</b> hầm biogas là <b>không gian hạn chế nguy hiểm</b> — đủ lớn để người chui vào, lối vào ra bị hạn chế, không được thiết kế để làm việc thường xuyên, và chứa không khí nguy hiểm.",
+"<b>Bốn nguy cơ về không khí cùng tồn tại:</b>",
+"<b>① Thiếu oxy</b> — oxy bị tiêu thụ bởi quá trình phân hủy yếm khí và bị các khí sinh ra thay thế. Dưới <b>19,5%</b> là thiếu oxy; dưới 10% gây mất ý thức sau vài hơi thở; dưới 6% tử vong trong vài giây đến vài phút.",
+"<b>② H₂S</b> — do vi khuẩn khử sulfat phân hủy chất hữu cơ; <b>nặng hơn không khí (d = 1,19) nên đọng ở đáy hầm</b>; ức chế <b>cytochrome c oxidase</b> giống cyanid gây ngạt tế bào; trên 700–1000 ppm gây <b>'knockdown'</b> — bất tỉnh và ngừng thở tức thì.",
+"<b>③ CO₂</b> — sản phẩm phân hủy, <b>nặng hơn không khí (d = 1,52)</b> nên cũng đọng ở đáy, vừa chiếm chỗ oxy vừa độc trực tiếp.",
+"<b>④ CH₄</b> — thành phần chính của biogas, <b>nhẹ hơn không khí nên tích tụ ở đỉnh hầm</b>; là khí gây ngạt đơn thuần và có <b>nguy cơ cháy nổ</b> với LEL 5%.",
+"<b>Vì sao cả ba người đều gục — ba lý do:</b>",
+"<b>① Không có dấu hiệu cảnh báo.</b> Cơ thể người không có thụ thể cảm nhận thiếu oxy; trung tâm hô hấp chỉ đáp ứng với CO₂ tăng, nên nạn nhân <b>không thấy khó thở</b> mà đột ngột mất ý thức. H₂S ở nồng độ cao còn <b>làm liệt khứu giác</b> nên mất luôn mùi trứng thối cảnh báo.",
+"<b>② Tốc độ cực nhanh.</b> Ở nồng độ oxy rất thấp hoặc H₂S cao, có thể mất ý thức <b>ngay từ hơi thở đầu tiên</b> — máu trong phổi còn nhả oxy ngược ra khí phế nang theo gradient nồng độ, nên nín thở lao xuống cũng không bảo vệ được.",
+"<b>③ Phản xạ cứu người.</b> Người vợ và con không biết nguyên nhân là khí độc, tưởng là ngất hay trượt ngã nên lao xuống theo bản năng. Thống kê cho thấy khoảng <b>60% số người chết trong tai nạn không gian kín là người đi cứu</b>, mỗi nạn nhân ban đầu thường kéo theo 2–3 người.",
+"<b>Ý b — Quy trình an toàn và xử trí:</b>",
+"<b>Nguyên tắc tối thượng:</b> <b>nếu không cần vào thì đừng vào</b> — ưu tiên thông tắc từ bên ngoài bằng cần dài, vòi áp lực, hoặc thuê đơn vị chuyên nghiệp.",
+"<b>Nếu buộc phải vào, quy trình gồm:</b> ① <b>Giấy phép vào không gian hạn chế</b> với ba vai trò: người vào, <b>người canh gác luôn ở bên ngoài</b>, người giám sát ký duyệt. ② <b>Đo khí từ bên ngoài</b> bằng ống lấy mẫu dài, theo thứ tự <b>oxy (19,5–23,5%) → khí cháy (dưới 10% LEL) → khí độc (H₂S, CO)</b>, <b>đo ở nhiều độ cao</b> vì khí nặng đọng đáy khí nhẹ ở trần, và <b>đo liên tục</b> trong suốt quá trình. ③ <b>Thông gió cưỡng bức</b> trước và trong khi làm việc, ống gió đưa xuống tận đáy; <b>tuyệt đối không dùng oxy tinh khiết</b> vì gây nguy cơ cháy nổ. ④ <b>Cô lập</b> nguồn nạp liệu, khóa van. ⑤ Người vào đeo <b>dây đai toàn thân gắn dây cứu hộ</b>, bên trên có <b>giá ba chân và tời</b>, mang <b>máy đo khí cá nhân có báo động</b>, dùng <b>SCBA</b> nếu không bảo đảm không khí an toàn — phin lọc hoàn toàn vô dụng khi thiếu oxy. ⑥ Đèn chiếu sáng phòng nổ, điện áp an toàn 12–24 V.",
+"<b>Xử trí khi có người gục bên trong:</b> ① <b>TUYỆT ĐỐI KHÔNG lao xuống cứu bằng tay không</b>; ② <b>Gọi cấp cứu 115 và đội cứu hộ chuyên nghiệp ngay</b>; ③ <b>Tăng thông gió tối đa</b>; ④ <b>Kéo nạn nhân lên bằng tời và dây cứu hộ từ bên ngoài</b> nếu đã gắn sẵn — đây gọi là <b>cứu hộ không vào trong (non-entry rescue)</b>; ⑤ <b>Ngăn không cho người khác lao xuống</b>; ⑥ Khi đưa được lên, đặt nơi thoáng, thở oxy, hồi sức tim phổi nếu ngừng thở ngừng tim, chuyển viện ngay.",
+"<b>Kết bài:</b> nội dung quan trọng nhất của mọi khóa huấn luyện an toàn không gian kín không phải là cách làm việc bên trong, mà là <b>cách KHÔNG lao vào cứu</b>."
+]},
+{q:"[Tình huống mới — dạng câu 5] Một phụ nữ mua kem làm trắng da không rõ nguồn gốc trên mạng. Sau 2 tuần da trắng mịn rõ rệt, nhưng sau 4 tháng da mỏng, đỏ, nổi mạch máu li ti; khi ngừng dùng thì da đỏ rực và bong tróc dữ dội.\na) Hãy dự đoán các chất cấm có trong sản phẩm và giải thích cơ chế của từng chất.\nb) Giải thích hiện tượng 'nghiện kem' và đề xuất hướng xử trí.",
+outline:[
+"<b>Ý a — Dự đoán chất cấm và cơ chế:</b>",
+"<b>① Corticoid (dexamethason, clobetasol, betamethason):</b> cơ chế làm trắng nhanh gồm ba tác động — <b>co mạch</b> làm da bớt đỏ, <b>chống viêm và ức chế miễn dịch tại chỗ</b> làm mụn viêm xẹp nhanh, và <b>ức chế tế bào hắc tố</b> làm giảm sản xuất melanin. Kết quả là da trông trắng mịn chỉ sau 1–2 tuần, tạo niềm tin mạnh cho người dùng. Tác hại khi dùng kéo dài: <b>teo da</b> (da mỏng), <b>giãn mạch</b> (nổi mạch máu li ti), rậm lông, mụn trứng cá do corticoid, nhiễm nấm và vi khuẩn do suy giảm miễn dịch tại chỗ; hấp thu toàn thân có thể gây <b>ức chế trục dưới đồi – tuyến yên – thượng thận</b> và hội chứng Cushing do thuốc, nhất là khi bôi diện rộng hoặc ở trẻ em.",
+"<b>② Hydroquinon:</b> ức chế <b>tyrosinase</b> làm giảm tổng hợp melanin. Tác hại: <b>ochronosis ngoại sinh</b> — da xanh đen vĩnh viễn, nghịch lý là càng dùng càng sạm; nghi ngờ độc gen. Bị cấm trong mỹ phẩm, chỉ được dùng như thuốc kê đơn.",
+"<b>③ Thủy ngân vô cơ:</b> <b>Hg²⁺ thay thế Cu²⁺ trong enzyme tyrosinase</b> làm bất hoạt enzyme này, chặn con đường tyrosine → melanin. Hấp thu qua da khá nhanh, <b>đặc biệt khi lớp sừng được hydrat hóa</b>, qua cả đường gian bào và xuyên bào. Tác hại: giảm đề kháng với vi khuẩn và nấm, phát ban, đổi màu da, sẹo; toàn thân gây <b>tổn thương thận, bệnh thần kinh ngoại biên, lo âu, trầm cảm, loạn thần</b>; phụ nữ mang thai dùng thì Hg qua nhau thai gây khiếm khuyết phát triển thần kinh ở trẻ. Giới hạn cho phép trong mỹ phẩm theo Thông tư 06/2011/TT-BYT chỉ là <b>1 ppm</b> (tạp chất vết), còn chủ động thêm vào là cấm tuyệt đối.",
+"<b>④ Có thể có thêm tretinoin</b> — gây quái thai mạnh, cấm trong mỹ phẩm.",
+"<b>Dấu hiệu nhận biết sản phẩm nguy hiểm:</b> hiệu quả quá nhanh trong 1–2 tuần; không có số công bố sản phẩm; không ghi rõ thành phần; chỉ bán qua mạng.",
+"<b>Ý b — Hiện tượng 'nghiện kem' và xử trí:</b>",
+"<b>Cơ chế vòng lặp:</b> corticoid bôi kéo dài làm mạch máu da giãn bù trừ và hàng rào da suy yếu. Khi ngừng thuốc, mạch giãn đột ngột và phản ứng viêm bùng phát — gọi là <b>viêm da do ngừng corticoid (topical steroid withdrawal)</b>: da đỏ rực, rát bỏng, bong vảy, kéo dài nhiều tuần đến nhiều tháng. Người dùng tưởng là 'kem hết tác dụng' hoặc 'da bị yếu' nên <b>quay lại dùng tiếp hoặc dùng loại mạnh hơn</b> vì bôi vào thì đỡ ngay — tạo thành vòng lặp lệ thuộc.",
+"<b>Hướng xử trí:</b> ① <b>Ngừng ngay sản phẩm</b> và giữ lại vỏ hộp để truy xuất; ② <b>Đi khám chuyên khoa da liễu</b> — không tự xử lý, vì cai corticoid cần phác đồ giảm dần hoặc thay bằng corticoid yếu hơn rồi ngưng hẳn, kết hợp phục hồi hàng rào da; ③ <b>Phục hồi hàng rào da</b> bằng dưỡng ẩm phù hợp, làm sạch dịu nhẹ, chống nắng vật lý; ④ Nếu nghi nhiễm thủy ngân thì <b>xét nghiệm Hg trong máu và nước tiểu</b>, đánh giá chức năng thận; ⑤ Chuẩn bị tâm lý rằng quá trình hồi phục kéo dài nhiều tháng và da có thể không trở lại hoàn toàn như trước.",
+"<b>Liên hệ quản lý:</b> mỹ phẩm ở Việt Nam chỉ <b>công bố sản phẩm</b> chứ không đăng ký như thuốc, doanh nghiệp tự chịu trách nhiệm về an toàn — nên hiểu biết của người tiêu dùng trở thành tuyến phòng thủ quan trọng. Cần kiểm tra số công bố, mua ở nơi uy tín, và cảnh giác với sản phẩm cho hiệu quả quá nhanh."
+]},
+{q:"[Tình huống mới — dạng câu 3] Một quán ăn đường phố bán cơm tấm sườn nướng. Sườn được nướng trực tiếp trên than hoa, mỡ chảy xuống bốc khói nghi ngút; cơm canh nóng được đựng trong hộp xốp để giao hàng; chủ quán dùng dầu chiên lại nhiều lần và cho thêm phẩm màu để nước sốt bắt mắt. Hãy phân tích các độc chất phát sinh và đề xuất cải thiện.",
+outline:[
+"<b>① Nướng thịt trực tiếp trên than — sinh hai nhóm chất gây ung thư:</b>",
+"<b>PAHs (hydrocarbon thơm đa vòng), đại diện là benzo[a]pyren:</b> hình thành khi <b>chất hữu cơ cháy ở nhiệt độ cao</b> — mỡ nhỏ xuống than bốc khói, khói bám ngược lên miếng thịt. Cơ chế gây ung thư: B[a]P được <b>CYP1A1</b> hoạt hóa thành <b>BPDE</b>, gắn vào guanin của DNA tạo adduct, gây đột biến gen <b>p53</b>. B[a]P thuộc <b>IARC nhóm 1</b>.",
+"<b>PAAs (amin thơm đa vòng, các amin dị vòng):</b> hình thành khi nấu <b>thực phẩm giàu protein ở nhiệt độ cao</b> bằng chiên, nướng vỉ, nướng than — phản ứng giữa <b>creatin/creatinin, acid amin và đường</b> trong thịt. Lưu ý quan trọng: PAA <b>không hình thành khi nướng lò hoặc luộc</b>. Hoạt hóa qua CYP1A2 và NAT2 thành chất gắn DNA; liên quan ung thư đại trực tràng, tụy, tiền liệt tuyến, vú.",
+"<b>Phân biệt nguồn:</b> PAH đến từ <b>khói do mỡ cháy, tức từ ngoài vào</b>; PAA sinh ra <b>trong chính miếng thịt, từ trong ra</b>. Hiểu điều này mới đề xuất đúng biện pháp.",
+"<b>② Đựng cơm canh nóng trong hộp xốp — thôi nhiễm styren:</b> hộp xốp là <b>polystyren (PS, nhựa số 6)</b>, monomer styren thuộc <b>IARC nhóm 2A</b>, gây độc thần kinh. Ba yếu tố ở đây cùng làm tăng thôi nhiễm tối đa: <b>nhiệt độ cao</b> (yếu tố mạnh nhất, làm hệ số khuếch tán tăng theo hàm mũ), <b>thực phẩm nhiều dầu mỡ</b> (kéo chất thân dầu ra), và <b>PS là polymer vô định hình</b> nên hệ số khuếch tán lớn. Canh chua nóng còn thêm yếu tố acid.",
+"<b>③ Dầu chiên lại nhiều lần:</b> nhiệt độ cao lặp lại gây oxy hóa và phân hủy dầu, sinh <b>acrolein</b> (kích ứng mạnh niêm mạc, được xem là chất độc gen), các <b>aldehyd</b>, <b>polymer</b> và <b>acid béo dạng trans</b>; dầu sẫm màu, có mùi khét và bốc khói ở nhiệt độ thấp hơn bình thường.",
+"<b>④ Phẩm màu không rõ nguồn gốc:</b> nguy cơ là <b>phẩm màu công nghiệp bị cấm dùng cho thực phẩm</b> — <b>Rhodamin B</b> (màu hồng đỏ), <b>Sudan</b>, <b>Auramine O</b> (vàng ô). Đây là các chất gây ung thư, bị lạm dụng vì rẻ và màu bền đẹp hơn phẩm màu thực phẩm được phép.",
+"<b>⑤ Nguy cơ cho chính người bán:</b> đứng cạnh bếp than nhiều giờ mỗi ngày nên phơi nhiễm <b>khói than: CO, PM₂.₅ và PAH qua đường hô hấp</b> — nguy cơ bệnh hô hấp mạn, tim mạch và ung thư phổi. Đây là điểm thường bị bỏ sót.",
+"<b>⑥ Đề xuất cải thiện:</b>",
+"<b>Về nướng:</b> không để thịt tiếp xúc trực tiếp ngọn lửa và khói; <b>nướng xa nguồn nhiệt</b> hoặc lót giấy bạc để mỡ không nhỏ xuống than; <b>bỏ phần cháy đen</b>; <b>ướp thịt trước khi nướng</b> (giảm đáng kể lượng PAA); <b>chần hoặc hấp sơ rồi nướng nhanh</b> để rút ngắn thời gian ở nhiệt độ cao; lật thường xuyên.",
+"<b>Về bao bì:</b> thay hộp xốp PS bằng <b>hộp PP (nhựa số 5)</b> chịu nhiệt tốt hơn, hoặc hộp giấy có lớp phủ an toàn; để nguội bớt trước khi đóng hộp; không đựng canh nóng trong hộp xốp.",
+"<b>Về dầu:</b> không dùng lại dầu quá số lần cho phép, lọc cặn sau mỗi lần, thay dầu khi sẫm màu hoặc có mùi khét; không để dầu gần bếp và ánh sáng.",
+"<b>Về phẩm màu:</b> chỉ dùng <b>phụ gia trong danh mục cho phép</b> theo Thông tư 24/2019/TT-BYT, đúng đối tượng thực phẩm, không vượt mức tối đa (ML), có nguồn gốc rõ ràng; tuyệt đối không dùng hóa chất mua ở chợ hóa chất.",
+"<b>Về bảo hộ cho người bán:</b> đặt bếp nướng ở nơi thoáng hoặc có chụp hút khói; đeo khẩu trang đạt chuẩn.",
+"<b>Kết bài:</b> điểm đáng chú ý là tất cả độc chất ở đây đều thuộc nhóm <b>sinh ra trong quá trình chế biến và do thói quen</b>, nên hoàn toàn giảm được mà <b>không tốn thêm chi phí đáng kể</b>, chỉ cần thay đổi cách làm."
+]},
+{q:"[Tình huống mới — dạng câu 4] Vào một ngày Hà Nội có chỉ số PM₂.₅ đo được là 266 µg/m³, gia đình bạn có một bé 4 tuổi và một người ông 70 tuổi mắc bệnh phổi tắc nghẽn mạn tính.\na) Hãy đánh giá mức độ ô nhiễm theo thang US AQI và giải thích vì sao hai người này là nhóm nhạy cảm.\nb) Đề xuất các biện pháp bảo vệ cho gia đình.",
+outline:[
+"<b>Ý a — Đánh giá mức độ:</b>",
+"<b>Đối chiếu thang US AQI theo PM₂.₅:</b> Good 0–12,0 µg/m³; Moderate 12,1–35,4; Unhealthy for Sensitive Groups 35,5–55,4; Unhealthy 55,5–150,4; Very Unhealthy 150,5–250,4; <b>Hazardous từ 250,5 trở lên</b>.",
+"<b>Kết luận:</b> giá trị <b>266 µg/m³ vượt mốc 250,5</b> nên thuộc mức <b>HAZARDOUS (Nguy hại) — mức cao nhất của thang</b>, tương ứng AQI từ 301 trở lên. Khuyến cáo là công chúng có nguy cơ cao bị kích ứng mạnh và tác động xấu tới sức khỏe, <b>nên tránh mọi hoạt động ngoài trời</b>.",
+"<b>So với khuyến nghị của WHO:</b> WHO AQG 2021 đặt giới hạn PM₂.₅ trung bình 24 giờ là <b>15 µg/m³</b> và trung bình năm là <b>5 µg/m³</b>. Mức 266 µg/m³ <b>cao gấp khoảng 18 lần ngưỡng 24 giờ</b> và hơn 50 lần ngưỡng trung bình năm.",
+"<b>Vì sao TRẺ 4 TUỔI là nhóm nhạy cảm:</b> ① phổi và não <b>đang phát triển</b>, tổn thương có thể để lại hậu quả lâu dài về chức năng phổi và nhận thức; ② <b>nhịp thở nhanh hơn</b> và thông khí tính trên cân nặng cao hơn người lớn nên hít vào nhiều bụi hơn trên mỗi kg thể trọng; ③ <b>chiều cao thấp</b>, vùng thở gần mặt đất nơi nồng độ bụi giao thông cao hơn; ④ thường <b>hoạt động ngoài trời nhiều</b>, vận động làm thông khí phút tăng nhiều lần.",
+"<b>Vì sao NGƯỜI 70 TUỔI MẮC COPD là nhóm nhạy cảm:</b> ① <b>dự trữ chức năng phổi đã giảm</b>, nên cùng một mức ô nhiễm lại gây hậu quả nặng hơn; ② PM₂.₅ <b>khởi phát đợt cấp COPD</b> — tăng ho, khạc đờm, khó thở, có thể phải nhập viện; ③ người cao tuổi thường có <b>bệnh tim mạch kèm theo</b>, mà PM₂.₅ gây viêm hệ thống, rối loạn chức năng nội mô và tăng đông máu, làm tăng nguy cơ <b>nhồi máu cơ tim và đột quỵ</b> ngay trong những ngày ô nhiễm cao.",
+"<b>Cơ chế chung:</b> PM₂.₅ lắng đọng sâu tới <b>phế nang</b>, nơi không có lông chuyển nên thanh thải rất chậm; gây <b>stress oxy hóa</b> (kim loại chuyển tiếp xúc tác phản ứng Fenton, quinon từ PAH) và <b>viêm</b>; hạt siêu mịn còn <b>chuyển vị vào máu</b> gây tác động toàn thân.",
+"<b>Ý b — Biện pháp bảo vệ, chia theo ba nhóm:</b>",
+"<b>Giảm phơi nhiễm ngoài trời:</b> theo dõi <b>AQI hằng ngày</b> qua ứng dụng; hạn chế ra ngoài, nhất là giờ cao điểm giao thông; <b>cho trẻ nghỉ các hoạt động ngoài trời</b>, chuyển sang vận động trong nhà; <b>tuyệt đối không tập thể dục ngoài trời</b> vì gắng sức làm thông khí phút tăng gấp nhiều lần, kéo theo liều bụi hít vào tăng tương ứng; khi buộc phải ra ngoài thì đeo <b>khẩu trang đạt chuẩn N95, KN95 hoặc FFP2</b> — khẩu trang vải và khẩu trang y tế hở hai bên má nên không lọc được PM₂.₅; đi ô tô thì đóng kính và bật <b>chế độ tuần hoàn khí trong xe</b>.",
+"<b>Làm sạch không khí trong nhà:</b> <b>đóng cửa sổ</b> trong những ngày ô nhiễm cao; dùng <b>máy lọc không khí có màng HEPA</b> đặt trong phòng ngủ của trẻ và của ông, thay lọc định kỳ; lau nhà ẩm và <b>hút bụi thay vì quét khô</b> vì quét khô làm bụi đã lắng bay lên lại.",
+"<b>Giảm nguồn bụi trong nhà — thường bị bỏ qua:</b> <b>không hút thuốc trong nhà</b> (khói thuốc là nguồn PM₂.₅ trong nhà mạnh nhất); <b>hạn chế đốt nhang</b>, vì khói hương là nguồn PM₂.₅, PAH và CO rất cao trong không gian kín; dùng máy hút mùi khi nấu; không đốt rác.",
+"<b>Chuẩn bị về y tế:</b> bảo đảm người ông luôn có sẵn <b>thuốc cắt cơn và thuốc kiểm soát COPD</b>, tái khám đúng hẹn, tiêm phòng cúm và phế cầu; biết các dấu hiệu cần đi cấp cứu (khó thở tăng, tím môi, lơ mơ); với trẻ, theo dõi ho và khò khè kéo dài.",
+"<b>Kết bài:</b> ở mức Hazardous, biện pháp cá nhân chỉ giảm được một phần phơi nhiễm; giải pháp căn cơ nằm ở chính sách — chuyển đổi năng lượng sạch, phát triển xe điện và giao thông công cộng, siết tiêu chuẩn khí thải, cấm đốt rơm rạ và đốt rác lộ thiên."
+]},
+{q:"[Tình huống mới — tổng hợp] Một công nhân được giao nhiệm vụ hàn sửa chữa bên trong một bồn chứa dung môi đã được xả cạn. Hãy phân tích toàn bộ các nguy cơ và xây dựng quy trình an toàn cho công việc này.",
+outline:[
+"<b>Mở bài — nhận diện:</b> đây là công việc hội tụ <b>ba nhóm nguy cơ chồng lên nhau</b>: nguy cơ của <b>không gian hạn chế</b>, nguy cơ của <b>dung môi còn tồn dư</b>, và nguy cơ của <b>công việc hàn</b>. Mỗi nhóm đều có thể gây chết người, và chúng còn làm nặng lẫn nhau.",
+"<b>① Nguy cơ của KHÔNG GIAN HẠN CHẾ:</b> bồn chứa thỏa cả ba tiêu chí — đủ lớn để người chui vào, lối vào ra hạn chế, không thiết kế để làm việc thường xuyên. <b>Thiếu oxy</b> do oxy bị tiêu thụ bởi gỉ sét trên thành bồn và bị hơi dung môi thay thế; nếu bồn đã được <b>thổi sạch bằng khí trơ (nitơ)</b> thì nguy cơ còn cao hơn vì N₂ hoàn toàn không màu không mùi. Lối thoát hẹp gây khó cứu hộ.",
+"<b>② Nguy cơ của DUNG MÔI TỒN DƯ:</b> 'xả cạn' không có nghĩa là sạch — dung môi còn <b>ngấm trong cặn, lớp sơn phủ và các khe hở</b>, tiếp tục bay hơi. Hơi dung môi <b>nặng hơn không khí nên tích tụ ở đáy bồn</b>, vừa <b>gây mê (narcosis)</b> làm mất ý thức, vừa <b>chiếm chỗ oxy</b> gây ngạt, vừa tạo <b>hỗn hợp cháy nổ</b>. Ngoài ra dung môi còn hấp thu qua da khi tiếp xúc với cặn.",
+"<b>③ Nguy cơ của CÔNG VIỆC HÀN:</b> <b>Nguồn gây cháy nổ</b> — hồ quang và xỉ hàn gặp hơi dung môi trong khoảng giữa LEL và UEL sẽ gây nổ; đây là tình huống tai nạn kinh điển. <b>Khói hàn (fume)</b> — hạt rất mịn dưới 1 µm do hơi kim loại ngưng tụ nên đi rất sâu tới phế nang; chứa <b>magnetit Fe₃O₄</b> tham gia phản ứng Fenton sinh gốc hydroxyl gây <b>độc thần kinh</b>, chứa <b>ZnO</b> gây <b>sốt khói kim loại</b>, chứa <b>mangan</b> gây hội chứng giống Parkinson. Hàn còn <b>tiêu thụ oxy</b> và sinh <b>CO, NOx, ozon</b> — làm môi trường vốn đã thiếu oxy càng xấu đi. Thêm nguy cơ bỏng, điện giật trong không gian kim loại ẩm, bức xạ hồ quang gây viêm giác mạc.",
+"<b>④ Tương tác giữa ba nhóm:</b> hàn vừa là nguồn gây cháy cho hơi dung môi, vừa tiêu thụ thêm oxy; không gian kín làm khói hàn và hơi dung môi không thoát được nên nồng độ tăng rất nhanh; dung môi gây mê làm công nhân mất phán đoán, dễ gây tai nạn thứ cấp.",
+"<b>QUY TRÌNH AN TOÀN — trình bày theo trình tự:</b>",
+"<b>Bước 0 — Xem xét có thể tránh vào không:</b> nguyên tắc tối thượng là 'nếu không cần vào thì đừng vào'. Cân nhắc hàn từ bên ngoài, dùng robot, hoặc thay thế bằng phương pháp nối không sinh nhiệt.",
+"<b>Bước 1 — Giấy phép:</b> cần <b>hai giấy phép đồng thời</b> — giấy phép vào không gian hạn chế và <b>giấy phép làm việc phát sinh nhiệt (hot work permit)</b>. Phân công rõ ba vai trò: người vào, <b>người canh gác luôn ở ngoài</b>, người giám sát ký duyệt.",
+"<b>Bước 2 — Làm sạch và cô lập:</b> xả cạn, <b>làm sạch cặn</b> bằng hơi nước hoặc dung dịch tẩy, <b>thổi sạch (purging)</b>; <b>LOTO</b> khóa và treo thẻ mọi nguồn năng lượng; <b>bịt mù (blanking) các đường ống</b> bằng tấm thép đặc, vì đóng van là chưa đủ do van có thể rò hoặc bị mở nhầm.",
+"<b>Bước 3 — Đo khí:</b> đo <b>từ bên ngoài</b> bằng ống lấy mẫu dài, theo thứ tự <b>oxy (19,5–23,5%) → khí cháy (phải dưới 10% LEL) → khí độc</b>; <b>đo ở nhiều độ cao</b>, chú ý đáy bồn nơi hơi dung môi tích tụ; <b>đo liên tục</b> trong suốt quá trình hàn vì chính công việc hàn làm thay đổi môi trường.",
+"<b>Bước 4 — Thông gió:</b> <b>thông gió cưỡng bức liên tục</b>, ống gió đưa xuống tận đáy, kết hợp hút khói hàn tại chỗ; <b>tuyệt đối không dùng oxy tinh khiết</b> để thông gió vì môi trường giàu oxy làm quần áo và tóc bắt lửa.",
+"<b>Bước 5 — Bảo hộ và cứu hộ:</b> <b>SCBA hoặc hệ thống cấp khí từ ngoài</b> (phin lọc vô dụng khi thiếu oxy); <b>dây đai toàn thân gắn dây cứu hộ</b>, bên trên có <b>giá ba chân và tời</b> để thực hiện <b>cứu hộ không vào trong</b>; máy đo khí cá nhân có báo động; quần áo chống cháy, mặt nạ hàn; đèn phòng nổ, điện áp an toàn 12–24 V; bình chữa cháy phù hợp đặt sẵn ngay cửa bồn; <b>kế hoạch cứu hộ đã được diễn tập</b>.",
+"<b>Bước 6 — Trong và sau khi làm việc:</b> giữ liên lạc liên tục; giới hạn thời gian mỗi lượt vào; canh lửa (fire watch) duy trì ít nhất 30–60 phút sau khi ngừng hàn vì xỉ nóng có thể âm ỉ; kết thúc giấy phép và kiểm tra đủ người ra.",
+"<b>Xử trí khi có người gục:</b> <b>không lao vào cứu bằng tay không</b>; gọi cứu hộ chuyên nghiệp và 115; tăng thông gió tối đa; <b>kéo nạn nhân lên bằng tời từ bên ngoài</b>; ngăn người khác lao xuống.",
+"<b>Kết bài:</b> công việc này nằm trong nhóm nguy hiểm nhất của an toàn lao động; nhiều vụ nổ bồn chứa chết người trên thế giới đều có chung nguyên nhân là <b>hàn khi chưa đo khí và chưa làm sạch hơi dung môi</b>."
+]},
+{q:"[Tình huống mới — dạng câu 1] Một người đàn ông uống rượu không rõ nguồn gốc trong bữa tiệc. Khoảng 18 giờ sau, ông thấy nhìn mờ như qua màn sương, đau bụng, thở nhanh và sâu, sau đó lơ mơ dần.\na) Hãy chẩn đoán nguyên nhân và giải thích cơ chế gây bệnh.\nb) Vì sao có khoảng trống triệu chứng 18 giờ? Nêu hướng xử trí.",
+outline:[
+"<b>Ý a — Chẩn đoán và cơ chế:</b>",
+"<b>Chẩn đoán hướng tới:</b> <b>ngộ độc methanol</b> do rượu pha cồn công nghiệp. Ba dấu hiệu gợi ý mạnh: <b>rối loạn thị giác (nhìn mờ như qua màn sương)</b>, <b>thở nhanh sâu kiểu Kussmaul</b> gợi toan chuyển hóa, và <b>bối cảnh uống rượu không rõ nguồn gốc</b>.",
+"<b>Cơ chế chuyển hóa — hoạt hóa sinh học:</b> methanol bản thân ít độc, chỉ gây say nhẹ. Nó được <b>alcohol dehydrogenase (ADH)</b> chuyển thành <b>formaldehyd</b>, rồi <b>aldehyd dehydrogenase (ALDH)</b> chuyển tiếp thành <b>acid formic</b> — đây mới là chất gây độc chính.",
+"<b>Cơ chế gây tổn thương của acid formic:</b> ① <b>ức chế cytochrome c oxidase</b> (phức IV của chuỗi hô hấp ty thể) → tế bào không sử dụng được oxy → chuyển sang chuyển hóa yếm khí sinh acid lactic; ② acid formic tích lũy cùng acid lactic gây <b>toan chuyển hóa với khoảng trống anion tăng</b> → bù trừ bằng thở nhanh sâu Kussmaul; ③ <b>thần kinh thị và hạch nền đặc biệt nhạy cảm</b> → hoại tử thần kinh thị gây <b>mù có thể vĩnh viễn</b>, tổn thương hạch nền gây di chứng vận động.",
+"<b>Ý b — Khoảng trống triệu chứng và xử trí:</b>",
+"<b>Vì sao có khoảng trống 12–24 giờ:</b> vì <b>độc tính do CHẤT CHUYỂN HÓA chứ không phải chất mẹ</b>. Ban đầu bệnh nhân chỉ thấy say như uống rượu thường, hoàn toàn không có dấu hiệu báo động. Phải mất thời gian để ADH và ALDH tạo ra đủ lượng acid formic thì triệu chứng nặng mới bộc lộ. Khoảng trống này còn <b>dài hơn</b> nếu trong rượu có lẫn ethanol, vì ethanol <b>cạnh tranh ADH</b> làm chậm quá trình chuyển hóa methanol.",
+"<b>Hệ quả thực tiễn:</b> đây chính là lý do bệnh nhân <b>đến viện muộn</b> và là nguyên nhân hàng đầu gây mù vĩnh viễn trong các vụ ngộ độc methanol.",
+"<b>Hướng xử trí:</b>",
+"<b>① Cấp cứu ban đầu:</b> bảo đảm đường thở, hô hấp, tuần hoàn; đưa tới bệnh viện có khả năng lọc máu ngay.",
+"<b>② Xét nghiệm:</b> khí máu động mạch (toan chuyển hóa khoảng trống anion tăng), <b>định lượng methanol và acid formic</b> trong máu, điện giải, chức năng thận, khoảng trống áp lực thẩm thấu.",
+"<b>③ Thuốc giải độc đặc hiệu — ức chế alcohol dehydrogenase:</b> <b>Fomepizol (4-methylpyrazol)</b> là lựa chọn ưu tiên; nếu không có thì dùng <b>ethanol</b> truyền tĩnh mạch hoặc đường uống để cạnh tranh enzyme. Nguyên lý là <b>đối kháng động học</b> — chặn bước tạo ra acid formic.",
+"<b>④ Điều chỉnh toan:</b> truyền <b>natri bicarbonat</b> — ngoài việc chữa toan còn làm acid formic chuyển sang dạng ion hóa, giảm thâm nhập vào thần kinh thị.",
+"<b>⑤ Tăng chuyển hóa acid formic:</b> <b>acid folinic (hoặc acid folic)</b> làm cofactor giúp chuyển acid formic thành CO₂ và nước.",
+"<b>⑥ Lọc máu (thẩm tách):</b> chỉ định khi toan nặng, nồng độ methanol cao, có rối loạn thị giác hoặc suy thận — vừa loại methanol vừa loại acid formic.",
+"<b>Phòng ngừa ở tầm cộng đồng:</b> quản lý chặt cồn công nghiệp, bắt buộc <b>biến tính cồn</b> để không dùng nhầm cho thực phẩm; truy xuất nguồn gốc rượu; truyền thông để người dân không uống rượu không nhãn mác, nhất là dịp lễ Tết; nhân viên y tế cần <b>nghĩ tới methanol ở mọi ca 'say rượu' kèm nhìn mờ và thở nhanh sâu</b>."
+]},
+{q:"[Tình huống mới — dạng câu 5] Một bà mẹ hâm nóng cháo cho con trong hộp nhựa bằng lò vi sóng, pha sữa bằng bình nhựa cũ đã ố vàng và rửa bằng nước sôi, đựng canh nóng trong hộp xốp. Hãy phân tích nguy cơ và tư vấn cho bà mẹ.",
+outline:[
+"<b>① Nguyên lý chung — thôi nhiễm (migration):</b> là quá trình các phân tử nhỏ (monomer dư, phụ gia, tạp chất) <b>khuếch tán từ vật liệu nhựa sang thực phẩm</b> theo định luật Fick. Sáu yếu tố ảnh hưởng, trong đó <b>nhiệt độ là mạnh nhất</b> vì làm hệ số khuếch tán tăng theo hàm mũ và mạch polymer giãn nở; kế đến là <b>chất béo trong thực phẩm</b>, thời gian tiếp xúc, bản chất chất thôi nhiễm, loại polymer, và tình trạng vật liệu (trầy xước, dùng lại nhiều lần).",
+"<b>② Hâm cháo trong hộp nhựa bằng lò vi sóng:</b> nếu hộp không có ký hiệu 'microwave safe' thì rất rủi ro. Nhiệt độ trong lò vi sóng có thể vượt xa 100 °C ở những điểm nóng cục bộ; cháo lại có chất béo. Nguy cơ thôi nhiễm phụ gia như <b>phthalat</b> (nếu là PVC), <b>styren</b> (nếu là PS), hoặc chất hóa dẻo và chất ổn định khác. Hộp nhựa mỏng dùng một lần tuyệt đối không nên quay vi sóng.",
+"<b>③ Bình sữa nhựa cũ đã ố vàng, rửa nước sôi:</b> bình sữa đời cũ thường làm bằng <b>polycarbonat (PC, nhựa số 7)</b>, mà monomer của PC là <b>bisphenol A</b>. Rửa nước sôi và tiệt trùng lặp lại làm <b>thủy phân liên kết ester trong mạch polycarbonat</b> → giải phóng BPA. Tình trạng <b>ố vàng và trầy xước</b> cho thấy vật liệu đã lão hóa, bề mặt bị phá vỡ nên thôi nhiễm càng mạnh.",
+"<b>Vì sao trẻ sơ sinh là nhóm nhạy cảm nhất với BPA:</b> ① đang ở trong <b>cửa sổ nhạy cảm</b> của phát triển nội tiết và thần kinh, tác động có thể vĩnh viễn; ② <b>enzyme liên hợp glucuronid chưa hoàn chỉnh</b> nên thải BPA kém hơn người lớn rất nhiều; ③ sữa là thức ăn duy nhất nên phơi nhiễm lặp lại mỗi ngày nhiều lần.",
+"<b>Tác động của BPA:</b> là <b>estrogen giả</b>, gắn thụ thể estrogen; liên quan dậy thì sớm, rối loạn hành vi và tăng động ở trẻ phơi nhiễm sớm, béo phì và đái tháo đường type 2. <b>EU đã cấm BPA trong bình sữa trẻ em từ năm 2011</b> và cấm trong mọi vật liệu tiếp xúc thực phẩm từ 2025.",
+"<b>④ Đựng canh nóng trong hộp xốp:</b> hộp xốp là <b>polystyren (nhựa số 6)</b>; ba yếu tố cùng tác động làm thôi nhiễm <b>styren</b> tối đa — nhiệt độ cao, canh nhiều dầu mỡ, và PS là polymer vô định hình nên hệ số khuếch tán lớn. Styren thuộc <b>IARC nhóm 2A</b> và gây độc thần kinh.",
+"<b>⑤ Tư vấn cho bà mẹ — cụ thể và dễ làm theo:</b>",
+"<b>Thay bình sữa:</b> bỏ bình nhựa cũ ố vàng, chuyển sang <b>bình thủy tinh</b> hoặc bình <b>PP (số 5)</b> ghi rõ không chứa BPA; thay bình định kỳ khi thấy trầy xước, ố màu hoặc biến dạng. Lưu ý nhãn <b>'BPA-free' không đồng nghĩa an toàn tuyệt đối</b>, vì chất thay thế <b>BPS và BPF</b> cũng có hoạt tính estrogen tương tự — đây là ví dụ của 'thay thế đáng tiếc'.",
+"<b>Hâm thức ăn:</b> dùng <b>bát sứ hoặc thủy tinh</b> để quay vi sóng; nếu dùng nhựa thì phải là loại có ký hiệu microwave safe, thường là PP số 5.",
+"<b>Đựng thức ăn nóng:</b> không đựng canh, cháo nóng trong hộp xốp; để nguội bớt rồi mới cho vào hộp nhựa; ưu tiên hộp thủy tinh cho thực phẩm nóng, béo, chua hoặc bảo quản lâu.",
+"<b>Vệ sinh bình:</b> tiệt trùng bằng hơi nước ở nhiệt độ khuyến cáo thay vì luộc nước sôi kéo dài với bình nhựa; không dùng bàn chải cứng làm xước lòng bình.",
+"<b>Nguyên tắc chung dễ nhớ:</b> nhựa <b>an toàn</b> là số <b>2, 4, 5</b>; số <b>1 chỉ dùng một lần</b>; số <b>6 hạn chế</b>; số <b>3 và 7 tránh dùng với thực phẩm nóng</b>. Chọn sản phẩm có ký hiệu <b>'food grade'</b> hình ly và nĩa.",
+"<b>Kết bài:</b> toàn bộ nguy cơ ở tình huống này đều bắt nguồn từ việc <b>kết hợp nhựa với nhiệt độ cao và chất béo</b>; chỉ cần tách hai yếu tố đó ra là giảm được phần lớn phơi nhiễm, mà hầu như không tốn kém gì."
+]},
+{q:"[Tình huống mới — dạng câu 2] Hai chất A và B đang được cân nhắc dùng làm dung môi tẩy rửa trong một xưởng cơ khí. Chất A có LD₅₀ đường uống trên chuột cống là 1.200 mg/kg, dễ bay hơi, có thể gây ung thư máu. Chất B có LD₅₀ đường uống là 350 mg/kg, ít bay hơi, chỉ gây kích ứng da. Hãy phân tích và tư vấn lựa chọn.",
+outline:[
+"<b>① Đọc và so sánh số liệu LD₅₀:</b> LD₅₀ của A là 1.200 mg/kg, của B là 350 mg/kg. Vì <b>giá trị càng nhỏ thì chất càng độc</b>, nên xét riêng theo LD₅₀ thì <b>B độc cấp hơn A khoảng 3,4 lần</b>.",
+"<b>② Nhưng kết luận 'chọn A vì LD₅₀ lớn hơn' là SAI — đây là ý chính của câu hỏi.</b> Lý do: <b>LD₅₀ chỉ đo độc tính CẤP, qua một lần phơi nhiễm, ở một đường dùng và một loài nhất định</b>. Nó <b>hoàn toàn không phản ánh</b>: độc tính mạn tính, khả năng gây ung thư, gây đột biến, gây quái thai, gây mẫn cảm, hay độc tính sinh sản.",
+"<b>③ Phân tích rủi ro thực tế = Mối nguy × Mức phơi nhiễm:</b>",
+"<b>Chất A:</b> ① <b>gây ung thư máu</b> — với chất gây ung thư gen độc thì <b>không có ngưỡng an toàn</b>, mọi mức phơi nhiễm đều mang rủi ro; ② <b>dễ bay hơi</b> nên đường phơi nhiễm chính là <b>hô hấp</b>, khó kiểm soát, nồng độ trong không khí xưởng tăng nhanh và lan khắp khu vực, ảnh hưởng cả người không trực tiếp thao tác; ③ phơi nhiễm diễn ra <b>hằng ngày, kéo dài nhiều năm</b> — đúng kiểu phơi nhiễm mà chất gây ung thư cần để biểu hiện tác hại.",
+"<b>Chất B:</b> ① độc cấp cao hơn nhưng <b>chỉ gây kích ứng da</b>, là tác động <b>cục bộ, có ngưỡng và hồi phục được</b>; ② <b>ít bay hơi</b> nên đường phơi nhiễm chính là <b>qua da</b> — mà da là đường <b>dễ kiểm soát bằng găng tay đúng vật liệu</b>; ③ rủi ro chủ yếu là tai nạn nuốt nhầm hoặc đổ tràn, kiểm soát được bằng quản lý lưu trữ và dán nhãn.",
+"<b>④ Tư vấn lựa chọn:</b> nên chọn <b>chất B</b>, kèm biện pháp kiểm soát phù hợp. Lập luận: mối nguy của A là <b>nghiêm trọng, không hồi phục và không có ngưỡng</b>, lại đi kèm đường phơi nhiễm <b>khó kiểm soát nhất</b>; trong khi mối nguy của B là <b>cục bộ, hồi phục được</b> và đường phơi nhiễm <b>dễ chặn</b>. Đây chính là lập luận đã dẫn tới việc <b>loại bỏ benzen khỏi vai trò dung môi công nghiệp</b> và thay bằng toluen.",
+"<b>⑤ Điều kiện kèm theo khi chọn B:</b> áp dụng <b>thứ bậc kiểm soát</b> — ưu tiên tìm chất thứ ba ít độc hơn cả hai (dung môi sinh học, làm sạch bằng siêu âm hoặc nước áp lực cao); nếu dùng B thì bắt buộc <b>găng tay chọn theo bảng thời gian thấm</b>, kính bảo hộ, hút cục bộ; lưu trữ trong tủ có khóa, dán nhãn GHS, có SDS tại chỗ, <b>không san chiết vào chai nước uống</b> (vì độc cấp cao nên nuốt nhầm rất nguy hiểm); huấn luyện và có quy trình xử lý tràn đổ.",
+"<b>⑥ Bài học khái quát:</b> <b>độc tính (toxicity) không đồng nghĩa với rủi ro (risk)</b>. Một chất độc cấp mạnh nhưng được kiểm soát tốt có thể an toàn hơn nhiều so với một chất độc cấp yếu nhưng gây ung thư và phơi nhiễm hằng ngày qua đường hô hấp. Khi lựa chọn hóa chất phải xét <b>toàn bộ hồ sơ độc tính</b>, <b>đường phơi nhiễm thực tế</b> và <b>khả năng kiểm soát</b>, chứ không chỉ nhìn vào một con số LD₅₀."
+]}
+]
+});
+
+// Phân hệ GIẢI ĐỀ — đề thi thật có lời giải + đề tự luyện cùng dạng
+window.EXAMS = [
+
+/* ============================================================
+   ĐỀ 1 — ĐỀ THI THẬT
+   ============================================================ */
+{
+code:"DCH B",
+real:true,
+title:"Đề thi cuối kỳ chính thức — CH4125",
+meta:{
+  truong:"Trường ĐH Bách khoa – ĐHQG-HCM · Khoa Kỹ thuật Hóa học",
+  mon:"ĐỘC CHẤT HỌC", ma:"CH4125", hk:"Học kỳ 1 · 2024–2025",
+  ngay:"23/12/2024", tg:"70 phút", so:"5 câu · 6 trang",
+  ghichu:"Thí sinh ghi đáp án trực tiếp vào phần trống ngay câu hỏi trên đề thi. Chỉ được phép dùng tài liệu viết tay."
+},
+qs:[
+{
+n:1, lo:"L.O.1", diem:"1 + 1 điểm", chu:"Đào thải rượu · tương tác rượu – paracetamol",
+de:`Bạn T đi ăn sinh nhật và uống bia trong buổi tiệc.<br><br>
+<b>a.</b> Hãy trình bày phương pháp giúp bạn T tăng đào thải bia rượu ra khỏi cơ thể? <i>(1 điểm)</i><br><br>
+<b>b.</b> Bạn T bị đau đầu sau khi về nhà và đã uống paracetamol. Em hãy nhận xét về hành động này và đề xuất giải pháp phù hợp. <i>(1 điểm)</i>`,
+barem:[
+"<b>Ý a:</b> Rượu là dung môi dễ bay hơi, đào thải qua đường hô hấp và đường tiết niệu",
+"Có thể tăng cường đào thải qua đường hô hấp: nói chuyện, hít thở sâu",
+"Có thể tăng cường qua đường tiết niệu: tăng cường uống nước",
+"<b>Ý b:</b> việc uống rượu → tổn hại gan",
+"uống paracetamol → tổn hại gan",
+"uống cùng 1 lúc → đồng vận / hiệp đồng tác hại gan mạnh mẽ hơn",
+"Nên uống nước trắng"
+],
+giai:[
+{h:"Bước 1 — Nhận diện đề hỏi gì",b:`Ý a hỏi <b>phương pháp tăng đào thải</b>, không hỏi tác hại của rượu. Nhiều bạn mất điểm vì sa đà kể tác hại. Ý b hỏi <b>hai việc</b>: nhận xét hành động, và đề xuất giải pháp — thiếu một trong hai là mất nửa điểm.`},
+{h:"Bước 2 — Ý a, nêu bản chất trước",b:`Mở đầu bằng một câu định vị: <b>rượu (ethanol) là dung môi hữu cơ dễ bay hơi</b>, tan tốt trong nước. Nhờ hai tính chất này mà ngoài con đường chuyển hóa ở gan, ethanol còn được <b>đào thải nguyên dạng qua đường hô hấp và đường tiết niệu</b>. Câu này chính là ý thứ nhất trong barem.`},
+{h:"Bước 3 — Ý a, hai biện pháp cụ thể",b:`<b>Tăng đào thải qua hô hấp:</b> nói chuyện, hít thở sâu, ra nơi thoáng khí — làm tăng thông khí phổi nên ethanol bay hơi ra nhiều hơn. Đây cũng là cơ sở của máy đo nồng độ cồn qua hơi thở.<br>
+<b>Tăng đào thải qua tiết niệu:</b> uống nhiều nước để tăng lượng nước tiểu, kéo theo ethanol ra ngoài.`},
+{h:"Bước 4 — Ý a, câu bổ sung lấy thêm điểm",b:`Thêm một dòng cho thấy hiểu bản chất: khoảng <b>90% ethanol được chuyển hóa ở gan</b> qua ADH rồi ALDH với <b>tốc độ gần như cố định</b>, không tăng tốc được; hai biện pháp trên chỉ tác động lên phần nhỏ đào thải nguyên dạng. Do đó <b>không có cách nào thực sự làm tỉnh rượu nhanh</b>, và không có thuốc "giải rượu" nào rút ngắn được thời gian.`},
+{h:"Bước 5 — Ý b, phân tích theo ba bước của barem",b:`<b>① Rượu gây tổn hại gan</b> — ethanol chuyển hóa tại gan sinh acetaldehyd độc và gây stress oxy hóa.<br>
+<b>② Paracetamol gây tổn hại gan</b> — khoảng 5–10% liều được <b>CYP2E1</b> chuyển thành <b>NAPQI</b>, chất độc với tế bào gan, bình thường được <b>glutathione</b> trung hòa hết.<br>
+<b>③ Dùng cùng lúc gây tác dụng hiệp lực (đồng vận)</b> — tổn hại gan mạnh hơn nhiều so với tổng tác dụng riêng lẻ.`},
+{h:"Bước 6 — Ý b, nêu cơ chế phân tử để đạt điểm tối đa",b:`Rượu tác động theo <b>hai hướng cùng lúc</b>: ① <b>cảm ứng CYP2E1</b> làm tăng lượng NAPQI được tạo ra; ② <b>làm cạn kiệt glutathione</b> nên mất luôn cơ chế bảo vệ. Hậu quả là gan có thể hoại tử ngay cả khi liều paracetamol vẫn nằm trong khoảng điều trị.`},
+{h:"Bước 7 — Ý b, đề xuất giải pháp",b:`<b>Nên uống nước trắng</b>, nghỉ ngơi, bù nước và điện giải — vì đau đầu sau uống rượu phần lớn do mất nước. <b>Không uống paracetamol</b> lúc này. Nếu bắt buộc dùng thuốc giảm đau thì hỏi ý kiến dược sĩ, dùng liều thấp nhất và cách xa thời điểm uống rượu. Theo dõi dấu hiệu tổn thương gan: vàng da, đau hạ sườn phải, buồn nôn kéo dài.`},
+{h:"Liên hệ lý thuyết cần ghi thêm",b:`Đây là ví dụ điển hình của <b>tác dụng hiệp lực (synergism)</b> trong tương tác chất độc — tác dụng phối hợp <b>lớn hơn</b> tổng tác dụng riêng lẻ. Phân biệt với cộng lực (bằng tổng), tăng cường (chất không độc làm tăng độc tính chất kia) và đối kháng (nhỏ hơn tổng, là cơ sở của thuốc giải độc).`}
+]},
+
+{
+n:2, lo:"L.O.1", diem:"1 + 1 điểm", chu:"LD₅₀ · đọc bảng số liệu độc tính",
+de:`<b>Bảng 1.1: Độc tính và các con đường hóa chất đi vào cơ thể</b>
+<table class="tb"><tr><th>Hóa chất</th><th>Loài/giới tính</th><th>Con đường phơi nhiễm</th><th>LD₅₀ (mg/kg)</th></tr>
+<tr><td rowspan="6">N-methyl-N-(1-naphthyl) fluoroacetamide</td><td rowspan="3">Chuột bạch/đực</td><td>Uống</td><td>371</td></tr>
+<tr><td>Da</td><td>402</td></tr><tr><td>Tiêm dưới da</td><td>250</td></tr>
+<tr><td rowspan="3">Chuột cống/đực</td><td>Uống</td><td>115</td></tr>
+<tr><td>Da</td><td>300</td></tr><tr><td>Tiêm dưới da</td><td>78</td></tr>
+<tr><td rowspan="2">Chlordane</td><td rowspan="2">Chuột cống/đực</td><td>Uống</td><td>335</td></tr>
+<tr><td>Da</td><td>840</td></tr>
+<tr><td rowspan="2">Endrin</td><td rowspan="2">Chuột cống/đực</td><td>Uống</td><td>18</td></tr>
+<tr><td>Da</td><td>18</td></tr></table>
+<b>a.</b> LD₅₀ bảng trên là viết tắt của chữ gì? Ý nghĩa của giá trị LD₅₀? Hãy giải thích vì sao cùng một chất Chlordane lại cho hai giá trị LD₅₀ khác nhau (335 và 840 mg/kg)? <i>(1 điểm)</i><br><br>
+<b>b.</b> Hãy nêu ngắn gọn cách xác định giá trị LD₅₀ bằng thực nghiệm. <i>(1 điểm)</i>`,
+barem:[
+"<b>Ý a:</b> LD₅₀ nêu được từ viết tắt; ý nghĩa là liều gây chết 50% lượng động vật thí nghiệm khi cho vào cơ thể 1 lần; giá trị càng nhỏ là chất càng độc; có giá trị xác định nhiễm độc cấp tính",
+"Giá trị khác nhau do con đường đưa hóa chất vào cơ thể khác nhau. Phân tích rõ con đường trong bảng thí nghiệm đưa vào",
+"<b>Ý b:</b> Trình bày được loài sử dụng",
+"Trình bày được yêu cầu đối với động vật thí nghiệm",
+"Trình bày được con đường đưa hóa chất cho con vật / số lần hóa chất cho vào cơ thể",
+"Trình bày được thời gian tiến hành quan sát",
+"Trình bày được cách xử lý xác động vật",
+"Trình bày được cách xác định LD₅₀"
+],
+giai:[
+{h:"Bước 1 — Nhận dạng câu hỏi",b:`Đây là <b>dạng B: đọc bảng số liệu</b>. Luôn trả lời theo bốn bước cố định: ① giải thích ký hiệu → ② nêu ý nghĩa → ③ trích số liệu cụ thể của đề → ④ rút ra quy luật và giải thích nguyên nhân. Ý b là câu <b>quy trình</b>, barem có tới 6 ý nên phải gạch đầu dòng đủ 6 mục.`},
+{h:"Bước 2 — Ý a, giải thích ký hiệu",b:`<b>LD₅₀</b> viết tắt của <b>Lethal Dose 50%</b> — liều gây chết 50%. Đơn vị <b>mg/kg thể trọng</b>.`},
+{h:"Bước 3 — Ý a, nêu ý nghĩa (3 vế, barem đòi đủ)",b:`① Là liều làm chết <b>50% số động vật thí nghiệm</b> khi đưa vào cơ thể <b>MỘT lần</b>.<br>
+② <b>Giá trị càng nhỏ thì chất càng độc.</b><br>
+③ Dùng để <b>xác định và so sánh độc tính CẤP tính</b>, không dùng cho độc mạn tính hay nguy cơ ung thư.`},
+{h:"Bước 4 — Ý a, trích số liệu của đề",b:`Chlordane trên chuột cống đực có LD₅₀ <b>đường uống là 335 mg/kg</b> và <b>qua da là 840 mg/kg</b>. Phải viết ra con số, không được nói chung chung.`},
+{h:"Bước 5 — Ý a, giải thích nguyên nhân",b:`Hai giá trị khác nhau vì <b>con đường đưa hóa chất vào cơ thể khác nhau</b>. Đường uống hấp thu qua ruột non có diện tích rất lớn nên lượng chất vào máu nhiều; <b>đường qua da bị lớp sừng cản lại</b> nên hấp thu kém hơn, phải cần liều cao gấp khoảng 2,5 lần mới gây chết 50%. Kết luận: <b>cùng một chất nhưng độc tính thay đổi theo đường phơi nhiễm</b> — đường dùng là một <b>yếu tố khách quan</b> ảnh hưởng độc tính.`},
+{h:"Bước 6 — Ý a, phân tích thêm cả bảng để trọn điểm",b:`Barem ghi "phân tích rõ con đường trong bảng", nên nên khai thác thêm:<br>
+<b>Quy luật theo đường dùng</b> — với N-methyl-N-(1-naphthyl) fluoroacetamide trên chuột cống: tiêm dưới da 78 &lt; uống 115 &lt; qua da 300. Vậy độc tính giảm dần theo thứ tự <b>tiêm dưới da &gt; uống &gt; qua da</b>.<br>
+<b>Quy luật theo loài</b> — cùng chất đó, cùng đường uống: chuột cống 115 mg/kg so với chuột bạch 371 mg/kg → <b>chuột cống nhạy cảm hơn chuột bạch khoảng 3 lần</b>. Loài là <b>yếu tố chủ quan</b> ảnh hưởng độc tính, do khác biệt về enzyme chuyển hóa.<br>
+<b>Trường hợp đặc biệt</b> — Endrin có LD₅₀ uống và qua da đều là 18 mg/kg, tức hấp thu qua da gần như tương đương đường uống, cho thấy đây là chất <b>thấm qua da rất mạnh</b> nên nguy hiểm đặc biệt khi tiếp xúc nghề nghiệp.<br>
+<b>Kết luận</b>: khi công bố LD₅₀ bắt buộc ghi rõ <b>loài, giới tính và đường dùng</b>, nếu không con số sẽ vô nghĩa.`},
+{h:"Bước 7 — Ý b, trả lời đúng 6 ý của barem",b:`<b>① Loài sử dụng:</b> động vật gặm nhấm là chủ yếu — chuột nhắt trắng, chuột cống; có thể dùng thỏ cho đường qua da. Ghi rõ dòng và nguồn gốc động vật.<br><br>
+<b>② Yêu cầu đối với động vật thí nghiệm:</b> khỏe mạnh, cùng dòng, cùng giới hoặc tách riêng theo giới, cùng lứa tuổi, cân nặng đồng đều; được nuôi thích nghi với chuồng trại trước thí nghiệm; nhịn ăn trước khi cho uống; chia <b>ngẫu nhiên</b> thành các lô, mỗi lô đủ số con, có <b>lô chứng</b>.<br><br>
+<b>③ Con đường đưa hóa chất và số lần:</b> chọn đường phù hợp mục tiêu — uống qua kim cong, qua da, tiêm dưới da; đưa vào cơ thể <b>MỘT lần duy nhất (liều đơn)</b>; mỗi lô một mức liều, các mức tăng dần theo cấp số nhân để bao phủ từ vùng không chết đến chết hết.<br><br>
+<b>④ Thời gian quan sát:</b> theo dõi liên tục những giờ đầu, sau đó hằng ngày trong <b>14 ngày</b>; ghi nhận triệu chứng nhiễm độc, thời điểm chết và biến động cân nặng.<br><br>
+<b>⑤ Xử lý xác động vật:</b> <b>mổ khám đại thể</b> quan sát tổn thương các cơ quan, lấy mẫu làm <b>mô bệnh học</b> nếu cần để xác định cơ quan đích; xác động vật xử lý theo quy định về chất thải sinh học.<br><br>
+<b>⑥ Cách xác định LD₅₀:</b> lập bảng <b>liều – tỷ lệ chết</b> của từng lô, dựng <b>đường cong liều – đáp ứng</b>, nội suy ra liều làm chết 50% bằng phương pháp <b>Litchfield–Wilcoxon, probit, Karber hoặc Reed–Muench</b>; báo cáo kèm khoảng tin cậy 95%.`}
+]},
+
+{
+n:3, lo:"L.O.3", diem:"2 điểm", chu:"Nguy cơ nghề nghiệp — nhà máy sơn",
+de:`Trong thành phần sơn (dùng để sơn kim loại) cơ bản gồm: chất tạo màng (alkyd resin, epoxy resin, PU resin…), dung môi (toluene, xylene, hoặc naptha dung môi…), bột độn (calcium carbonate, silica hoặc talc), bột màu (oxit sắt, titanium dioxide, và các oxide kim loại khác), chất phụ gia (chống UV, chống thấm nước…).<br><br>
+<b>Hãy phân tích những nguy cơ độc hại khi làm việc trong nhà máy sản xuất sơn nêu trên?</b>`,
+barem:[
+"Trình bày được thành phần dễ bay hơi, VOC: các hệ cơ quan bị tác động xấu, triệu chứng lâm sàng",
+"Trình bày được thành phần kim loại nặng: các hệ cơ quan bị tác động xấu, nguy cơ ung thư",
+"Trình bày được thành phần bụi mịn: các hệ cơ quan bị tác động xấu, triệu chứng lâm sàng",
+"Trình bày được thành phần phụ gia: các hệ cơ quan bị tác động xấu, triệu chứng lâm sàng"
+],
+giai:[
+{h:"Bước 1 — Đọc barem để biết cấu trúc bài làm",b:`Barem lặp lại <b>cùng một công thức cho bốn nhóm thành phần</b>. Vậy bài làm phải chia đúng bốn phần, mỗi phần nêu đủ <b>hệ cơ quan bị tác động xấu</b> và <b>triệu chứng lâm sàng</b>. Cách nhanh và không sót là <b>kẻ bảng</b>: Nhóm thành phần | Chất đại diện | Đường phơi nhiễm | Hệ cơ quan | Triệu chứng.`},
+{h:"Bước 2 — Nhóm ① Dung môi dễ bay hơi (VOC)",b:`<b>Chất:</b> toluene, xylene, naphtha dung môi.<br>
+<b>Đường phơi nhiễm:</b> hô hấp là chính do áp suất hơi cao; kèm qua da vì dung môi hòa tan lipid lớp sừng.<br>
+<b>Hệ cơ quan:</b> thần kinh trung ương, thần kinh ngoại biên, gan, thận, hệ tạo máu, da, cơ quan sinh sản.<br>
+<b>Triệu chứng cấp:</b> kích ứng mắt mũi họng, đau đầu, chóng mặt, buồn nôn, trạng thái hưng phấn giống say rượu, giảm phối hợp động tác dẫn tới tai nạn lao động; nặng thì lơ mơ, hôn mê.<br>
+<b>Triệu chứng mạn:</b> <b>hội chứng psycho-organic hay "painter's syndrome"</b> — giảm trí nhớ, kém tập trung, thay đổi nhân cách, cáu gắt, trầm cảm, rối loạn giấc ngủ; viêm da tiếp xúc kích ứng khô nứt tay; viêm gan nhiễm độc.<br>
+<b>Nguy cơ kèm theo:</b> cháy nổ do hơi dung môi nặng hơn không khí tích tụ ở chỗ thấp.`},
+{h:"Bước 3 — Nhóm ② Kim loại nặng từ bột màu",b:`<b>Chất:</b> oxit sắt, titanium dioxide và "các oxide kim loại khác" — nhóm này có thể gồm <b>chì cromat</b> (màu vàng cam), <b>cadmi sulfid</b> (màu đỏ vàng), hợp chất crom.<br>
+<b>Đường phơi nhiễm:</b> hít bụi bột màu khi cân, xé bao, phối trộn; nuốt do tay bẩn.<br>
+<b>Chì:</b> thần kinh trung ương và ngoại biên, hệ tạo máu (ức chế ALAD và ferrochelatase gây thiếu máu), thận, sinh sản. Triệu chứng: đau bụng quặn, thiếu máu, <b>đường viền Burton</b> ở nướu, <b>liệt cơ duỗi cổ tay</b>, giảm trí nhớ, giảm số lượng tinh trùng.<br>
+<b>Cadmi:</b> thận (tổn thương ống lượn gần, protein niệu phân tử lượng thấp), xương (giảm mật độ, gãy xương), phổi.<br>
+<b>Crom(VI):</b> loét da, <b>thủng vách ngăn mũi</b>, viêm mũi, ung thư phổi.<br>
+<b>Nguy cơ ung thư — barem đòi riêng ý này:</b> Cd, Cr(VI) và Ni thuộc <b>IARC nhóm 1</b>; ung thư phổi là nguy cơ nổi bật nhất ở công nhân sản xuất sơn.`},
+{h:"Bước 4 — Nhóm ③ Bụi mịn từ bột độn",b:`<b>Chất:</b> calcium carbonate, <b>silica</b>, <b>talc</b>.<br>
+<b>Đường phơi nhiễm:</b> hô hấp khi xé bao, cân đong, nghiền trộn; hạt PM₂.₅ đi sâu tới phế nang nơi không có lông chuyển nên thanh thải rất chậm.<br>
+<b>Hệ cơ quan:</b> hô hấp là chính; kèm tác động toàn thân qua viêm hệ thống (tim mạch).<br>
+<b>Triệu chứng và bệnh:</b> ho, khạc đờm, khò khè, khó thở khi gắng sức, giảm FEV₁; <b>bệnh bụi phổi silic (silicosis)</b> do silica tinh thể — xơ phổi không hồi phục, tiến triển cả sau khi ngừng tiếp xúc, tăng nguy cơ lao phổi, IARC nhóm 1; <b>talc có thể lẫn amiăng</b> → nguy cơ ung thư trung biểu mô; TiO₂ dạng bột hít phải được IARC xếp nhóm 2B.`},
+{h:"Bước 5 — Nhóm ④ Chất tạo màng và phụ gia",b:`<b>Isocyanat trong hệ PU resin</b> — tác nhân gây <b>hen nghề nghiệp</b> và viêm phổi quá mẫn hàng đầu của ngành sơn. Triệu chứng: khò khè, khó thở tăng về đêm, cuối tuần nghỉ thì đỡ; sau khi đã mẫn cảm thì nồng độ rất thấp cũng khởi phát cơn.<br>
+<b>Epoxy resin và chất đóng rắn amin</b> — gây mẫn cảm da mạnh, <b>viêm da tiếp xúc dị ứng</b> (quá mẫn type IV), biểu hiện chàm tay mạn tính, lan cả ngoài vùng tiếp xúc.<br>
+<b>Chất chống UV</b> (benzophenon, benzotriazol) và nonylphenol — nghi ngờ <b>rối loạn nội tiết</b>, ảnh hưởng sinh sản.`},
+{h:"Bước 6 — Kết bài bằng biện pháp kiểm soát",b:`Barem không đòi nhưng đây là ý thường được cộng điểm, và cũng là tinh thần của L.O.3. Trình bày theo <b>thứ bậc kiểm soát</b>:<br>
+<b>① Thay thế:</b> sơn gốc nước thay sơn gốc dung môi; bỏ bột màu chứa chì và cadmi; thay silica tinh thể bằng bột độn khác.<br>
+<b>② Kỹ thuật:</b> kín hóa khâu phối trộn, hút cục bộ tại điểm phát sinh bụi và hơi, hệ xử lý khí thải, thiết bị phòng nổ.<br>
+<b>③ Hành chính:</b> quan trắc môi trường lao động; giám sát sinh học (acid hippuric cho toluene, BLL cho chì); khám định kỳ có chụp X-quang phổi; luân chuyển công việc.<br>
+<b>④ PPE:</b> mặt nạ phin lọc hơi hữu cơ kết hợp lọc bụi, găng đúng vật liệu, kính kín, quần áo bảo hộ; tắm và thay đồ trước khi về nhà để tránh mang bụi chì về cho trẻ nhỏ.`}
+]},
+
+{
+n:4, lo:"L.O.3", diem:"1 + 1 điểm", chu:"Sơ đồ đường đi chất độc · ba điểm can thiệp",
+de:`Hằng ngày, bạn X phải lên phòng thí nghiệm hoá học để thực hiện các thí nghiệm.<br><br>
+<b>a.</b> Dựa vào sơ đồ đường đi của hóa chất khi vào cơ thể <b>(thí sinh cần vẽ hình)</b>, em hãy đề xuất các giai đoạn mà chúng ta có thể can thiệp để giảm thiểu lượng chất độc xâm nhập vào cơ thể. <i>(1 điểm)</i><br><br>
+<b>b.</b> Ứng với các giai đoạn nêu trên, em hãy trình bày giải pháp và đưa ra ví dụ cụ thể cho mỗi giai đoạn. <i>(1 điểm)</i>`,
+barem:[
+"<b>Ý a:</b> trình bày sơ đồ theo slide",
+"có thể can thiệp vào phơi nhiễm, đường đi vào cơ thể và bài tiết",
+"<b>Ý b:</b> phơi nhiễm: kỹ thuật ví dụ tủ hút, quạt hút, mở cửa thông thoáng",
+"Đường vào cơ thể: bảo vệ cơ quan hô hấp / da / mắt",
+"Bài tiết: hô hấp / tiết niệu / có thể vận động ngoài tăng tiết mồ hôi"
+],
+giai:[
+{h:"Bước 1 — Vẽ sơ đồ (bắt buộc, không vẽ là mất điểm)",b:`Vẽ các khối nối bằng mũi tên theo chiều dọc:<br><br>
+NGUỒN PHÁT SINH → <b>PHƠI NHIỄM</b> (chất độc có mặt trong môi trường quanh người) → <b>HẤP THU</b> (hô hấp · qua da và niêm mạc · tiêu hóa) → <b>PHÂN BỐ</b> theo máu tới các mô → <b>CHUYỂN HÓA</b> ở gan (pha 1 oxy hóa khử → pha 2 liên hợp), kèm nhánh <b>TÍCH LŨY ở mô đích → TÁC ĐỘNG ĐỘC</b> → <b>BÀI TIẾT</b> (thận–nước tiểu · mật–phân · phổi–hơi thở · mồ hôi).`},
+{h:"Bước 2 — Chú thích và đánh dấu điểm can thiệp",b:`<b>Ghi chú thích đầy đủ cho mọi khối</b> — hình không chú thích gần như không được tính điểm. Sau đó <b>khoanh tròn và đánh số ①②③ ngay trên hình</b> tại ba vị trí can thiệp. Giám khảo nhìn là thấy ngay ý.`},
+{h:"Bước 3 — Ý a, nêu ba giai đoạn can thiệp",b:`<b>① PHƠI NHIỄM</b> — chặn ngay từ môi trường, trước khi chất tới người.<br>
+<b>② ĐƯỜNG ĐI VÀO CƠ THỂ</b> — chặn tại các cửa ngõ hấp thu.<br>
+<b>③ BÀI TIẾT</b> — tăng tốc loại bỏ phần chất đã vào cơ thể.<br><br>
+Thêm một câu nhận xét: hiệu quả <b>giảm dần từ ① đến ③</b>; can thiệp càng sớm càng tốt, vì tới giai đoạn bài tiết thì tổn thương có thể đã xảy ra.`},
+{h:"Bước 4 — Ý b, giai đoạn PHƠI NHIỄM",b:`Đây là nhóm <b>biện pháp kỹ thuật</b>, đúng chữ barem dùng.<br>
+<b>Ví dụ cụ thể:</b> làm việc trong <b>tủ hút (fume hood)</b> với cửa tủ hạ ở mức an toàn khi thao tác chất bay hơi; <b>quạt hút cục bộ</b> đặt sát nguồn phát sinh; <b>mở cửa thông thoáng</b> và thông gió chung cho phòng.<br>
+<b>Bổ sung:</b> thay thế hóa chất độc bằng chất ít độc hơn (heptan thay n-hexan); dùng lượng tối thiểu; đậy nắp chai ngay sau khi lấy; lưu trong tủ chống cháy, dán nhãn GHS, có SDS tại chỗ; không san chiết vào chai nước uống.`},
+{h:"Bước 5 — Ý b, giai đoạn ĐƯỜNG VÀO CƠ THỂ",b:`Trình bày theo <b>từng cửa ngõ</b> như barem gợi ý.<br>
+<b>Hô hấp:</b> mặt nạ có <b>phin lọc hơi hữu cơ</b> (hộp lọc màu nâu). Lưu ý khẩu trang y tế và N95 chỉ chặn hạt, hoàn toàn không giữ được hơi; phin lọc có thời hạn bão hòa nên phải thay định kỳ.<br>
+<b>Da:</b> <b>găng tay chọn đúng vật liệu</b> theo bảng thời gian thấm — nitril không chống được dichloromethan và aceton; mặc áo blouse dài tay, quần dài, giày kín.<br>
+<b>Mắt:</b> kính bảo hộ kín; biết vị trí vòi rửa mắt khẩn cấp.<br>
+<b>Tiêu hóa:</b> không ăn uống trong phòng thí nghiệm, rửa tay trước khi ra khỏi phòng, không dùng miệng hút pipet.`},
+{h:"Bước 6 — Ý b, giai đoạn BÀI TIẾT",b:`<b>Qua tiết niệu:</b> uống nhiều nước sau ca làm việc.<br>
+<b>Qua hô hấp:</b> ra chỗ thoáng, hít thở sâu — hiệu quả với chất bay hơi.<br>
+<b>Qua mồ hôi:</b> vận động nhẹ ngoài trời.<br>
+<b>Bổ sung:</b> ăn đủ protein và chất chống oxy hóa để gan có nguyên liệu cho phản ứng liên hợp pha 2; <b>không uống rượu</b> trong ngày làm việc với dung môi vì cạnh tranh CYP2E1.`},
+{h:"Bước 7 — Kết bài",b:`Ba giai đoạn này tương ứng với <b>thứ bậc kiểm soát</b> trong an toàn lao động: biện pháp kỹ thuật tại nguồn hiệu quả nhất, PPE là lớp bảo vệ cuối cùng, còn tăng đào thải chỉ là biện pháp hỗ trợ, không thay thế được hai nhóm trên.`}
+]},
+
+{
+n:5, lo:"L.O.2", diem:"2 điểm", chu:"BHT thấm qua da — đọc hình",
+de:`BHT (Butylated Hydroxytoluene, hình 2.1) có tiềm năng gây hại cho con người như nguy cơ gây ung thư, gây rối loạn hormone… Tuy nhiên, một công ty mỹ phẩm vẫn sử dụng BHT để làm sản phẩm dầu dưỡng da.<br><br>
+<i>Hình 2.2 cho ba con đường hóa chất qua da, với ghi chú: Intracellular — con đường nội bào; Intercellular — con đường gian bào; Follicular — con đường qua nang lông; Close-up of penetration pathways through SC — hình phóng to con đường thấm nhập.</i><br><br>
+<b>Dựa vào hình 2.2, hãy giải thích con đường mà BHT từ sản phẩm đi vào da?</b>`,
+barem:[
+"Trình bày chất này đi qua da bằng con đường nội bào",
+"Trình bày được lí do: tính chất của BHT",
+"Trình bày được lí do: cấu trúc màng tế bào",
+"⇒ Kết luận đường đi qua các lớp"
+],
+giai:[
+{h:"Bước 1 — Nhận dạng câu hỏi",b:`Đây là <b>dạng C: đọc hình và giải thích cơ chế</b>. Trả lời theo bốn bước: ① gọi tên đúng con đường theo chú thích trên hình → ② nêu tính chất lý hóa của chất → ③ nêu cấu trúc hàng rào sinh học → ④ ghép hai yếu tố lại để kết luận.`},
+{h:"Bước 2 — Gọi tên ba con đường theo hình",b:`<b>Intracellular — con đường nội bào</b> (đi xuyên qua chính tế bào);<br>
+<b>Intercellular — con đường gian bào</b> (đi giữa các tế bào, qua chất nền lipid);<br>
+<b>Follicular — con đường qua nang lông</b> (qua nang lông, tuyến bã, tuyến mồ hôi).<br>
+Hình phóng to bên phải mô tả con đường thấm nhập qua <b>lớp sừng — stratum corneum (SC)</b>.`},
+{h:"Bước 3 — Kết luận con đường của BHT",b:`Theo đáp án của đề, BHT đi vào da chủ yếu bằng <b>con đường NỘI BÀO (intracellular)</b>, tức đi xuyên qua chính các tế bào sừng chứ không len giữa chúng.`},
+{h:"Bước 4 — Lý do thứ nhất: tính chất của BHT",b:`BHT là dẫn chất <b>phenol</b> có hai nhóm <b>tert-butyl</b> cồng kềnh ở vị trí 2 và 6 cùng một nhóm methyl ở vị trí 4.<br>
+<b>Khối lượng phân tử khoảng 220 Da</b>, nhỏ hơn ngưỡng <b>500 Dalton</b> nên thỏa điều kiện thấm qua da.<br>
+Phân tử <b>rất thân dầu (Log P cao)</b> nhờ bộ khung hydrocarbon và hai nhóm tert-butyl.<br>
+Nhóm –OH duy nhất <b>bị hai nhóm tert-butyl che chắn</b> nên khả năng tạo liên kết hydro rất kém, mà càng ít liên kết hydro thì càng dễ khuếch tán.<br>
+Phân tử <b>hầu như không ion hóa ở pH của da</b>, nên không bị lớp sừng tích điện âm đẩy ra.`},
+{h:"Bước 5 — Lý do thứ hai: cấu trúc màng tế bào",b:`Lớp sừng có cấu trúc <b>"gạch và vữa"</b> — "gạch" là các <b>corneocyte</b> chứa bó keratin liên kết chéo, "vữa" là <b>chất nền lipid gian bào</b>.<br>
+Màng của tế bào là <b>lớp lipid kép (phospholipid bilayer)</b>. Một chất <b>thân dầu mạnh</b> như BHT <b>hòa tan được vào lớp lipid kép</b> này, nên có thể <b>đi xuyên trực tiếp qua tế bào</b> thay vì phải đi vòng theo khe gian bào.`},
+{h:"Bước 6 — Kết luận đường đi qua các lớp",b:`BHT từ dầu dưỡng da → thấm qua <b>lớp sừng</b> theo con đường nội bào → qua các lớp <b>biểu bì</b> → tới <b>trung bì</b> nơi có mạng mao mạch → một phần vào <b>tuần hoàn chung</b> gây <b>tác động toàn thân</b> (nguy cơ rối loạn nội tiết và gây ung thư như đề nêu), phần còn lại giữ lại trong da gây <b>tác động cục bộ</b>.`},
+{h:"Bước 7 — Ý bổ sung lấy thêm điểm",b:`Dầu dưỡng da là sản phẩm <b>leave-on</b> với <b>hệ số lưu lại RF = 1</b>, tiếp xúc nhiều giờ trên diện tích lớn, nên tổng liều phơi nhiễm cao hơn hẳn sản phẩm rinse-off (RF = 0,01). Đây là lý do phải kiểm soát nồng độ BHT trong loại sản phẩm này chặt hơn.`},
+{h:"⚠ Lưu ý quan trọng khi học",b:`Nhiều tài liệu độc chất học cho rằng <b>con đường GIAN BÀO mới là con đường chính của phần lớn hợp chất</b>, vì hàng rào lipid gian bào là liên tục; và chất quá thân dầu (Log P &gt; 3) thường <b>bị giữ lại trong lớp sừng</b>. Tuy nhiên <b>đáp án của đề thi ghi rõ là con đường nội bào</b>, với lập luận dựa trên tính thân dầu của BHT và bản chất lipid kép của màng tế bào. <b>Khi đi thi nên trả lời theo hướng của thầy</b>, và có thể ghi thêm một câu so sánh với con đường gian bào để thể hiện hiểu rõ bản chất.`}
+]}
+]},
+
+/* ============================================================
+   ĐỀ 2 — TỰ LUYỆN
+   ============================================================ */
+{
+code:"TL-01",
+real:false,
+title:"Đề tự luyện số 1 — cùng cấu trúc đề thật",
+meta:{
+  truong:"Đề do soạn thêm, mô phỏng đúng cấu trúc đề CH4125",
+  mon:"ĐỘC CHẤT HỌC", ma:"CH4125", hk:"Tự luyện",
+  ngay:"—", tg:"70 phút", so:"5 câu",
+  ghichu:"Làm bài trong 70 phút, viết ra giấy trước rồi mới mở lời giải. Thang điểm 10, mỗi ý nhỏ 1 điểm."
+},
+qs:[
+{
+n:1, lo:"L.O.1", diem:"1 + 1 điểm", chu:"Tương tác rượu – dung môi · giám sát sinh học",
+de:`Anh K làm thợ sơn trong một xưởng cơ khí, hằng ngày tiếp xúc với toluene. Sau mỗi ca làm việc anh thường cùng đồng nghiệp uống rượu.<br><br>
+<b>a.</b> Hãy giải thích vì sao thói quen uống rượu ngay sau ca làm việc lại làm tăng nguy cơ tổn thương sức khỏe cho anh K. <i>(1 điểm)</i><br><br>
+<b>b.</b> Nêu chỉ số giám sát sinh học dùng cho phơi nhiễm toluene và giải thích cách sử dụng chỉ số này trong y học lao động. <i>(1 điểm)</i>`,
+barem:[
+"<b>Ý a:</b> Nêu được toluene và ethanol cùng chuyển hóa qua hệ enzyme CYP2E1 ở gan",
+"Nêu được cơ chế cạnh tranh enzyme làm chậm chuyển hóa toluene, kéo dài thời gian tồn tại trong cơ thể",
+"Nêu được tác dụng cộng hợp trên thần kinh trung ương và trên gan",
+"<b>Ý b:</b> Nêu đúng chỉ số acid hippuric niệu (và o-cresol niệu)",
+"Giải thích được nguyên lý: đo chất chuyển hóa trong nước tiểu phản ánh liều đã hấp thu",
+"Nêu được thời điểm lấy mẫu và ý nghĩa so sánh với giá trị giới hạn sinh học"
+],
+giai:[
+{h:"Bước 1 — Ý a, xác định bản chất vấn đề",b:`Đây là câu về <b>tương tác giữa hai chất cùng chuyển hóa qua một hệ enzyme</b>. Cần chỉ ra điểm giao nhau trong chuyển hóa rồi mới nói tới hậu quả.`},
+{h:"Bước 2 — Ý a, cơ chế cạnh tranh enzyme",b:`Toluene được chuyển hóa ở gan chủ yếu qua hệ <b>cytochrome P450, đặc biệt là CYP2E1</b>, tạo thành acid benzoic rồi liên hợp với glycin cho <b>acid hippuric</b> thải qua nước tiểu.<br>
+<b>Ethanol cũng chuyển hóa qua CYP2E1</b> (bên cạnh con đường ADH chính).<br>
+Khi hai chất cùng có mặt, chúng <b>cạnh tranh cùng một enzyme</b> → chuyển hóa toluene bị <b>chậm lại</b> → toluene tồn tại trong máu và mô lâu hơn, nồng độ đỉnh cao hơn → <b>kéo dài và làm nặng tác động độc thần kinh</b>.`},
+{h:"Bước 3 — Ý a, tác dụng cộng hợp",b:`<b>Trên thần kinh trung ương:</b> cả ethanol và toluene đều là chất thân dầu gây <b>ức chế thần kinh trung ương theo cơ chế narcosis</b> (hòa tan vào màng lipid neuron, tăng cường GABA_A, ức chế NMDA). Dùng cùng lúc gây <b>tác dụng cộng hợp hoặc hiệp lực</b>: say nặng hơn, mất phối hợp động tác, tăng nguy cơ tai nạn trên đường về.<br>
+<b>Trên gan:</b> cả hai đều gây stress oxy hóa và làm cạn kiệt glutathione → nguy cơ viêm gan nhiễm độc tăng.<br>
+<b>Lâu dài:</b> nghiện rượu mạn còn <b>cảm ứng CYP2E1</b>, làm tăng hoạt hóa sinh học nhiều dung môi khác thành chất độc hơn — ví dụ kinh điển là CCl₄ thành gốc tự do •CCl₃.`},
+{h:"Bước 4 — Ý a, kết luận và khuyến nghị",b:`Thói quen này làm anh K vừa chịu <b>liều toluene hiệu dụng cao hơn</b>, vừa chịu <b>tác động cộng hợp trên thần kinh và gan</b>. Khuyến nghị: không uống rượu trong ngày làm việc với dung môi; tăng cường thông gió và dùng mặt nạ phin lọc hơi hữu cơ; khám chức năng gan định kỳ.`},
+{h:"Bước 5 — Ý b, nêu đúng chỉ số",b:`Chỉ số giám sát sinh học cho phơi nhiễm toluene là <b>acid hippuric trong nước tiểu</b>, ngoài ra còn dùng <b>o-cresol niệu</b> và <b>toluene trong máu</b>. Trong đó o-cresol đặc hiệu hơn vì acid hippuric cũng sinh ra từ thực phẩm chứa acid benzoic.`},
+{h:"Bước 6 — Ý b, nguyên lý của giám sát sinh học",b:`Quan trắc môi trường chỉ đo <b>nồng độ chất trong không khí</b>, không phản ánh được lượng thực sự vào cơ thể — vì còn phụ thuộc cường độ lao động (thông khí phút), hiệu quả của PPE và hấp thu qua da.<br>
+<b>Giám sát sinh học đo chất chuyển hóa trong dịch cơ thể</b> nên phản ánh <b>liều đã hấp thu thực tế qua mọi đường</b>. Đây là ưu điểm quyết định.`},
+{h:"Bước 7 — Ý b, cách sử dụng trong thực tế",b:`<b>Thời điểm lấy mẫu:</b> nước tiểu <b>cuối ca làm việc</b>, cuối tuần làm việc — vì acid hippuric có thời gian bán thải ngắn.<br>
+<b>So sánh:</b> đối chiếu với <b>giá trị giới hạn sinh học</b> do cơ quan quản lý ban hành; vượt ngưỡng nghĩa là biện pháp kiểm soát đang không hiệu quả.<br>
+<b>Hành động tiếp theo:</b> rà soát hệ thống hút cục bộ, kiểm tra việc sử dụng PPE, xem xét luân chuyển công việc, khám sức khỏe chuyên sâu cho người có chỉ số cao.<br>
+<b>Mở rộng:</b> kể thêm vài cặp chất – chỉ dấu để lấy điểm: xylene → acid methylhippuric; benzen → acid S-phenylmercapturic; n-hexan → 2,5-hexandion; trichloroethylen → acid trichloroacetic; chì → BLL.`}
+]},
+{
+n:2, lo:"L.O.1", diem:"1 + 1 điểm", chu:"PTWI · tính toán phơi nhiễm",
+de:`<b>Bảng 2.1: Lượng ăn vào hàng tuần có thể chấp nhận được tạm thời (PTWI) theo QCVN 8-2:2011/BYT</b>
+<table class="tb"><tr><th>TT</th><th>Kim loại nặng</th><th>PTWI (mg/kg thể trọng)</th><th>Ghi chú</th></tr>
+<tr><td>1</td><td>Arsen (As)</td><td>0,015</td><td>Tính theo asen vô cơ</td></tr>
+<tr><td>2</td><td>Cadmi (Cd)</td><td>0,007</td><td></td></tr>
+<tr><td>3</td><td>Chì (Pb)</td><td>0,025</td><td></td></tr>
+<tr><td>4</td><td>Thủy ngân (Hg)</td><td>0,005</td><td></td></tr>
+<tr><td>5</td><td>Methyl thủy ngân (MeHg)</td><td>0,0016</td><td></td></tr>
+<tr><td>6</td><td>Thiếc (Sn)</td><td>14</td><td></td></tr></table>
+<b>a.</b> PTWI là viết tắt của chữ gì, ý nghĩa ra sao? Vì sao chỉ tiêu asen lại ghi chú "tính theo asen vô cơ"? Dựa vào bảng, hãy sắp xếp thứ tự độc tính của các kim loại và giải thích. <i>(1 điểm)</i><br><br>
+<b>b.</b> Một phụ nữ nặng 50 kg có thói quen ăn 300 g cá kiếm mỗi tuần. Cá kiếm chứa trung bình 1,0 mg MeHg/kg. Hãy tính lượng MeHg nạp vào và nhận xét. <i>(1 điểm)</i>`,
+barem:[
+"<b>Ý a:</b> Nêu đúng tên đầy đủ và ý nghĩa của PTWI, giải thích vì sao tính theo tuần",
+"Giải thích được nguyên lý dạng tồn tại (speciation): asen hữu cơ không độc, asen vô cơ mới độc",
+"Sắp xếp đúng thứ tự độc tính theo PTWI từ nhỏ đến lớn và giải thích",
+"<b>Ý b:</b> Tính đúng giới hạn PTWI của người này",
+"Tính đúng lượng MeHg thực tế nạp vào và tỷ lệ so với PTWI",
+"Nhận xét và đưa ra khuyến nghị phù hợp, có lưu ý nhóm nhạy cảm"
+],
+giai:[
+{h:"Bước 1 — Ý a, giải thích ký hiệu",b:`<b>PTWI = Provisional Tolerable Weekly Intake</b> — lượng ăn vào hàng tuần có thể chấp nhận được <b>tạm thời</b>, đơn vị mg/kg thể trọng mỗi tuần.<br>
+Ý nghĩa: là mức mà một người có thể ăn vào <b>suốt đời</b> mà không gây nguy cơ đáng kể cho sức khỏe.`},
+{h:"Bước 2 — Ý a, vì sao tính theo TUẦN",b:`Kim loại nặng là chất <b>tích lũy sinh học</b> với thời gian bán thải rất dài — Cd 10–30 năm, Pb ở xương 20–30 năm. Tác động của chúng mang tính <b>tích lũy dài hạn</b> chứ không phụ thuộc lượng ăn vào từng ngày: ăn nhiều hôm nay rồi ít ngày mai không làm thay đổi nguy cơ. Lấy mốc theo tuần phản ánh thực tế ăn uống đúng hơn.<br>
+Ngược lại, phụ gia thực phẩm dùng chỉ số <b>ADI theo ngày</b> vì chúng được thải nhanh.<br>
+Chữ <b>"tạm thời"</b> phản ánh việc dữ liệu khoa học vẫn đang được cập nhật nên giá trị có thể thay đổi.`},
+{h:"Bước 3 — Ý a, giải thích ghi chú 'tính theo asen vô cơ'",b:`Đây là ứng dụng của nguyên lý <b>dạng tồn tại hóa học (speciation)</b> — độc tính không do nguyên tố mà do dạng hóa học cụ thể.<br>
+<b>Asen hữu cơ</b> (arsenobetain, arsenocholin trong hải sản) <b>không gây ảnh hưởng tới sức khỏe</b>, thải nhanh qua nước tiểu.<br>
+<b>Asen vô cơ</b> mới độc; trong đó <b>As³ (asenit) độc hơn As⁵ (asenat)</b>, và As³ chính là thạch tín.<br>
+Vì vậy nếu đo <b>asen tổng</b> rồi so với PTWI thì sẽ cho kết luận sai. Ví dụ thực tế: <b>vụ "nước mắm nhiễm asen" năm 2016</b> — công bố 67% mẫu vượt ngưỡng, gây hoang mang; nhưng asen trong nước mắm là asen hữu cơ từ cá biển, không độc. Sau đó 50 cơ quan báo chí bị xử phạt.`},
+{h:"Bước 4 — Ý a, sắp xếp thứ tự độc tính",b:`<b>Nguyên tắc: PTWI càng nhỏ thì chất càng độc.</b><br>
+Thứ tự độc giảm dần: <b>MeHg (0,0016) &gt; Hg (0,005) &gt; Cd (0,007) &gt; As (0,015) &gt; Pb (0,025) &gt; Sn (14)</b>.<br>
+<b>Giải thích hai đầu:</b> MeHg thấp nhất vì gây độc thần kinh trung ương, <b>qua được hàng rào máu–não và nhau thai</b>, gây tổn thương vĩnh viễn cho thai nhi — bệnh Minamata bẩm sinh là minh chứng. Sn cao nhất (gấp gần 9000 lần MeHg) vì chủ yếu gây kích ứng tiêu hóa cấp tính và không tích lũy mạnh.`},
+{h:"Bước 5 — Ý b, tính toán",b:`<b>Bước 1 — Giới hạn PTWI của người này:</b><br>
+0,0016 mg/kg × 50 kg = <b>0,08 mg MeHg mỗi tuần</b>.<br><br>
+<b>Bước 2 — Lượng MeHg thực tế nạp vào:</b><br>
+1,0 mg/kg × 0,3 kg = <b>0,30 mg MeHg mỗi tuần</b>.<br><br>
+<b>Bước 3 — So sánh:</b><br>
+0,30 ÷ 0,08 = <b>3,75 lần PTWI</b>, tức <b>vượt 375%</b>.`},
+{h:"Bước 6 — Ý b, nhận xét",b:`Chỉ riêng một bữa cá kiếm mỗi tuần đã làm lượng MeHg nạp vào <b>cao gấp gần 4 lần ngưỡng cho phép</b>, chưa kể các nguồn hải sản khác.<br>
+<b>Nguyên nhân:</b> cá kiếm là <b>cá săn mồi lớn, sống lâu</b>, nằm ở bậc dinh dưỡng cao nên tích tụ MeHg qua hiện tượng <b>khuếch đại sinh học (biomagnification)</b> — nồng độ tăng dần theo bậc dinh dưỡng trong chuỗi thức ăn.`},
+{h:"Bước 7 — Ý b, khuyến nghị",b:`<b>Giảm tần suất</b> ăn cá săn mồi lớn: cá kiếm, cá ngừ mắt to, cá mập, cá thu vua — chuyển sang cá nhỏ, cá nuôi, cá sống ngắn ngày như cá hồi, cá trích, cá cơm, cá rô phi.<br>
+<b>Đa dạng hóa nguồn đạm</b>, không ăn mãi một loại hải sản.<br>
+<b>Nhóm nhạy cảm cần đặc biệt lưu ý:</b> phụ nữ mang thai, phụ nữ dự định mang thai, phụ nữ cho con bú và trẻ nhỏ — vì MeHg <b>qua được nhau thai và vào sữa mẹ</b>, gây khiếm khuyết phát triển thần kinh không hồi phục ở trẻ.<br>
+<b>Lưu ý về bản chất PTWI:</b> vượt một tuần không có nghĩa là ngộ độc ngay, nhưng vượt kéo dài nhiều năm thì nguy cơ rõ rệt. Nguyên tắc quản lý là <b>ALARA</b> — giảm phơi nhiễm xuống mức thấp nhất có thể đạt được một cách hợp lý.`}
+]},
+{
+n:3, lo:"L.O.3", diem:"2 điểm", chu:"Nguy cơ nghề nghiệp — tái chế ắc quy chì",
+de:`Một cơ sở tái chế ắc quy chì thủ công thực hiện các công đoạn: đập vỡ vỏ ắc quy, tách bản cực chì, <b>nấu chảy chì trong lò thủ công</b>, đúc thành thỏi; nước acid trong ắc quy được đổ ra nền xưởng. Công nhân làm việc trong nhà xưởng mái tôn kín, không có hệ thống hút, chỉ đeo khẩu trang vải, ăn trưa ngay tại chỗ làm. Nhiều công nhân mang quần áo bảo hộ về nhà giặt.<br><br>
+<b>Hãy phân tích các nguy cơ độc hại tại cơ sở này và đề xuất biện pháp kiểm soát.</b>`,
+barem:[
+"Phân tích nguy cơ do hơi chì và bụi chì: đường phơi nhiễm, hệ cơ quan, triệu chứng lâm sàng",
+"Phân tích nguy cơ do acid và các khí sinh ra khi nấu chảy",
+"Nêu được nhóm nguy cơ đặc biệt và hiện tượng phơi nhiễm thứ cấp tại gia đình",
+"Nêu được chỉ số giám sát sinh học và nguyên tắc xử trí",
+"Đề xuất biện pháp kiểm soát theo thứ bậc"
+],
+giai:[
+{h:"Bước 1 — Lập khung bài làm",b:`Chia theo <b>công đoạn</b> và theo <b>nhóm hóa chất</b>: ① hơi chì và bụi chì; ② acid sulfuric; ③ khí sinh ra khi nấu chảy; ④ nguy cơ cho cộng đồng và gia đình. Sau đó kết bằng giám sát sinh học và biện pháp kiểm soát.`},
+{h:"Bước 2 — Nguy cơ do CHÌ, phần quan trọng nhất",b:`<b>Đường phơi nhiễm:</b> ① <b>hô hấp</b> — nấu chảy chì ở nhiệt độ cao sinh <b>hơi chì</b>, hơi này nguội lại tạo hạt rất mịn dưới 1 µm (fume) nên đi sâu tới phế nang; đập vỡ vỏ sinh <b>bụi chì</b>; ② <b>tiêu hóa</b> — ăn trưa tại chỗ làm với tay dính bụi chì, đây là đường bị xem nhẹ nhất nhưng rất quan trọng ở lao động thủ công.<br><br>
+<b>Động học:</b> chì phân bố vào máu rồi mô mềm, cuối cùng <b>khoảng 90% lắng đọng ở xương với thời gian bán thải 20–30 năm</b>; qua được nhau thai; thải qua nước tiểu và cả nước bọt.<br><br>
+<b>Cơ chế:</b> ức chế <b>ALAD và ferrochelatase</b> trong con đường tổng hợp heme gây thiếu máu; <b>thay thế Ca²⁺ và Zn²⁺</b> gây rối loạn dẫn truyền thần kinh; gắn nhóm thiol bất hoạt enzyme; stress oxy hóa.<br><br>
+<b>Hệ cơ quan và triệu chứng:</b> <b>Máu</b> — thiếu máu nhược sắc, hồng cầu có hạt ưa kiềm. <b>Tiêu hóa</b> — cơn đau bụng chì, buồn nôn, chán ăn. <b>Miệng</b> — <b>đường viền Burton</b> xanh xám dọc viền nướu (do chì thải qua nước bọt gặp H₂S của vi khuẩn mảng bám tạo PbS). <b>Thần kinh trung ương</b> — đau đầu, cáu gắt, giảm trí nhớ và tập trung. <b>Thần kinh ngoại biên</b> — tê bì, <b>liệt cơ duỗi cổ tay (wrist drop)</b>. <b>Thận</b> — viêm thận kẽ mạn. <b>Sinh sản</b> — giảm số lượng tinh trùng, sảy thai, thai chết lưu, sinh non.`},
+{h:"Bước 3 — Nguy cơ do ACID và khí khi nấu chảy",b:`<b>Acid sulfuric đổ ra nền xưởng:</b> bỏng hóa chất da và mắt; hơi acid và sol khí gây kích ứng, viêm đường hô hấp, <b>mòn men răng</b> ở công nhân tiếp xúc lâu dài; đổ xuống nền còn gây <b>ô nhiễm đất và nước ngầm</b>, hòa tan chì làm chì lan ra môi trường.<br>
+<b>Khi nấu chảy:</b> ngoài hơi chì còn sinh <b>khí SO₂</b> (từ chì sulfat), <b>CO</b> do đốt nhiên liệu không hoàn toàn trong lò thủ công, và <b>bụi mịn PM₂.₅</b>. Nhà xưởng mái tôn kín không có hút làm nồng độ tích tụ rất cao.`},
+{h:"Bước 4 — Nhóm nguy cơ đặc biệt và phơi nhiễm thứ cấp",b:`<b>Phơi nhiễm thứ cấp tại gia đình ("take-home exposure")</b> — bụi chì bám trên quần áo, giày, tóc được mang về nhà. <b>Trẻ em trong gia đình công nhân</b> là nạn nhân gián tiếp, và là nhóm nhạy cảm nhất vì:<br>
+① <b>hấp thu chì qua tiêu hóa 40–50%</b> so với người lớn chỉ 10–15%;<br>
+② não đang phát triển, chì gây <b>giảm IQ, rối loạn hành vi, chậm phát triển</b> và <b>không có ngưỡng an toàn</b>;<br>
+③ thói quen đưa tay lên miệng làm tăng phơi nhiễm.<br>
+<b>Phụ nữ mang thai</b> — chì qua nhau thai; chì tích trong xương mẹ còn được <b>huy động trở lại máu</b> khi mang thai.<br>
+Việt Nam đã ghi nhận nhiều vụ <b>ngộ độc chì hàng loạt ở trẻ em tại các làng nghề tái chế ắc quy</b>.`},
+{h:"Bước 5 — Giám sát sinh học và xử trí",b:`<b>Chỉ số:</b> <b>BLL — Blood Lead Level</b>, nồng độ chì trong máu. Ngoài ra có thể đo ALA niệu, protoporphyrin hồng cầu.<br>
+<b>Xử trí khi nhiễm độc:</b> ① <b>cắt nguồn phơi nhiễm</b> — bắt buộc và đầu tiên; ② điều trị hỗ trợ; ③ <b>liệu pháp tạo phức (chelation)</b> khi có chỉ định — <b>DMSA (succimer)</b> đường uống ưu tiên cho trẻ em, <b>CaNa₂-EDTA</b> và <b>BAL</b> cho ca nặng.<br>
+<b>Hạn chế cần nêu:</b> chelation <b>không chọn lọc</b> nên kéo theo cả Zn, Cu, Ca; <b>không lấy được chì đã nằm sâu trong xương</b> nên BLL có thể tăng trở lại sau khi ngưng thuốc; và <b>không hồi phục được tổn thương thần kinh đã xảy ra ở trẻ</b>.`},
+{h:"Bước 6 — Biện pháp kiểm soát theo thứ bậc",b:`<b>① Loại bỏ / thay thế:</b> chấm dứt tái chế thủ công, chuyển về cơ sở tái chế công nghiệp có kiểm soát khí thải và xử lý nước thải.<br>
+<b>② Kỹ thuật:</b> <b>kín hóa và hút cục bộ tại lò nấu</b>; hệ thống lọc bụi (túi vải hoặc lọc tĩnh điện) trước khi xả; thu gom và trung hòa acid thay vì đổ ra nền; nền xưởng chống thấm, dễ rửa.<br>
+<b>③ Hành chính:</b> quan trắc môi trường lao động; <b>xét nghiệm BLL định kỳ</b> cho công nhân; <b>cấm tuyệt đối ăn uống và hút thuốc tại nơi làm việc</b>; bố trí nhà ăn riêng và chỗ rửa tay; <b>bắt buộc tắm và thay quần áo trước khi về nhà</b>, giặt đồ bảo hộ tại xưởng — đây là biện pháp then chốt chặn phơi nhiễm thứ cấp; không bố trí phụ nữ mang thai làm công việc này.<br>
+<b>④ PPE:</b> <b>mặt nạ có phin lọc bụi đạt chuẩn</b> (khẩu trang vải hoàn toàn vô dụng với bụi và hơi chì), găng tay, kính bảo hộ, quần áo bảo hộ để lại xưởng.<br>
+<b>⑤ Cộng đồng:</b> sàng lọc BLL cho trẻ em sống gần cơ sở; xử lý đất nhiễm; di dời cơ sở ra khỏi khu dân cư.`}
+]},
+{
+n:4, lo:"L.O.3", diem:"1 + 1 điểm", chu:"Vẽ sơ đồ phân loại độc chất thực phẩm · kiểm soát bếp ăn tập thể",
+de:`Một trường tiểu học có bếp ăn bán trú phục vụ 800 học sinh.<br><br>
+<b>a.</b> Hãy <b>vẽ sơ đồ</b> phân loại các nhóm chất độc có thể có trong thực phẩm và cho ví dụ cho mỗi nhóm. <i>(1 điểm)</i><br><br>
+<b>b.</b> Ứng với từng nhóm, hãy đề xuất biện pháp kiểm soát cụ thể cho bếp ăn này. <i>(1 điểm)</i>`,
+barem:[
+"<b>Ý a:</b> Vẽ được sơ đồ bốn nhóm chất độc trong thực phẩm, có chú thích",
+"Cho được ví dụ cụ thể cho mỗi nhóm",
+"<b>Ý b:</b> Nêu biện pháp kiểm soát cho nhóm độc tố tự nhiên và nhóm chất ô nhiễm",
+"Nêu biện pháp kiểm soát cho nhóm chất thêm vào và nhóm sinh ra khi chế biến",
+"Nêu được nguyên tắc bảo quản và quy định pháp lý liên quan"
+],
+giai:[
+{h:"Bước 1 — Ý a, vẽ sơ đồ bốn nhóm",b:`Vẽ một ô trung tâm "CHẤT ĐỘC TRONG THỰC PHẨM", tỏa ra bốn nhánh:<br><br>
+<b>A. ĐỘC TỐ TỰ NHIÊN</b> — có sẵn trong thực phẩm. Sáu phân nhóm: ① chất gây dị ứng (14 nhóm dị nguyên: sữa, trứng, cá, giáp xác, nhuyễn thể, đậu phộng, các loại hạt, đậu nành, gluten, cần tây, mù tạt, vừng, lupin, sulfit); ② độc tố thực vật (linamarin trong sắn sinh HCN, solanin trong khoai tây mọc mầm, lectin trong đậu đỏ sống); ③ độc tố nấm mốc và nấm độc (aflatoxin trong lạc mốc, amanitin trong nấm độc); ④ độc tố biển (tetrodotoxin trong cá nóc, histamin trong cá thu bảo quản kém); ⑤ kim loại nặng; ⑥ độc tố vi khuẩn (<i>S. aureus</i>, <i>B. cereus</i>, <i>C. botulinum</i>).<br><br>
+<b>B. CHẤT Ô NHIỄM</b> — nhiễm vào ngoài ý muốn: dư lượng thuốc bảo vệ thực vật, dư lượng kháng sinh và thuốc thú y, kim loại nặng từ đất và nước tưới, chất từ bao bì (BPA, phthalat, vi nhựa).<br><br>
+<b>C. CHẤT ĐƯỢC THÊM VÀO</b> — chủ ý thêm: phụ gia hợp pháp dùng sai liều hoặc sai đối tượng; chất cấm như <b>hàn the (borax)</b> tạo giòn dai, <b>phẩm màu công nghiệp</b> (Rhodamin B, Sudan, vàng ô).<br><br>
+<b>D. SINH RA TRONG CHẾ BIẾN</b> — bốn chất chính: <b>acrylamid</b> (nướng, rang, chiên trên 120 °C), <b>PAH/benzo[a]pyren</b> (khói do mỡ cháy), <b>amin thơm đa vòng PAA</b> (nấu thực phẩm giàu protein ở nhiệt độ cao, không sinh khi luộc hay nướng lò), <b>nitrosamin</b> (nitrit + amin bậc hai trong môi trường acid).<br><br>
+<b>Mẹo nhớ:</b> Tự nhiên – Ô nhiễm – Thêm vào – Chế biến.`},
+{h:"Bước 2 — Ý b, kiểm soát nhóm A (độc tố tự nhiên)",b:`<b>Vi sinh vật — nguy cơ lớn nhất với bếp ăn tập thể:</b> áp dụng <b>Năm chìa khóa an toàn thực phẩm của WHO</b> — giữ sạch; để riêng sống và chín; nấu kỹ (tâm thực phẩm trên 70 °C); giữ ở nhiệt độ an toàn; dùng nước và nguyên liệu an toàn. Tuyệt đối không để thức ăn trong <b>vùng nhiệt độ nguy hiểm 5–60 °C quá 2 giờ</b> — với 800 suất ăn, thời gian từ lúc nấu xong tới lúc học sinh ăn là điểm rủi ro nhất, cần giữ nóng trên 60 °C.<br>
+<b>Không dùng cơm nguội để qua đêm</b> làm cơm chiên — <i>B. cereus</i> sinh <b>cereulide bền nhiệt</b>, hâm lại không diệt được.<br>
+<b>Dị ứng:</b> lập danh sách học sinh dị ứng, công khai thành phần món ăn, <b>tránh nhiễm chéo</b> trong chế biến vì dị ứng không phụ thuộc liều — một lượng rất nhỏ cũng gây sốc phản vệ.<br>
+<b>Nấm mốc:</b> kiểm tra lạc, ngô, gạo; <b>loại bỏ hoàn toàn</b> thực phẩm mốc, không cắt bỏ phần mốc rồi dùng tiếp vì aflatoxin bền nhiệt và đã lan trong thực phẩm.<br>
+<b>Không dùng</b> cá nóc, nấm rừng, sắn đắng, mật cá.`},
+{h:"Bước 3 — Ý b, kiểm soát nhóm B (chất ô nhiễm)",b:`<b>Nguồn cung ứng:</b> chỉ mua từ nhà cung cấp có <b>hợp đồng, có chứng nhận VietGAP hoặc tương đương</b>, có hồ sơ <b>truy xuất nguồn gốc</b>.<br>
+<b>Sơ chế:</b> rửa rau <b>dưới vòi nước chảy</b> (hiệu quả hơn ngâm), ngâm nước muối loãng rồi rửa lại, gọt vỏ khi có thể. Lưu ý <b>rửa không loại được thuốc nội hấp</b>.<br>
+<b>Đa dạng hóa nguồn thực phẩm</b> — không mua mãi một nơi, một loại, để tránh tích lũy một loại dư lượng.<br>
+<b>Bao bì:</b> không đựng canh nóng trong hộp xốp, không hâm thức ăn trong hộp nhựa không có ký hiệu microwave safe; ưu tiên khay inox.`},
+{h:"Bước 4 — Ý b, kiểm soát nhóm C (chất thêm vào)",b:`Chỉ dùng phụ gia <b>trong danh mục cho phép</b> theo <b>Thông tư 24/2019/TT-BYT</b>, đúng đối tượng thực phẩm, <b>không vượt mức tối đa (ML)</b>, có nhãn và nguồn gốc rõ ràng.<br>
+<b>Tuyệt đối không dùng hàn the</b> trong giò chả, không dùng <b>phẩm màu công nghiệp</b>; không mua phụ gia trôi nổi ở chợ hóa chất.<br>
+Yêu cầu nhà cung cấp giò chả, chả cá cam kết không hàn the; có thể <b>test nhanh hàn the</b> bằng giấy nghệ (chuyển màu đỏ cam).<br>
+Nguyên tắc đạo đức: <b>không dùng phụ gia để che giấu thực phẩm kém chất lượng hoặc đã hư hỏng</b>.`},
+{h:"Bước 5 — Ý b, kiểm soát nhóm D (sinh ra khi chế biến)",b:`<b>Hạn chế món chiên rán và nướng than</b> trong thực đơn trẻ em; ưu tiên <b>luộc, hấp, kho</b> — luộc và hấp không sinh acrylamid vì nhiệt độ không vượt 100 °C, và PAA cũng không hình thành khi luộc.<br>
+<b>Nếu chiên:</b> chiên tới màu vàng nhạt, <b>không để cháy sém</b>; không bảo quản khoai tây trong tủ lạnh vì lạnh làm tăng đường khử dẫn tới tăng acrylamid; <b>không dùng lại dầu nhiều lần</b>, thay dầu khi sẫm màu hoặc có mùi khét.<br>
+<b>Nếu nướng:</b> không để thịt tiếp xúc trực tiếp lửa và khói, dùng giấy bạc, bỏ phần cháy đen, ướp thịt trước khi nướng.<br>
+<b>Hạn chế thịt chế biến sẵn</b> (xúc xích, giăm bông) vì nitrosamin — IARC xếp thịt chế biến sẵn vào nhóm 1.`},
+{h:"Bước 6 — Kết bài: quy định pháp lý và quản lý",b:`<b>Khung pháp lý:</b> Luật An toàn thực phẩm 2010; Nghị định 15/2018/NĐ-CP; Thông tư 24/2019/TT-BYT về phụ gia; QCVN 8-1, 8-2, 8-3:2011/BYT về giới hạn độc tố vi nấm, kim loại nặng và vi sinh vật.<br>
+<b>Quản lý bếp ăn:</b> <b>lưu mẫu thức ăn 24 giờ</b> theo quy định; khám sức khỏe và tập huấn cho người chế biến; kiểm thực ba bước; có quy trình xử lý khi xảy ra ngộ độc tập thể (ngừng phục vụ, giữ mẫu, báo y tế dự phòng, đưa học sinh đi cấp cứu).`}
+]},
+{
+n:5, lo:"L.O.2", diem:"2 điểm", chu:"Acid salicylic qua da · leave-on và rinse-off",
+de:`Một hãng mỹ phẩm đưa <b>acid salicylic</b> vào hai dòng sản phẩm: <b>sữa rửa mặt</b> và <b>serum dưỡng da ban đêm</b>. Biết acid salicylic có khối lượng phân tử 138 Da, Log P khoảng 2,26 và pKa khoảng 3,0.<br><br>
+<b>Dựa vào các tính chất trên và cấu trúc của da, hãy giải thích con đường acid salicylic thấm vào da, vai trò của pH công thức, và vì sao giới hạn nồng độ cho hai dòng sản phẩm lại khác nhau.</b>`,
+barem:[
+"Phân tích được ba tính chất lý hóa và đối chiếu với điều kiện thấm qua da",
+"Nêu đúng con đường thấm và cấu trúc hàng rào da",
+"Giải thích được vai trò của pH công thức đối với mức ion hóa và khả năng thấm",
+"Phân biệt leave-on và rinse-off, nêu hệ số lưu lại",
+"Kết luận được vì sao giới hạn nồng độ khác nhau"
+],
+giai:[
+{h:"Bước 1 — Phân tích ba tính chất lý hóa",b:`<b>Khối lượng phân tử 138 Da</b> — nhỏ hơn nhiều so với ngưỡng <b>500 Dalton</b>, nên hoàn toàn thỏa điều kiện kích thước để thấm qua da.<br>
+<b>Log P ≈ 2,26</b> — nằm <b>trong khoảng tối ưu từ 1 đến 3</b>. Đây là điều kiện lý tưởng: đủ thân dầu để vào được lớp sừng giàu lipid, nhưng không quá thân dầu đến mức bị giữ lại trong lớp sừng như các chất có Log P &gt; 3.<br>
+<b>pKa ≈ 3,0</b> — là acid yếu, nên mức ion hóa <b>phụ thuộc mạnh vào pH</b> của môi trường.`},
+{h:"Bước 2 — Nêu cấu trúc hàng rào da",b:`Hàng rào chính là <b>lớp sừng (stratum corneum)</b>, cấu trúc <b>"gạch và vữa"</b>: "gạch" là các <b>corneocyte</b> chứa bó keratin liên kết chéo, "vữa" là <b>chất nền lipid gian bào</b> gồm ceramid, cholesterol và acid béo tự do — chính phần "vữa" này chịu trách nhiệm duy trì tính không thấm của da.`},
+{h:"Bước 3 — Kết luận con đường thấm",b:`Với Log P nằm trong khoảng tối ưu 1–3, acid salicylic đi chủ yếu theo <b>con đường GIAN BÀO (intercellular)</b> — khuếch tán qua chất nền lipid giữa các corneocyte. Đây là con đường chính của phần lớn hợp chất vì hàng rào lipid là liên tục.<br>
+Ngoài ra acid salicylic còn nổi tiếng với khả năng <b>thấm vào nang lông và tuyến bã (con đường follicular)</b> nhờ tính thân dầu — đây chính là lý do nó được dùng trị mụn, vì tác động được vào chỗ bít tắc trong nang lông. Ba con đường cùng tồn tại nhưng đóng góp khác nhau.`},
+{h:"Bước 4 — Vai trò của pH công thức",b:`Nguyên tắc: <b>acid yếu và base yếu thấm qua da tốt hơn ở dạng KHÔNG ion hóa</b>, vì phân tử mang điện bị <b>lớp sừng tích điện âm đẩy ra</b> và khó hòa tan vào lớp lipid.<br>
+Với pKa ≈ 3,0:<br>
+• Ở <b>pH thấp (gần 3 hoặc thấp hơn)</b>, phần lớn acid salicylic ở <b>dạng phân tử không ion hóa</b> → <b>thấm mạnh</b>, hiệu quả trị mụn cao nhưng kích ứng cũng mạnh hơn.<br>
+• Ở <b>pH trung tính (khoảng 7)</b>, chất chuyển gần như hoàn toàn sang <b>dạng salicylat ion hóa</b> → <b>thấm kém</b>, gần như mất tác dụng.<br>
+<b>Hệ quả thực tiễn:</b> hai sản phẩm cùng ghi nồng độ acid salicylic như nhau nhưng pH khác nhau sẽ cho hiệu quả và mức kích ứng rất khác nhau — pH thường được chỉnh trong khoảng 3–4 để cân bằng giữa hiệu quả và dung nạp.`},
+{h:"Bước 5 — Phân biệt leave-on và rinse-off",b:`<b>Sữa rửa mặt là RINSE-OFF</b> — được rửa trôi ngay, <b>hệ số lưu lại RF = 0,01</b>, nghĩa là chỉ khoảng <b>1%</b> lượng dùng còn lại trên da; thời gian tiếp xúc chỉ vài chục giây.<br>
+<b>Serum dưỡng ban đêm là LEAVE-ON</b> — lưu lại trên da, <b>RF = 1</b>, tức toàn bộ lượng bôi lưu lại; thời gian tiếp xúc nhiều giờ liền.<br>
+<b>Chênh lệch hệ số lưu lại là 100 lần</b>, chưa kể chênh lệch về thời gian tiếp xúc.`},
+{h:"Bước 6 — Giải thích vì sao giới hạn nồng độ khác nhau",b:`Mức phơi nhiễm thực tế của người dùng được tính theo công thức <b>CEL = (MDE × A × RF × C%) / SA</b>, trong đó RF là hệ số lưu lại và C% là nồng độ chất trong sản phẩm.<br>
+Vì <b>RF của leave-on lớn gấp 100 lần rinse-off</b>, nên với cùng một nồng độ C%, sản phẩm leave-on tạo ra <b>CEL lớn hơn rất nhiều</b>. Để hai dòng sản phẩm cùng đạt mức CEL an toàn như nhau, <b>nồng độ cho phép trong sản phẩm leave-on bắt buộc phải thấp hơn</b>.<br>
+Đây chính là nguyên tắc đã được áp dụng cho chất bảo quản MCI/MI: <b>15 ppm cho rinse-off nhưng chỉ 7,5 ppm cho leave-on</b>. Với acid salicylic, các quy định mỹ phẩm cũng đặt giới hạn thấp hơn cho sản phẩm lưu lại trên da so với sản phẩm rửa trôi.`},
+{h:"Bước 7 — Ý bổ sung lấy thêm điểm",b:`<b>Yếu tố làm tăng hấp thu cần cảnh báo:</b> da <b>bị hydrat hóa</b> sau khi rửa mặt hoặc tắm thì thấm mạnh hơn; <b>da đang viêm, trầy xước hoặc đã bị bong lớp sừng</b> do dùng sản phẩm tẩy tế bào chết thì hàng rào bảo vệ suy yếu, hấp thu tăng vọt; bôi trên <b>diện tích lớn</b> hoặc <b>băng kín</b> cũng làm tăng.<br>
+<b>Nguy cơ toàn thân:</b> acid salicylic hấp thu nhiều có thể gây <b>nhiễm độc salicylat</b> — ù tai, buồn nôn, thở nhanh, toan chuyển hóa. Vì vậy không khuyến cáo dùng trên diện rộng cho trẻ em và phụ nữ mang thai.`}
+]}
+]},
+
+/* ============================================================
+   ĐỀ 3 — TỰ LUYỆN
+   ============================================================ */
+{
+code:"TL-02",
+real:false,
+title:"Đề tự luyện số 2 — cùng cấu trúc đề thật",
+meta:{
+  truong:"Đề do soạn thêm, mô phỏng đúng cấu trúc đề CH4125",
+  mon:"ĐỘC CHẤT HỌC", ma:"CH4125", hk:"Tự luyện",
+  ngay:"—", tg:"70 phút", so:"5 câu",
+  ghichu:"Làm bài trong 70 phút, viết ra giấy trước rồi mới mở lời giải. Thang điểm 10, mỗi ý nhỏ 1 điểm."
+},
+qs:[
+{
+n:1, lo:"L.O.1", diem:"1 + 1 điểm", chu:"Xử trí ngộ độc · gây nôn · loại trừ chất độc",
+de:`Một bé trai 3 tuổi uống nhầm dầu hỏa được người nhà đựng trong chai nước ngọt. Bé ho sặc sụa, sau đó nôn một ít và quấy khóc.<br><br>
+<b>a.</b> Trong tình huống này có nên gây nôn cho bé không? Giải thích. Nêu các trường hợp chống chỉ định gây nôn. <i>(1 điểm)</i><br><br>
+<b>b.</b> Phân biệt phương pháp loại trừ chất độc trực tiếp và gián tiếp. Áp dụng cho trường hợp trên. <i>(1 điểm)</i>`,
+barem:[
+"<b>Ý a:</b> Trả lời đúng là KHÔNG gây nôn và giải thích được nguy cơ viêm phổi hóa chất",
+"Nêu đủ các trường hợp chống chỉ định gây nôn và lý do từng trường hợp",
+"<b>Ý b:</b> Định nghĩa và phân biệt được loại trừ trực tiếp và gián tiếp, cho ví dụ",
+"Áp dụng đúng vào tình huống của đề",
+"Nêu được nguyên tắc xử trí chung và biện pháp phòng ngừa"
+],
+giai:[
+{h:"Bước 1 — Ý a, trả lời dứt khoát trước",b:`<b>KHÔNG được gây nôn.</b> Phải nêu kết luận ngay đầu câu trả lời, rồi mới giải thích.`},
+{h:"Bước 2 — Ý a, giải thích nguy cơ",b:`Dầu hỏa là <b>hydrocarbon có độ nhớt thấp và sức căng bề mặt thấp</b>. Khi nôn, chất này <b>rất dễ bị hít vào phổi</b> và lan nhanh thành màng mỏng khắp phế nang, phá hủy <b>surfactant</b> gây xẹp phổi và <b>viêm phổi hóa chất (hydrocarbon pneumonitis)</b> — đây là <b>biến chứng nguy hiểm nhất và là nguyên nhân tử vong chính</b> trong ngộ độc xăng dầu, nguy hiểm hơn nhiều so với độc tính toàn thân của bản thân dầu hỏa.<br>
+Bé đã <b>ho sặc sụa</b> ngay từ đầu — đây là dấu hiệu gợi ý <b>đã có hít sặc</b>, nên càng không được làm thêm động tác nào gây nôn.`},
+{h:"Bước 3 — Ý a, liệt kê đầy đủ chống chỉ định gây nôn",b:`<b>① Bệnh nhân HÔN MÊ hoặc rối loạn ý thức</b> — mất phản xạ bảo vệ đường thở, chất nôn tràn vào phổi gây viêm phổi hít và ngạt.<br>
+<b>② Bệnh nhân ĐỘNG KINH, ĐANG CO GIẬT</b> — kích thích gây nôn có thể khởi phát cơn, đồng thời nguy cơ hít sặc cao.<br>
+<b>③ Ngộ độc ACID hoặc KIỀM MẠNH</b> — chất ăn mòn đi qua thực quản lần thứ hai khi nôn, gây <b>bỏng thêm và có thể thủng thực quản</b>.<br>
+<b>④ Ngộ độc XĂNG, DẦU HỎA, DUNG MÔI</b> — nguy cơ viêm phổi hóa chất, chính là trường hợp của đề.<br>
+<b>⑤ Trẻ quá nhỏ</b>, bệnh nhân có rối loạn đông máu, bệnh tim nặng, phụ nữ mang thai nguy cơ cao.<br><br>
+<b>Trường hợp CÓ THỂ gây nôn:</b> bệnh nhân <b>còn tỉnh táo</b>, mới uống trong vòng khoảng 1 giờ, chất độc không thuộc nhóm trên — ví dụ <b>ngộ độc kim loại nặng</b> ở người còn tỉnh.`},
+{h:"Bước 4 — Ý b, định nghĩa hai phương pháp",b:`<b>LOẠI TRỪ TRỰC TIẾP:</b> lấy chất độc ra khi nó <b>chưa hấp thu vào máu</b>, còn ở bề mặt cơ thể hoặc trong lòng ống tiêu hóa.<br>
+<i>Biện pháp:</i> rửa da và mắt bằng nhiều nước khi chất độc dính ngoài; gây nôn; rửa dạ dày; than hoạt tính; thuốc tẩy xổ; thụt tháo.<br><br>
+<b>LOẠI TRỪ GIÁN TIẾP:</b> lấy chất độc ra khi nó <b>đã vào máu và phân bố tới các mô</b>.<br>
+<i>Biện pháp:</i> tăng thải <b>qua thận</b> (truyền dịch, lợi tiểu cưỡng bức, điều chỉnh pH nước tiểu); <b>thở oxy</b> với chất bay hơi và CO; <b>lọc máu, thẩm phân phúc mạc, thay huyết tương</b>.`},
+{h:"Bước 5 — Ý b, áp dụng vào tình huống",b:`<b>Loại trừ trực tiếp:</b> <b>không gây nôn, không rửa dạ dày</b> (trừ khi uống lượng rất lớn và có chỉ định của bác sĩ, thực hiện với bảo vệ đường thở); <b>than hoạt không hiệu quả</b> với hydrocarbon. Có thể <b>lau rửa vùng da và miệng</b> dính dầu hỏa, thay quần áo nhiễm.<br>
+<b>Loại trừ gián tiếp:</b> gần như không áp dụng được, vì dầu hỏa hấp thu qua tiêu hóa rất ít và độc tính chủ yếu là <b>tại phổi</b> chứ không phải toàn thân.<br>
+<b>Xử trí chính là HỖ TRỢ:</b> đưa trẻ tới bệnh viện ngay; <b>thở oxy</b>; theo dõi hô hấp sát; chụp X-quang phổi (tổn thương có thể xuất hiện muộn sau vài giờ); điều trị hỗ trợ hô hấp nếu suy hô hấp; <b>không dùng kháng sinh hay corticoid thường quy</b>; giữ trẻ yên tĩnh để hạn chế nôn thêm.`},
+{h:"Bước 6 — Nguyên tắc chung và phòng ngừa",b:`<b>Bốn nguyên tắc xử trí ngộ độc theo thứ tự:</b> ① loại trừ chất độc khỏi cơ thể → ② trung hòa và giải độc đặc hiệu → ③ điều trị triệu chứng và hồi sức → ④ chăm sóc theo dõi. Với phần lớn ngộ độc, bước ③ mới là quan trọng nhất vì đa số chất độc <b>không có thuốc giải</b>.<br>
+<b>Phòng ngừa — bài học cốt lõi của ca này:</b> <b>tuyệt đối không san chiết hóa chất, xăng dầu vào chai nước uống</b>; lưu trữ trong chai nguyên bản có nhãn, để xa tầm với trẻ em, trong tủ có khóa. Đây là nguyên nhân phổ biến nhất của ngộ độc do uống nhầm ở trẻ em Việt Nam.`}
+]},
+{
+n:2, lo:"L.O.1", diem:"1 + 1 điểm", chu:"Chuyển hóa hai pha · hoạt hóa sinh học",
+de:`Chất độc sau khi vào cơ thể được chuyển hóa chủ yếu tại gan qua hai pha.<br><br>
+<b>a.</b> Hãy phân biệt chuyển hóa pha 1 và pha 2: bản chất phản ứng, enzyme chính, vị trí trong tế bào và mục đích. <i>(1 điểm)</i><br><br>
+<b>b.</b> Vì sao nói chuyển hóa không phải lúc nào cũng là quá trình khử độc? Hãy cho ít nhất ba ví dụ cụ thể và nêu ý nghĩa thực tiễn. <i>(1 điểm)</i>`,
+barem:[
+"<b>Ý a:</b> Nêu đúng bản chất phản ứng của pha 1 và pha 2",
+"Nêu đúng enzyme chính và vị trí trong tế bào, phân biệt enzyme microsom và không thuộc microsom",
+"Nêu được mục đích chung của chuyển hóa",
+"<b>Ý b:</b> Giải thích được khái niệm hoạt hóa sinh học",
+"Cho được ít nhất ba ví dụ đúng, nêu rõ chất mẹ, enzyme và chất chuyển hóa độc",
+"Nêu được ý nghĩa thực tiễn: độ trễ triệu chứng, tương tác, định hướng điều trị"
+],
+giai:[
+{h:"Bước 1 — Ý a, nêu mục đích chung trước",b:`Mục đích của chuyển hóa là biến chất độc <b>thân dầu, khó thải</b> thành chất <b>phân cực, tan trong nước, dễ thải qua thận</b>. Vì chỉ chất tan trong nước, kích thước nhỏ và không gắn protein mới qua được cầu thận.`},
+{h:"Bước 2 — Ý a, lập bảng so sánh",b:`<table class="tb"><tr><th></th><th>PHA 1</th><th>PHA 2</th></tr>
+<tr><td><b>Bản chất phản ứng</b></td><td><b>Oxy hóa – khử</b>, thủy phân, hydrat hóa epoxid</td><td><b>Liên hợp (conjugation)</b></td></tr>
+<tr><td><b>Enzyme chính</b></td><td><b>Cytochrome P450 (CYP450)</b></td><td>Các transferase: UGT, SULT, GST, NAT, MT</td></tr>
+<tr><td><b>Vị trí trong tế bào</b></td><td><b>Mạng lưới nội chất trơn</b> — hệ enzyme microsom</td><td>Chủ yếu <b>bào tương</b>; một phần ở mạng lưới nội chất trơn (UGT)</td></tr>
+<tr><td><b>Chất liên hợp</b></td><td>—</td><td><b>Acid glucuronic, sulfat (PAPS), glutathion (nhóm thiol –SH), glycin</b>, acetyl, methyl</td></tr>
+<tr><td><b>Mục đích</b></td><td>Gắn thêm hoặc bộc lộ nhóm chức phân cực (–OH, –NH₂, –COOH, –SH)</td><td>Gắn phân tử nội sinh phân cực lớn, tăng mạnh tính tan trong nước</td></tr>
+<tr><td><b>Kết quả</b></td><td>Thường giảm độc, nhưng <b>CÓ THỂ TĂNG độc</b></td><td>Hầu như <b>luôn giảm độc</b> và tăng thải trừ</td></tr></table>`},
+{h:"Bước 3 — Ý a, phân biệt enzyme microsom và không thuộc microsom",b:`Đây là ý hay được hỏi riêng:<br>
+<b>Enzyme THUỘC microsom</b> — nằm ở <b>mạng lưới nội chất trơn</b>: CYP450, UDP-glucuronyl transferase.<br>
+<b>Enzyme KHÔNG thuộc microsom</b> — nằm ở <b>TY THỂ</b> (monoamin oxidase) và <b>TẾ BÀO CHẤT</b> (alcohol dehydrogenase, aldehyd dehydrogenase, esterase, glutathion-S-transferase).`},
+{h:"Bước 4 — Ý b, giải thích khái niệm hoạt hóa sinh học",b:`<b>Hoạt hóa sinh học (bioactivation)</b> là hiện tượng chất mẹ tương đối ít độc nhưng bị enzyme chuyển hóa — chủ yếu ở pha 1 — thành <b>chất chuyển hóa hoạt động có độc tính cao hơn nhiều</b>: epoxid, gốc tự do, quinon, ion alkyl hóa.<br>
+Nguyên nhân: pha 1 tạo ra các trung gian có <b>ái điện tử mạnh</b>, sẵn sàng gắn cộng hóa trị với protein và DNA. Nếu pha 2 (đặc biệt là liên hợp glutathione) không kịp trung hòa, các trung gian này sẽ gây tổn thương.`},
+{h:"Bước 5 — Ý b, nêu các ví dụ (chọn ít nhất 3)",b:`<b>① Methanol:</b> ADH → <b>formaldehyd</b> → ALDH → <b>acid formic</b>. Acid formic ức chế cytochrome c oxidase gây <b>toan chuyển hóa và mù vĩnh viễn</b> do hoại tử thần kinh thị.<br>
+<b>② Paracetamol:</b> <b>CYP2E1</b> → <b>NAPQI</b>, gây hoại tử gan khi glutathione cạn kiệt.<br>
+<b>③ Benzen:</b> <b>CYP2E1</b> → benzen oxid → <b>hydroquinon, benzoquinon</b> → độc tủy xương, <b>suy tủy và bạch cầu cấp dòng tủy</b>.<br>
+<b>④ Carbon tetrachlorid:</b> <b>CYP2E1</b> → gốc tự do <b>•CCl₃</b> → peroxid hóa lipid màng → hoại tử gan trung tâm tiểu thùy.<br>
+<b>⑤ n-Hexan:</b> <b>CYP2E1</b> → <b>2,5-hexandion</b> → tạo pyrrol với neurofilament → bệnh đa dây thần kinh.<br>
+<b>⑥ Dichloromethan:</b> <b>CYP2E1</b> → <b>carbon monoxid</b> → ngộ độc CO muộn và kéo dài.<br>
+<b>⑦ Ethylen glycol:</b> ADH → <b>acid oxalic</b> → calci oxalat kết tủa gây suy thận cấp.<br>
+<b>⑧ Acrylamid:</b> <b>CYP2E1</b> → <b>glycidamid</b> → tạo DNA adduct gây độc gen.<br>
+<b>⑨ Benzo[a]pyren:</b> <b>CYP1A1</b> → <b>BPDE</b> → gắn guanin của DNA → đột biến p53 → ung thư.`},
+{h:"Bước 6 — Ý b, ý nghĩa thực tiễn (phần ăn điểm cao)",b:`<b>① Giải thích độ trễ triệu chứng.</b> Vì độc tính do chất chuyển hóa, cần thời gian để tích lũy đủ, nên xuất hiện <b>khoảng trống triệu chứng</b> — ngộ độc methanol có khoảng trống 12–24 giờ, khiến bệnh nhân chủ quan và đến viện muộn, đó là nguyên nhân chính gây mù.<br>
+<b>② Giải thích tương tác thuốc và rượu.</b> Rượu <b>cảm ứng CYP2E1</b> nên làm tăng hoạt hóa paracetamol và CCl₄ → tăng độc gan. Ngược lại, dùng đồng thời hai chất cùng qua một enzyme gây <b>cạnh tranh</b> làm chậm chuyển hóa.<br>
+<b>③ Định hướng điều trị.</b> Có hai hướng: <b>chặn enzyme hoạt hóa</b> — fomepizol hoặc ethanol ức chế ADH trong ngộ độc methanol và ethylen glycol; hoặc <b>bổ sung chất bảo vệ</b> — N-acetylcystein cung cấp tiền chất glutathione trong ngộ độc paracetamol và CCl₄.<br>
+<b>④ Cơ sở chọn chất thay thế an toàn trong công nghiệp.</b> Thay <b>n-hexan bằng heptan</b> vì heptan không đi vào con đường tạo 2,5-hexandion; thay benzen bằng toluen vì toluen không tạo hydroquinon.<br>
+<b>Kết luận:</b> trong độc chất học, câu hỏi quan trọng không phải "chất này độc thế nào" mà là <b>"cơ thể biến chất này thành cái gì"</b>.`}
+]},
+{
+n:3, lo:"L.O.3", diem:"2 điểm", chu:"Công trường xây dựng — bụi mịn và không gian kín",
+de:`Tại một công trường xây dựng, công nhân thực hiện các công việc: cắt và mài bê tông, phun cát làm sạch bề mặt kim loại, và xuống <b>hố móng sâu 4 m</b> để lắp đặt đường ống. Hố móng được đào từ một tuần trước, gần khu vực có đường ống thoát nước thải cũ. Công nhân chỉ đeo khẩu trang vải.<br><br>
+<b>Hãy phân tích các nguy cơ độc hại tại công trường này và xây dựng biện pháp kiểm soát.</b>`,
+barem:[
+"Phân tích nguy cơ bụi: phân loại theo kích thước, vị trí lắng đọng, bệnh nghề nghiệp",
+"Nêu được nguy cơ đặc biệt của bụi silic tinh thể trong cắt mài bê tông và phun cát",
+"Nhận diện hố móng sâu là không gian hạn chế và phân tích nguy cơ về không khí",
+"Nêu được quy trình an toàn khi vào không gian hạn chế",
+"Đề xuất biện pháp kiểm soát theo thứ bậc và PPE phù hợp"
+],
+giai:[
+{h:"Bước 1 — Lập khung bài làm",b:`Công trường này có <b>hai nhóm nguy cơ hoàn toàn khác nhau</b>, phải tách riêng: ① <b>bụi</b> từ cắt mài bê tông và phun cát; ② <b>không gian hạn chế</b> là hố móng sâu. Nhiều bạn chỉ phân tích nguy cơ bụi mà bỏ sót hố móng — đó là ý quan trọng nhất của đề.`},
+{h:"Bước 2 — Nhóm ① Nguy cơ bụi: phân loại và lắng đọng",b:`<b>Phân loại theo đường kính khí động học:</b> PM₁₀ dưới 10 µm (bụi thô), <b>PM₂.₅ dưới 2,5 µm (bụi mịn)</b>, PM₁ dưới 1 µm, <b>UFP dưới 0,1 µm (siêu mịn)</b>.<br>
+<b>Vị trí lắng đọng theo kích thước:</b> hạt 10–30 µm giữ lại ở vùng hầu họng; hạt 2–10 µm lắng ở <b>vùng dẫn khí</b> (khí quản, phế quản, tiểu phế quản); hạt <b>dưới 2 µm</b> tới <b>vùng hô hấp</b> gồm ống phế nang và túi phế nang; <b>UFP</b> lắng ở mũi rồi <b>chuyển vị lên não qua hành khứu giác</b>, hoặc tới phế nang rồi <b>vào máu</b>.<br>
+<b>Nguyên lý:</b> càng nhỏ càng nguy hiểm, vì đi sâu hơn, diện tích bề mặt riêng lớn hơn nên hoạt tính sinh học cao hơn, và khó bị thanh thải hơn — phế nang <b>không có lông chuyển</b>.`},
+{h:"Bước 3 — Nhóm ① Nguy cơ đặc biệt: silica tinh thể",b:`Cắt mài bê tông và <b>phun cát</b> tạo ra <b>bụi silica tinh thể (SiO₂)</b> ở nồng độ rất cao — đây là nguy cơ nghiêm trọng nhất của công trường.<br>
+<b>Bệnh bụi phổi silic (silicosis):</b> hạt silica tới phế nang, bị đại thực bào thực bào nhưng không tiêu hóa được, gây chết tế bào và giải phóng cytokine viêm liên tục → <b>xơ hóa phổi tiến triển, không hồi phục</b>, và <b>tiếp tục nặng lên ngay cả sau khi đã ngừng tiếp xúc</b>.<br>
+<b>Triệu chứng:</b> ho, khó thở khi gắng sức tăng dần, giảm FEV₁, cuối cùng là suy hô hấp mạn.<br>
+<b>Biến chứng:</b> tăng rõ rệt <b>nguy cơ lao phổi</b>; <b>silica tinh thể thuộc IARC nhóm 1 — gây ung thư phổi</b>.<br>
+<b>Lưu ý:</b> <b>phun cát là công việc nguy hiểm nhất</b> về bụi silic và đã bị cấm hoặc hạn chế nghiêm ngặt ở nhiều nước.<br>
+<b>Ngoài ra:</b> PM₂.₅ còn gây tác động toàn thân qua viêm hệ thống — tim mạch, đột quỵ; bụi xi măng gây viêm da kích ứng và bỏng kiềm.`},
+{h:"Bước 4 — Nhóm ② Hố móng sâu là KHÔNG GIAN HẠN CHẾ",b:`<b>Nhận diện:</b> hố móng sâu 4 m thỏa cả ba tiêu chí — đủ lớn để người chui xuống làm việc, <b>lối vào ra bị hạn chế</b> (phải leo thang), và không được thiết kế để làm việc thường xuyên. <b>Sai lầm phổ biến nhất là nghĩ "nhìn thấy trời thì không phải không gian kín"</b> — thực tế khí nặng hơn không khí vẫn tích tụ ở đáy hố.<br>
+<b>Các nguy cơ về không khí:</b><br>
+<b>Thiếu oxy</b> — hố đào từ một tuần trước, oxy bị tiêu thụ do oxy hóa và phân hủy sinh học. Dưới <b>19,5%</b> là thiếu oxy; dưới 10% mất ý thức sau vài hơi thở. Nguy hiểm nhất là <b>không có dấu hiệu cảnh báo</b>, vì trung tâm hô hấp chỉ đáp ứng với CO₂ tăng chứ không cảm nhận được thiếu oxy.<br>
+<b>H₂S</b> — hố nằm gần <b>đường ống thoát nước thải cũ</b>, khí có thể thấm sang; H₂S <b>nặng hơn không khí nên đọng ở đáy hố</b>, ức chế cytochrome c oxidase như cyanid, trên 700–1000 ppm gây <b>"knockdown"</b> bất tỉnh tức thì; ở nồng độ cao còn <b>làm liệt khứu giác</b> nên mất luôn mùi trứng thối cảnh báo.<br>
+<b>CH₄</b> — từ phân hủy yếm khí, nhẹ hơn không khí, nguy cơ cháy nổ với LEL 5%.<br>
+<b>CO₂</b> — nặng hơn không khí, đọng ở đáy.<br>
+<b>Nguy cơ cơ học:</b> <b>sạt lở vách hố</b> gây vùi lấp — nguyên nhân tử vong hàng đầu trong thi công hố móng; ngã cao khi lên xuống thang; ngập nước đột ngột.<br>
+<b>Nguy cơ tử vong dây chuyền:</b> khoảng <b>60% người chết trong tai nạn không gian hạn chế là người đi cứu</b>.`},
+{h:"Bước 5 — Quy trình an toàn cho hố móng",b:`<b>① Giấy phép vào không gian hạn chế</b> với ba vai trò: người vào, <b>người canh gác luôn ở trên miệng hố</b>, người giám sát ký duyệt.<br>
+<b>② Đo khí trước khi xuống và đo liên tục</b> — từ trên xuống bằng ống lấy mẫu dài, theo thứ tự <b>oxy (19,5–23,5%) → khí cháy (dưới 10% LEL) → khí độc (H₂S, CO)</b>; <b>đo ở nhiều độ cao</b>, đặc biệt là đáy hố.<br>
+<b>③ Thông gió cưỡng bức</b> liên tục, ống gió đưa xuống tận đáy; <b>không dùng oxy tinh khiết</b>.<br>
+<b>④ Chống sạt lở</b> — cừ chống vách, taluy mái dốc hoặc hộp chống; không chất vật liệu sát mép hố.<br>
+<b>⑤ Thiết bị:</b> dây đai toàn thân gắn dây cứu hộ, <b>giá ba chân và tời</b> trên miệng hố để cứu hộ không cần xuống; máy đo khí cá nhân có báo động; thang chắc chắn.<br>
+<b>⑥ Khi có người gục dưới hố:</b> <b>không lao xuống cứu bằng tay không</b>; gọi 115 và cứu hộ chuyên nghiệp; tăng thông gió; kéo nạn nhân bằng tời từ trên.`},
+{h:"Bước 6 — Biện pháp kiểm soát theo thứ bậc",b:`<b>① Loại bỏ / thay thế:</b> thay <b>phun cát</b> bằng phun hạt mài không chứa silica (xỉ đồng, hạt thép, nước áp lực cao); dùng phương pháp thi công không cần người xuống hố khi có thể.<br>
+<b>② Kỹ thuật:</b> <b>cắt mài có phun nước dập bụi</b> hoặc máy cắt tích hợp hút bụi — đây là biện pháp hiệu quả nhất với bụi silic; che chắn khu vực phun cát; thông gió cưỡng bức cho hố móng; chống vách hố.<br>
+<b>③ Hành chính:</b> quan trắc môi trường lao động; <b>khám sức khỏe định kỳ có chụp X-quang phổi</b> cho người tiếp xúc bụi silic; huấn luyện an toàn không gian hạn chế theo Nghị định 44/2016/NĐ-CP, vì đây là <b>công việc có yêu cầu nghiêm ngặt về an toàn</b>; luân chuyển công việc; vệ sinh công trường bằng <b>phun ẩm hoặc hút bụi, không quét khô</b>.<br>
+<b>④ PPE:</b> <b>khẩu trang vải hoàn toàn vô dụng</b> — phải dùng <b>mặt nạ lọc bụi đạt chuẩn N95/FFP2 trở lên</b>, với phun cát thì cần <b>mặt nạ cấp khí hoặc PAPR</b>; kính bảo hộ; mũ, giày; nút tai chống ồn.<br>
+<b>Cơ sở pháp lý:</b> QCVN 34:2018/BLĐTBXH về an toàn khi làm việc trong không gian hạn chế; Luật An toàn, vệ sinh lao động 2015.`}
+]},
+{
+n:4, lo:"L.O.3", diem:"1 + 1 điểm", chu:"Vẽ sơ đồ thứ bậc kiểm soát · áp dụng cho dichloromethan",
+de:`Một phòng thí nghiệm sử dụng <b>dichloromethan (DCM)</b> với lượng lớn để chiết tách mẫu hằng ngày.<br><br>
+<b>a.</b> Hãy <b>vẽ sơ đồ</b> thứ bậc kiểm soát nguy cơ hóa chất (hierarchy of controls) và giải thích vì sao thứ tự đó được sắp xếp như vậy. <i>(1 điểm)</i><br><br>
+<b>b.</b> Áp dụng sơ đồ trên, hãy đề xuất biện pháp cụ thể cho phòng thí nghiệm này. Nêu đặc điểm độc tính riêng của DCM cần lưu ý. <i>(1 điểm)</i>`,
+barem:[
+"<b>Ý a:</b> Vẽ được sơ đồ đủ 5 bậc theo đúng thứ tự, có chú thích",
+"Giải thích được vì sao hiệu quả giảm dần từ trên xuống",
+"<b>Ý b:</b> Đề xuất biện pháp cụ thể cho từng bậc, phù hợp với phòng thí nghiệm",
+"Nêu đúng đặc điểm độc tính riêng của DCM: chuyển hóa thành CO",
+"Nêu được biện pháp ứng phó và xử trí phù hợp với đặc điểm đó"
+],
+giai:[
+{h:"Bước 1 — Ý a, vẽ sơ đồ hình tháp ngược",b:`Vẽ hình tháp ngược hoặc năm bậc thang, <b>từ trên xuống dưới theo thứ tự hiệu quả giảm dần</b>:<br><br>
+<b>① LOẠI BỎ (Elimination)</b> — bỏ hẳn hóa chất hoặc công đoạn đó<br>
+<b>② THAY THẾ (Substitution)</b> — thay bằng chất ít độc hơn<br>
+<b>③ BIỆN PHÁP KỸ THUẬT (Engineering controls)</b> — kín hóa, tủ hút, hút cục bộ, thông gió<br>
+<b>④ BIỆN PHÁP HÀNH CHÍNH (Administrative controls)</b> — quy trình, đào tạo, luân chuyển, giám sát<br>
+<b>⑤ PHƯƠNG TIỆN BẢO VỆ CÁ NHÂN (PPE)</b> — mặt nạ, găng, kính<br><br>
+Ghi chú bên cạnh: mũi tên chỉ xuống kèm chữ "<b>hiệu quả giảm dần</b>" và "<b>mức phụ thuộc vào hành vi con người tăng dần</b>".`},
+{h:"Bước 2 — Ý a, giải thích thứ tự",b:`Nguyên tắc sắp xếp là <b>mức độ phụ thuộc vào hành vi con người</b>:<br>
+<b>Bậc ① và ②</b> tác động vào <b>chính mối nguy</b> — nếu không còn hóa chất độc thì không còn rủi ro, bất kể con người làm gì. Hiệu quả cao nhất và bền vững nhất.<br>
+<b>Bậc ③</b> tác động vào <b>môi trường làm việc</b> — bảo vệ <b>tất cả mọi người</b> trong phòng, hoạt động tự động, không phụ thuộc ý thức cá nhân.<br>
+<b>Bậc ④</b> tác động vào <b>cách tổ chức công việc</b> — mối nguy vẫn còn nguyên, chỉ giảm thời gian và số người tiếp xúc; phụ thuộc vào việc tuân thủ quy trình.<br>
+<b>Bậc ⑤</b> chỉ bảo vệ <b>một người đeo nó</b>, mối nguy vẫn còn nguyên, và <b>hoàn toàn phụ thuộc vào việc đeo đúng, đeo đủ, đeo mọi lúc</b>; nếu hỏng hoặc đeo sai là mất bảo vệ hoàn toàn. Vì vậy PPE là <b>lớp phòng thủ cuối cùng</b>, không bao giờ được dùng thay cho kiểm soát kỹ thuật.`},
+{h:"Bước 3 — Ý b, đặc điểm độc tính riêng của DCM (ý quan trọng nhất)",b:`<b>DCM được CYP2E1 chuyển hóa thành CARBON MONOXID (CO)</b> ngay trong cơ thể. Đây là đặc điểm làm DCM khác hẳn các dung môi clo khác và là ý then chốt của câu hỏi.<br>
+<b>Hệ quả:</b> ① nạn nhân bị <b>ngộ độc CO</b> — CO gắn hemoglobin tạo carboxyhemoglobin với ái lực gấp <b>200–250 lần</b> oxy; ② <b>CO tiếp tục được sinh ra nhiều giờ SAU KHI đã ngừng tiếp xúc</b>, nên triệu chứng có thể xuất hiện muộn và kéo dài — rất dễ bị bỏ sót; ③ người <b>hút thuốc lá</b> đã có sẵn nền carboxyhemoglobin cao nên nguy cơ cộng hưởng.<br>
+<b>Điểm bẫy chẩn đoán:</b> <b>SpO₂ đo bằng máy qua da vẫn bình thường</b> vì máy không phân biệt được HbO₂ và HbCO — phải đo <b>HbCO trong máu</b> bằng CO-oximeter.<br>
+<b>Các độc tính khác của DCM:</b> gây mê thần kinh trung ương (narcosis), độc gan, kích ứng da và mắt mạnh, nghi ngờ gây ung thư.`},
+{h:"Bước 4 — Ý b, áp dụng từng bậc",b:`<b>① LOẠI BỎ:</b> rà soát xem công đoạn chiết tách có thể bỏ hẳn DCM không — dùng chiết pha rắn (SPE), chiết bằng <b>CO₂ siêu tới hạn</b>, hoặc thay đổi quy trình phân tích.<br><br>
+<b>② THAY THẾ:</b> thay DCM bằng dung môi ít độc hơn tùy ứng dụng — <b>ethyl acetat, 2-MeTHF, cyclopentyl methyl ether</b>, hoặc hỗn hợp heptan–isopropanol. Lưu ý đánh giá đầy đủ trước khi thay để tránh <b>"thay thế đáng tiếc"</b>. Theo <b>ICH Q3C</b>, DCM thuộc <b>Class 2 — nhóm hạn chế sử dụng</b>.<br><br>
+<b>③ KỸ THUẬT:</b> <b>mọi thao tác với DCM phải trong tủ hút</b>, cửa tủ hạ ở mức an toàn, kiểm tra vận tốc mặt tủ định kỳ; cô quay và chiết trong hệ kín; thông gió chung cho phòng; thu hồi dung môi thải bằng hệ ngưng tụ; lắp <b>đầu báo CO</b> trong phòng.<br><br>
+<b>④ HÀNH CHÍNH:</b> mua và lưu <b>lượng tối thiểu</b>, chai nhỏ thay chai lớn; dán nhãn GHS, có SDS tại chỗ; quy trình thao tác chuẩn (SOP); <b>không làm việc một mình</b> với lượng lớn DCM; luân chuyển để giảm thời gian tiếp xúc; quan trắc môi trường so với TWA và STEL; khám sức khỏe định kỳ; <b>cấm hút thuốc</b> (cộng hưởng CO).<br><br>
+<b>⑤ PPE:</b> <b>găng tay phải tra bảng thời gian thấm — nitril thông thường bị DCM thấm qua trong vài phút</b>, cần găng laminat (ví dụ loại nhiều lớp chuyên dụng) hoặc đeo hai lớp và thay thường xuyên; kính bảo hộ kín; áo blouse; khi nồng độ cao hoặc xử lý tràn đổ lớn thì dùng <b>mặt nạ phin lọc hơi hữu cơ</b>, và <b>SCBA</b> nếu không gian kín hoặc nồng độ vượt IDLH.`},
+{h:"Bước 5 — Ý b, ứng phó sự cố gắn với đặc điểm của DCM",b:`<b>Xử lý tràn đổ:</b> báo động và sơ tán; <b>loại bỏ nguồn gây cháy</b>, không bật tắt công tắc điện; tăng thông gió tối đa; mặc PPE đầy đủ; <b>quây và thấm hút bằng vật liệu trơ</b> (cát khô, vermiculite) — <b>tuyệt đối không xối nước</b> vì DCM không tan sẽ lan rộng và trôi vào cống; thu gom vào thùng chất thải nguy hại có nhãn; lập báo cáo sự cố.<br><br>
+<b>Cấp cứu người nhiễm:</b> ① bảo đảm <b>an toàn cho người cứu hộ trước</b>; ② đưa ra nơi thoáng khí; ③ cởi bỏ quần áo thấm dung môi, rửa da bằng nhiều nước và xà phòng ít nhất 15 phút, rửa mắt 15–20 phút; ④ <b>thở oxy 100% qua mặt nạ không thở lại</b> — vì độc tính qua trung gian CO, oxy liều cao rút ngắn thời gian bán thải của HbCO từ khoảng 5 giờ xuống còn khoảng 1 giờ; <b>oxy cao áp</b> khi nặng; ⑤ <b>theo dõi kéo dài nhiều giờ</b> vì CO còn tiếp tục sinh ra sau khi ngừng tiếp xúc; ⑥ chuyển viện kèm theo nhãn hóa chất hoặc SDS.`}
+]},
+{
+n:5, lo:"L.O.2", diem:"2 điểm", chu:"Lắng đọng bụi theo kích thước · con đường lên não",
+de:`<b>Bảng 5.1: Vị trí lắng đọng của hạt bụi theo kích thước</b>
+<table class="tb"><tr><th>Kích thước hạt</th><th>Vị trí lắng đọng</th></tr>
+<tr><td>10–30 µm</td><td>Vùng hầu họng</td></tr>
+<tr><td>3–5 µm</td><td>Khí quản</td></tr>
+<tr><td>2–3 µm</td><td>Phế quản</td></tr>
+<tr><td>1–2 µm</td><td>Tiểu phế quản</td></tr>
+<tr><td>0,1–1 µm</td><td>Phế nang</td></tr>
+<tr><td>Dưới 0,1 µm (UFP)</td><td>Mũi · phế nang · chuyển vị</td></tr></table>
+<b>Dựa vào bảng trên và cấu trúc đường hô hấp, hãy giải thích vì sao hạt siêu mịn (UFP) được coi là nguy hiểm nhất, và trình bày con đường UFP có thể tác động tới não.</b>`,
+barem:[
+"Giải thích được nguyên lý càng nhỏ càng nguy hiểm với ít nhất ba lý do",
+"Nêu được cơ chế lắng đọng khác nhau theo kích thước hạt",
+"Giải thích được vì sao hạt ở phế nang khó thanh thải",
+"Trình bày đúng con đường UFP lên não qua hành khứu giác và qua tuần hoàn",
+"Nêu được hậu quả sức khỏe và biện pháp bảo vệ"
+],
+giai:[
+{h:"Bước 1 — Nêu nguyên lý cốt lõi",b:`<b>"The smaller the more dangerous" — càng nhỏ càng nguy hiểm.</b> Có <b>ba lý do</b>:<br>
+<b>① Đi sâu hơn vào đường hô hấp</b> — như bảng cho thấy, kích thước giảm thì vị trí lắng đọng càng sâu.<br>
+<b>② Diện tích bề mặt riêng lớn hơn</b> — với cùng một khối lượng, hạt càng nhỏ thì tổng diện tích bề mặt càng lớn, nên <b>hoạt tính sinh học cao hơn</b> và <b>khả năng hấp phụ mang theo chất độc nhiều hơn</b>.<br>
+<b>③ Khó bị thanh thải hơn</b> — vượt qua được các cơ chế phòng vệ cơ học của đường hô hấp.`},
+{h:"Bước 2 — Giải thích cơ chế lắng đọng theo kích thước",b:`Ba cơ chế vật lý khác nhau chi phối ba vùng kích thước:<br>
+<b>Hạt lớn (trên 5 µm)</b> lắng do <b>quán tính va chạm</b> — hạt có khối lượng lớn không kịp đổi hướng tại các chỗ ngoặt của đường thở nên đập vào thành, bị giữ lại ở mũi và hầu họng.<br>
+<b>Hạt trung bình (1–5 µm)</b> lắng do <b>trọng lực</b> ở vùng tốc độ dòng khí đã chậm lại, tức tiểu phế quản.<br>
+<b>Hạt siêu mịn (dưới 0,1 µm)</b> lắng do <b>khuếch tán Brown</b> — hạt quá nhẹ nên chuyển động hỗn loạn và va vào thành ngay cả ở vùng dòng khí rất chậm.<br>
+Lưu ý phân loại dựa trên <b>đường kính khí động học</b> chứ không phải đường kính hình học, vì đây mới là thông số quyết định hành vi của hạt trong dòng khí.`},
+{h:"Bước 3 — Vì sao hạt ở phế nang khó thanh thải",b:`Đường dẫn khí từ mũi tới tiểu phế quản có <b>hệ thống thang cuốn nhầy – lông chuyển (mucociliary escalator)</b>: lớp nhầy bắt giữ hạt, lông chuyển đẩy lên hầu để nuốt hoặc khạc ra, thường trong vài giờ.<br>
+<b>Phế nang KHÔNG có lông chuyển</b>, chỉ còn <b>đại thực bào phế nang</b> thực bào hạt rồi di chuyển chậm. Hậu quả: hạt tồn tại ở phế nang <b>nhiều tháng đến nhiều năm</b>, gây viêm kéo dài, và có cơ hội <b>chuyển vị vào máu</b>.<br>
+Với hạt không tiêu hóa được như silica, đại thực bào chết và giải phóng cytokine viêm liên tục — gọi là <b>"frustrated phagocytosis"</b>, cơ chế gây xơ phổi.`},
+{h:"Bước 4 — Hai con đường UFP tác động tới não",b:`<b>Con đường thứ nhất — qua HÀNH KHỨU GIÁC (olfactory bulb), đặc trưng nhất:</b><br>
+UFP lắng đọng ở <b>niêm mạc mũi</b> → đi vào các <b>sợi thần kinh khứu giác</b> → xuyên qua <b>mảnh sàng của xương sàng</b> → tới <b>hành khứu giác</b> → lan vào các vùng não khác.<br>
+<b>Điểm then chốt:</b> con đường này <b>BỎ QUA hoàn toàn hàng rào máu–não</b> — hàng rào vốn bảo vệ não khỏi phần lớn chất độc trong máu. Đây là lý do UFP nguy hiểm theo cách mà các hạt lớn hơn không có.<br><br>
+<b>Con đường thứ hai — qua TUẦN HOÀN:</b><br>
+UFP tới <b>phế nang</b> → vượt <b>hàng rào khí–máu</b> (chỉ dày khoảng 0,2–0,5 µm) <b>vào máu</b> → theo tuần hoàn tới các <b>cơ quan thứ cấp: tim, gan, não</b>.<br><br>
+<b>Con đường thứ ba — gián tiếp qua viêm hệ thống:</b> hạt ở phổi kích hoạt đại thực bào giải phóng cytokine tiền viêm (IL-1β, IL-6, TNF-α) vào máu, gây viêm thần kinh ở não dù bản thân hạt không tới nơi.`},
+{h:"Bước 5 — Hậu quả ở não và toàn thân",b:`<b>Tại não:</b> <b>stress oxy hóa và viêm ở tế bào thần kinh và tế bào thần kinh đệm</b>; liên quan tới <b>suy giảm nhận thức, sa sút trí tuệ, Alzheimer, Parkinson, trầm cảm</b>, và <b>giảm phát triển nhận thức ở trẻ em</b>.<br>
+<b>Tại phổi:</b> stress oxy hóa cao, <b>tổn thương DNA</b>, thay đổi chu kỳ tế bào, hoạt hóa gen sinh ung, suy giảm chức năng viêm.<br>
+<b>Tim mạch — gánh nặng lớn nhất:</b> nhồi máu cơ tim, đột quỵ, tăng huyết áp, loạn nhịp, qua cơ chế viêm hệ thống, rối loạn chức năng nội mô, tăng đông máu và rối loạn thần kinh tự chủ làm giảm biến thiên nhịp tim.<br>
+<b>Sinh sản và phát triển:</b> sinh non, nhẹ cân, thai chậm phát triển; đã phát hiện <b>hạt carbon đen trong nhau thai người</b>.<br>
+<b>Ung thư:</b> IARC xếp <b>ô nhiễm không khí ngoài trời và bụi mịn vào nhóm 1</b> từ năm 2013.`},
+{h:"Bước 6 — Cơ chế gây độc và biện pháp bảo vệ",b:`<b>Cơ chế trung tâm là stress oxy hóa:</b> bề mặt hạt chứa <b>kim loại chuyển tiếp (Fe, Cu)</b> xúc tác phản ứng <b>Fenton</b> và các <b>quinon từ PAH</b> tham gia chu trình oxy hóa khử, sinh <b>ROS</b> → peroxid hóa lipid màng, oxy hóa DNA, cạn kiệt glutathione. Kèm theo là viêm, độc tính gen và chuyển vị.<br><br>
+<b>Biện pháp bảo vệ:</b> <b>Kỹ thuật</b> — hút cục bộ tại nguồn, phun ẩm dập bụi, kín hóa, hệ xử lý khí thải (cyclone tách thô → túi vải hoặc lọc tĩnh điện xử lý tinh). <b>Cá nhân</b> — <b>mặt nạ lọc bụi đạt chuẩn N95, KN95 hoặc FFP2 trở lên, đeo vừa khít</b> (khẩu trang vải và y tế hở hai bên má nên không lọc được bụi mịn); với nồng độ cao thì dùng PAPR hoặc mặt nạ cấp khí. <b>Cộng đồng</b> — theo dõi AQI, hạn chế ra ngoài và không tập thể dục ngoài trời khi AQI cao, dùng máy lọc không khí có màng HEPA, giảm nguồn bụi trong nhà (không hút thuốc, hạn chế đốt nhang, dùng máy hút mùi khi nấu).`}
+]}
+]}
+];
+
 /* ===== Ôn thi Độc chất học — ĐHBK TP.HCM ===== */
 const CH = window.CHAPTERS || [];
 const KEY = 'dcc_v1';
@@ -3036,7 +4063,8 @@ const SRC={
  tp  :{c:'slide',s:['slide','mix','mix','mix','slide','ext']},
  mp  :{c:'slide',s:['mix','ext','slide','slide','slide','mix','ext']},
  bm  :{c:'slide',s:['slide','slide','mix','slide','mix','mix','mix']},
- kgk :{c:'dcg',  s:['dcg','dcg','dcg','dcg','dcg']}
+ kgk :{c:'dcg',  s:['dcg','dcg','dcg','dcg','dcg']},
+ dethi:{c:'de',  s:['de','de','de','de','de']}
 };
 const TAG={
  slide:['sl','Từ slide','Nội dung lấy trực tiếp từ slide bài giảng thầy gửi.'],
@@ -3047,6 +4075,19 @@ const TAG={
 };
 function badge(k,big){const t=TAG[k];if(!t)return '';
  return `<span class="bdg ${t[0]} ${big?'big':''}" title="${t[2]}">${t[1]}</span>`;}
+
+function srcTable(){
+  const rows=CH.map(c=>{
+    const ext=(SRC[c.id]?SRC[c.id].s:[]).map((t,i)=>t==='ext'?c.theory[i].h:null).filter(Boolean);
+    const mix=(SRC[c.id]?SRC[c.id].s:[]).map((t,i)=>t==='mix'?c.theory[i].h:null).filter(Boolean);
+    let doi = ext.length?('<b>'+ext.join('</b>; <b>')+'</b>'):'';
+    if(mix.length) doi += (doi?'<br>':'')+'<span style="color:#b45309">'+mix.join('; ')+'</span>';
+    if(!doi) doi='<span style="color:var(--muted)">cả chương — xem nhãn ở đầu chương</span>';
+    return `<tr><td>${c.name}</td><td>${badge(chTag(c.id))}</td><td style="font-size:13.5px">${doi}</td></tr>`;
+  }).join('');
+  return `<table class="tb"><tr><th>Chương</th><th>Nguồn</th><th>Mục nên mở vở đối chiếu</th></tr>${rows}</table>`;
+}
+
 function chTag(id){return (SRC[id]||{}).c;}
 function secTag(id,i){const o=SRC[id];return o&&o.s?o.s[i]:null;}
 const LEGEND=`<div class="legend">
@@ -3086,7 +4127,7 @@ function record(cid,i,ok){
 /* ---------- nav ---------- */
 const VIEWS=[
   ['ov','Tổng quan'],['th','Lý thuyết'],['pr','Luyện tập'],
-  ['ex','Thi thử'],['es','Tự luận'],['wr','Câu sai'],['se','Tra cứu']
+  ['ex','Thi thử'],['es','Tự luận'],['gd','Giải đề'],['wr','Câu sai'],['se','Tra cứu']
 ];
 function nav(){
   $('#nav').innerHTML = VIEWS.map(v=>
@@ -3095,7 +4136,7 @@ function nav(){
 }
 let cur='ov';
 function go(v){ cur=v; stopTimer(); nav(); window.scrollTo(0,0);
-  ({ov:vOverview,th:vTheory,pr:vPractice,ex:vExam,es:vEssay,wr:vWrong,se:vSearch})[v](); }
+  ({ov:vOverview,th:vTheory,pr:vPractice,ex:vExam,es:vEssay,gd:vSolve,wr:vWrong,se:vSearch})[v](); }
 
 /* =========================================================
    1. TỔNG QUAN
@@ -3136,6 +4177,17 @@ function vOverview(){
           <button class="btn" onclick="go('pr')">Luyện trắc nghiệm</button>
           <button class="btn" onclick="go('es')">Ôn tự luận</button>
         </div>
+      </div>
+
+      <div class="card">
+        <h2>Nội dung này lấy từ đâu</h2>
+        <p class="sub">Đọc phần này trước khi học thuộc số liệu. Nhãn màu xuất hiện ở đầu mỗi chương
+        và cạnh từng mục lý thuyết.</p>
+        ${LEGEND}
+        <div class="scroll">${srcTable()}</div>
+        <p class="note">Chữ <b>đậm</b> là mục hoàn toàn ngoài slide. Chữ <span style="color:#b45309">cam</span>
+        là mục có khung từ slide nhưng tôi bổ sung thêm. Ba chương Dung môi, Nhựa và Không gian kín
+        thầy dạy không phát slide nên soạn theo đề cương.</p>
       </div>
 
       <div class="card">
@@ -3450,6 +4502,94 @@ function vEssay(){
     </div>`;
 }
 function tog(id){ const e=document.getElementById(id); e.style.display = e.style.display==='none'?'block':'none'; }
+
+
+/* =========================================================
+   GIẢI ĐỀ
+   ========================================================= */
+const EX_LIST = window.EXAMS || [];
+let gdI=0, gdTmr=null, gdLeft=0;
+function gdStop(){ if(gdTmr){clearInterval(gdTmr);gdTmr=null;} }
+function vSolve(){
+  gdStop();
+  if(!EX_LIST.length){ $('#app').innerHTML='<div class="card"><div class="empty">Chưa có đề.</div></div>'; return; }
+  const E=EX_LIST[gdI], m=E.meta;
+  $('#app').innerHTML=`
+    <div class="card">
+      <h2>Giải đề — lời giải từng bước</h2>
+      <p class="sub">Đề thi thật có kèm barem chấm của thầy, cùng các đề tự luyện mô phỏng đúng cấu trúc.
+      Cách dùng đúng: <b>bấm tính giờ, làm hết 5 câu ra giấy, rồi mới mở lời giải để so.</b></p>
+      <div class="toc">${EX_LIST.map((x,i)=>
+        `<button class="${i===gdI?'on':''}" onclick="gdI=${i};vSolve();window.scrollTo(0,0)">
+          ${x.real?'★ ':''}${x.code} <span style="opacity:.65">${x.qs.length} câu</span></button>`).join('')}</div>
+    </div>
+
+    <div class="card paper">
+      ${E.real?'<span class="pill" style="background:#fef3c7;color:#b45309">Đề thi thật · có barem chấm của thầy</span>'
+               :'<span class="pill">Đề tự luyện</span>'}
+      <h2 style="font-size:23px;margin-bottom:4px">${E.title}</h2>
+      <table class="tb" style="margin-top:14px">
+        <tr><td style="width:170px"><b>Trường</b></td><td>${m.truong}</td></tr>
+        <tr><td><b>Môn học</b></td><td>${m.mon} · Mã môn <b>${m.ma}</b> · Mã đề <b>${E.code}</b></td></tr>
+        <tr><td><b>Học kỳ / Ngày thi</b></td><td>${m.hk} · ${m.ngay}</td></tr>
+        <tr><td><b>Thời lượng</b></td><td><b>${m.tg}</b> · ${m.so}</td></tr>
+        <tr><td><b>Ghi chú</b></td><td>${m.ghichu}</td></tr>
+      </table>
+      <div class="row" style="margin-top:16px">
+        <button class="btn primary" onclick="gdStart()">Bắt đầu tính giờ 70 phút</button>
+        <button class="btn" onclick="gdAll(1)">Mở toàn bộ lời giải</button>
+        <button class="btn" onclick="gdAll(0)">Đóng toàn bộ</button>
+        <span class="timer" id="gdtm"></span>
+      </div>
+    </div>
+
+    ${E.qs.map((q,i)=>`
+      <div class="card qcard">
+        <div class="qhead">
+          <span class="qn">CÂU ${q.n}</span>
+          <span class="chip">${q.lo}</span>
+          <span class="chip">${q.diem}</span>
+          <span class="chip">${q.chu}</span>
+        </div>
+        <div class="debai">${q.de}</div>
+        <div class="row" style="margin-top:14px">
+          <button class="btn sm primary" onclick="tog('g${gdI}_${i}')">Xem lời giải từng bước</button>
+          <button class="btn sm" onclick="tog('b${gdI}_${i}')">${E.real?'Xem barem gốc của thầy':'Thang điểm gợi ý'}</button>
+        </div>
+        <div id="b${gdI}_${i}" style="display:none" class="barem">
+          <b>${E.real?'BAREM CHẤM GỐC — trích từ đề thi':'THANG ĐIỂM GỢI Ý'}</b>
+          <ul>${q.barem.map(x=>`<li>${x}</li>`).join('')}</ul>
+          <p class="note" style="margin:8px 0 0">Mỗi gạch đầu dòng là một ý ăn điểm. Thiếu ý là mất điểm, dù bài viết dài.</p>
+        </div>
+        <div id="g${gdI}_${i}" style="display:none" class="loigiai">
+          <b class="lg">LỜI GIẢI TỪNG BƯỚC</b>
+          ${q.giai.map(st=>`<div class="step"><div class="sh">${st.h}</div><div>${st.b}</div></div>`).join('')}
+        </div>
+      </div>`).join('')}
+
+    <div class="card">
+      <h3 style="margin-top:0">Sau khi so xong lời giải</h3>
+      <div class="row">
+        <button class="btn" onclick="thIdx=8;go('th')">Đọc phân tích dạng đề</button>
+        <button class="btn" onclick="esCh=8;go('es')">Luyện 15 câu tự luận tình huống</button>
+        <button class="btn primary" onclick="go('ex')">Vào phòng thi thử trắc nghiệm</button>
+      </div>
+    </div>`;
+}
+function gdAll(open){
+  const E=EX_LIST[gdI];
+  E.qs.forEach((q,i)=>{const e=document.getElementById('g'+gdI+'_'+i); if(e) e.style.display=open?'block':'none';});
+}
+function gdStart(){
+  gdStop(); gdLeft=70*60; gdTick();
+  gdTmr=setInterval(()=>{gdLeft--;gdTick();if(gdLeft<=0){gdStop();alert('Hết 70 phút. Giờ mở lời giải để so nhé.');}},1000);
+}
+function gdTick(){
+  const el=$('#gdtm'); if(!el)return;
+  const m=Math.floor(Math.max(0,gdLeft)/60), s=Math.max(0,gdLeft)%60;
+  el.textContent='⏱ '+m+':'+String(s).padStart(2,'0');
+  el.className='timer'+(gdLeft<300?' warn':'');
+}
 
 /* =========================================================
    6. CÂU SAI

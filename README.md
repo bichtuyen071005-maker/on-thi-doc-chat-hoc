@@ -1,4 +1,4 @@
-# Ôn thi cuối kỳ — Độc chất học (ĐHBK TP.HCM)
+# Ôn thi cuối kỳ - Độc chất học (ĐHBK TP.HCM)
 
 Trang web ôn tập tĩnh, chạy hoàn toàn trên trình duyệt, không cần server.
 
